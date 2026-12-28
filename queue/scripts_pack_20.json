@@ -4,8 +4,8 @@
     "status": "pending",
     "format": "clip_remix",
     "niche": "streamer_viral",
-    "title": "IShowSpeed Actually Raced Usain Bolt — The Insane Breakdown",
-    "topic": "VIRAL CLIP · 15M VIEWS",
+    "title": "IShowSpeed Actually Raced Usain Bolt \u2014 The Insane Breakdown",
+    "topic": "VIRAL CLIP \u00b7 15M VIEWS",
     "cta_keyword": "SPEED",
     "voice": "en-US-BrianMultilingualNeural",
     "rate": "+7%",
@@ -17,7 +17,7 @@
       "start_sec": 35,
       "duration_sec": 18,
       "clip_file": "clips/speed_bolt.mp4",
-      "badge": "15M VIEWS · REAL FOOTAGE"
+      "badge": "15M VIEWS \u00b7 REAL FOOTAGE"
     },
     "caption_lines": [
       "IShowSpeed actually lined up next to Usain Bolt and tried to outrun physics.",
@@ -29,31 +29,49 @@
     "beats": [
       {
         "id": "hook",
-        "tag": "01 · 15M VIEWS",
+        "tag": "01 \u00b7 15M VIEWS",
         "callout": "SPEED VS USAIN BOLT",
         "voiceover": "IShowSpeed really looked the fastest man in history in the eye and asked for a race.",
-        "emphasis": ["speed", "fastest", "history", "race"]
+        "emphasis": [
+          "speed",
+          "fastest",
+          "history",
+          "race"
+        ]
       },
       {
         "id": "burst",
-        "tag": "02 · FIRST 10 METERS",
+        "tag": "02 \u00b7 FIRST 10 METERS",
         "callout": "EXPLOSIVE START",
         "voiceover": "Off the line his acceleration shocked everyone. Most creators would be five meters back already.",
-        "emphasis": ["acceleration", "shocked", "five"]
+        "emphasis": [
+          "acceleration",
+          "shocked",
+          "five"
+        ]
       },
       {
         "id": "truth",
-        "tag": "03 · REALITY CHECK",
+        "tag": "03 \u00b7 REALITY CHECK",
         "callout": "BOLT WAS CRUISING",
         "voiceover": "Then Bolt shifted one gear without even breathing hard. That is the difference between fast and Olympic legend.",
-        "emphasis": ["bolt", "gear", "olympic", "legend"]
+        "emphasis": [
+          "bolt",
+          "gear",
+          "olympic",
+          "legend"
+        ]
       },
       {
         "id": "cta",
-        "tag": "04 · YOUR PICK",
+        "tag": "04 \u00b7 YOUR PICK",
         "callout": "40M REMATCH?",
         "voiceover": "Comment SPEED if he deserves a rematch with spikes on. Follow for more wild viral breakdowns.",
-        "emphasis": ["speed", "rematch", "spikes"]
+        "emphasis": [
+          "speed",
+          "rematch",
+          "spikes"
+        ]
       }
     ]
   },
@@ -62,8 +80,8 @@
     "status": "pending",
     "format": "versus_debate",
     "niche": "scifi_multiverse",
-    "title": "Rick Sanchez vs Thanos vs Doctor Doom — Who Rules the Multiverse?",
-    "topic": "MULTIVERSE DEBATE · 2026",
+    "title": "Rick Sanchez vs Thanos vs Doctor Doom \u2014 Who Rules the Multiverse?",
+    "topic": "MULTIVERSE DEBATE \u00b7 2026",
     "cta_keyword": "DOOM",
     "voice": "en-US-BrianMultilingualNeural",
     "rate": "+7%",
@@ -73,46 +91,102 @@
       "Give all three 48 hours of prep time. Who actually walks out alive?",
       "",
       "Rick Sanchez (portal gun + infinite Ricks) vs Doctor Doom (Avengers: Doomsday)",
-      "Drop your winner below — top comment gets the next matchup!",
+      "Drop your winner below \u2014 top comment gets the next matchup!",
       "Follow for daily Marvel, DC & Rick and Morty debates"
     ],
     "vs_data": {
-      "left": {"name": "RICK SANCHEZ", "sub": "C-137 · Portal Tech", "color": "#22C55E", "badge": "R"},
-      "right": {"name": "DOCTOR DOOM", "sub": "God Emperor · Magic", "color": "#A855F7", "badge": "D"},
+      "left": {
+        "name": "RICK SANCHEZ",
+        "sub": "C-137 \u00b7 Portal Tech",
+        "color": "#22C55E",
+        "badge": "R"
+      },
+      "right": {
+        "name": "DOCTOR DOOM",
+        "sub": "God Emperor \u00b7 Magic",
+        "color": "#A855F7",
+        "badge": "D"
+      },
       "rounds": [
-        {"label": "RAW PREP IQ", "l_val": 98, "r_val": 94, "l_txt": "98", "r_txt": "94", "win": "RICK"},
-        {"label": "MULTIVERSE POWER", "l_val": 86, "r_val": 99, "l_txt": "86", "r_txt": "99", "win": "DOOM"},
-        {"label": "PLOT CHAOS", "l_val": 100, "r_val": 82, "l_txt": "100", "r_txt": "82", "win": "RICK"}
+        {
+          "label": "RAW PREP IQ",
+          "l_val": 98,
+          "r_val": 94,
+          "l_txt": "98",
+          "r_txt": "94",
+          "win": "RICK"
+        },
+        {
+          "label": "MULTIVERSE POWER",
+          "l_val": 86,
+          "r_val": 99,
+          "l_txt": "86",
+          "r_txt": "99",
+          "win": "DOOM"
+        },
+        {
+          "label": "PLOT CHAOS",
+          "l_val": 100,
+          "r_val": 82,
+          "l_txt": "100",
+          "r_txt": "82",
+          "win": "RICK"
+        }
       ],
       "verdict_kicker": "48 HOURS PREP VERDICT",
       "verdict_big": "RICK BY CHAOS",
-      "verdict_sub": "Doom out-scales Thanos — Rick rewrites the rules."
+      "verdict_sub": "Doom out-scales Thanos \u2014 Rick rewrites the rules."
     },
     "beats": [
       {
         "id": "hook",
         "voiceover": "Forget Thanos. Put Rick Sanchez against Doctor Doom with forty-eight hours of prep time.",
-        "emphasis": ["thanos", "rick", "doom", "forty-eight"]
+        "emphasis": [
+          "thanos",
+          "rick",
+          "doom",
+          "forty-eight"
+        ]
       },
       {
         "id": "r1",
         "voiceover": "Round one: raw IQ. Doom built a time machine in a castle. Rick built a multiverse battery for his car.",
-        "emphasis": ["iq", "doom", "rick", "battery"]
+        "emphasis": [
+          "iq",
+          "doom",
+          "rick",
+          "battery"
+        ]
       },
       {
         "id": "r2",
         "voiceover": "Round two: raw power. Doom steals godhood in Avengers Doomsday. Magic plus armor crushes portals straight up.",
-        "emphasis": ["power", "godhood", "doomsday", "magic"]
+        "emphasis": [
+          "power",
+          "godhood",
+          "doomsday",
+          "magic"
+        ]
       },
       {
         "id": "r3",
         "voiceover": "Round three: chaos. Rick freezes time just to win an argument and never fights fair.",
-        "emphasis": ["chaos", "freezes", "argument", "fair"]
+        "emphasis": [
+          "chaos",
+          "freezes",
+          "argument",
+          "fair"
+        ]
       },
       {
         "id": "cta",
         "voiceover": "Verdict: Doom beats Thanos, Rick steals the ending. Comment DOOM if you disagree.",
-        "emphasis": ["verdict", "doom", "rick", "disagree"]
+        "emphasis": [
+          "verdict",
+          "doom",
+          "rick",
+          "disagree"
+        ]
       }
     ]
   },
@@ -122,13 +196,13 @@
     "format": "vox_editorial",
     "niche": "ai_tech",
     "title": "Computers Have 11 Years Left Before This Clock Breaks Everything",
-    "topic": "TECH ALERT · 2.5M TREND",
+    "topic": "TECH ALERT \u00b7 2.5M TREND",
     "cta_keyword": "2038",
     "voice": "en-US-BrianMultilingualNeural",
     "rate": "+7%",
     "source_ref": "https://www.youtube.com/watch?v=I0wufgGa6VI",
     "caption_lines": [
-      "Remember Y2K? The real time bomb is 11 years away — January 19, 2038.",
+      "Remember Y2K? The real time bomb is 11 years away \u2014 January 19, 2038.",
       "",
       "32-bit Unix clocks hit 2,147,483,647 seconds and flip straight to 1901.",
       "Comment 2038 to check if your stack is affected",
@@ -136,8 +210,12 @@
     ],
     "vox_data": {
       "masthead_l": "THE TECH DISPATCH",
-      "masthead_r": "2.5M VIEWS · DEC 2026",
-      "headline_lines": ["COMPUTERS HAVE", "11 YEARS LEFT", "TO COUNT"],
+      "masthead_r": "2.5M VIEWS \u00b7 DEC 2026",
+      "headline_lines": [
+        "COMPUTERS HAVE",
+        "11 YEARS LEFT",
+        "TO COUNT"
+      ],
       "hl_word_1": "11 YEARS",
       "hl_word_2": "COUNT",
       "news_sub": "On January 19, 2038, every unpatched 32-bit Unix clock overflows straight back to 1901.",
@@ -145,28 +223,56 @@
       "receipt_k": "WHAT ACTUALLY BREAKS",
       "receipt_t": "Legacy 32-Bit Systems",
       "rows": [
-        ["ATMs & Card Terminals", "RISK"],
-        ["Car ECUs & Traffic Grids", "RISK"],
-        ["Embedded Routers & IoT", "RISK"],
-        ["Aviation & Satellites", "RISK"]
+        [
+          "ATMs & Card Terminals",
+          "RISK"
+        ],
+        [
+          "Car ECUs & Traffic Grids",
+          "RISK"
+        ],
+        [
+          "Embedded Routers & IoT",
+          "RISK"
+        ],
+        [
+          "Aviation & Satellites",
+          "RISK"
+        ]
       ],
       "tot_lbl": "FLIP TIMESTAMP",
       "tot_val": "03:14 UTC",
       "rcpt_badge": "YEAR 2038 -> RESETS TO 1901",
       "cmp_k": "SIGNED INTEGER LIMIT",
       "cmp_t": "Why 32-Bit Runs Out",
-      "bar_l_tag": "32-BIT · 2038",
-      "bar_r_tag": "64-BIT · 292B YR",
+      "bar_l_tag": "32-BIT \u00b7 2038",
+      "bar_r_tag": "64-BIT \u00b7 292B YR",
       "bar_l_lbl": "Legacy Unix",
       "bar_l_sub": "Max 2.14B seconds",
       "bar_r_lbl": "Modern 64-Bit",
       "bar_r_sub": "Outlives the sun",
       "flow_k": "3 STEPS TO FIX IT",
       "nodes": [
-        ["01", "Audit Databases", "Replace 32-bit INT timestamps with BIGINT"],
-        ["02", "Upgrade Linux Kernel", "Modern 64-bit time_t ships in 5.6+"],
-        ["03", "Test Future Dates", "Run staging clocks past Jan 19, 2038"],
-        ["04", "Patch Embedded Fleet", "Firmware is the hardest tail to replace"]
+        [
+          "01",
+          "Audit Databases",
+          "Replace 32-bit INT timestamps with BIGINT"
+        ],
+        [
+          "02",
+          "Upgrade Linux Kernel",
+          "Modern 64-bit time_t ships in 5.6+"
+        ],
+        [
+          "03",
+          "Test Future Dates",
+          "Run staging clocks past Jan 19, 2038"
+        ],
+        [
+          "04",
+          "Patch Embedded Fleet",
+          "Firmware is the hardest tail to replace"
+        ]
       ],
       "old_price": "JAN 19, 2038",
       "hero_big": "1901",
@@ -176,27 +282,49 @@
       {
         "id": "hook",
         "voiceover": "Computers literally have eleven years left before millions of clocks crash back to nineteen oh one.",
-        "emphasis": ["eleven", "years", "clocks", "crash"]
+        "emphasis": [
+          "eleven",
+          "years",
+          "clocks",
+          "crash"
+        ]
       },
       {
         "id": "receipt",
         "voiceover": "ATMs, older cars, routers, even satellites still run thirty-two bit Unix timestamps hidden deep inside.",
-        "emphasis": ["atms", "routers", "satellites", "thirty-two"]
+        "emphasis": [
+          "atms",
+          "routers",
+          "satellites",
+          "thirty-two"
+        ]
       },
       {
         "id": "bars",
         "voiceover": "A thirty-two bit integer maxes out at two point one billion seconds. Sixty-four bit lasts two hundred ninety billion years.",
-        "emphasis": ["thirty-two", "billion", "sixty-four"]
+        "emphasis": [
+          "thirty-two",
+          "billion",
+          "sixty-four"
+        ]
       },
       {
         "id": "flow",
         "voiceover": "Web servers are mostly ready. The real nightmare is upgrading hardware that nobody has touched in fifteen years.",
-        "emphasis": ["nightmare", "hardware", "fifteen"]
+        "emphasis": [
+          "nightmare",
+          "hardware",
+          "fifteen"
+        ]
       },
       {
         "id": "cta",
         "voiceover": "Y2K was a warm-up. Comment 2038 and tell me if we actually patch it in time.",
-        "emphasis": ["y2k", "2038", "patch"]
+        "emphasis": [
+          "y2k",
+          "2038",
+          "patch"
+        ]
       }
     ]
   },
@@ -206,7 +334,7 @@
     "format": "chat_drama",
     "niche": "scifi_multiverse",
     "title": "POV: Rick Sanchez Texts Batman at 3:14 AM About Doomsday",
-    "topic": "MULTIVERSE DM · 3 AM",
+    "topic": "MULTIVERSE DM \u00b7 3 AM",
     "cta_keyword": "BATMAN",
     "voice": "en-US-BrianMultilingualNeural",
     "rate": "+7%",
@@ -221,41 +349,120 @@
       "date_lbl": "Sunday, Dec 28",
       "time_lbl": "03:14",
       "notifs": [
-        ["R", "#22C55E", "Rick C-137", "3:14 AM · I parked the saucer in your cave"],
-        ["A", "#38BDF8", "Alfred", "3:14 AM · Sir, he drank the wine cellar"],
-        ["D", "#A855F7", "Doctor Doom", "3:15 AM · Who opened a portal in Latveria?"],
-        ["B", "#F59E0B", "Batcomputer", "3:15 AM · Threat level: MULTIVERSE"]
+        [
+          "R",
+          "#22C55E",
+          "Rick C-137",
+          "3:14 AM \u00b7 I parked the saucer in your cave"
+        ],
+        [
+          "A",
+          "#38BDF8",
+          "Alfred",
+          "3:14 AM \u00b7 Sir, he drank the wine cellar"
+        ],
+        [
+          "D",
+          "#A855F7",
+          "Doctor Doom",
+          "3:15 AM \u00b7 Who opened a portal in Latveria?"
+        ],
+        [
+          "B",
+          "#F59E0B",
+          "Batcomputer",
+          "3:15 AM \u00b7 Threat level: MULTIVERSE"
+        ]
       ],
       "contact": "Rick C-137",
       "contact_badge": "R",
       "contact_sub": "Active in Batcave",
-      "chat_ts": "GOTHAM · 03:14 AM",
+      "chat_ts": "GOTHAM \u00b7 03:14 AM",
       "messages": [
-        ["in", "Hey goth-billionaire, I borrowed your Batmobile fusion core."],
-        ["out", "You have 12 seconds to return it."],
-        ["in", "Relax, I upgraded it to kill Doctor Doom."],
-        ["out", "...Fine. Don't touch the Robin suit."]
+        [
+          "in",
+          "Hey goth-billionaire, I borrowed your Batmobile fusion core."
+        ],
+        [
+          "out",
+          "You have 12 seconds to return it."
+        ],
+        [
+          "in",
+          "Relax, I upgraded it to kill Doctor Doom."
+        ],
+        [
+          "out",
+          "...Fine. Don't touch the Robin suit."
+        ]
       ],
       "term_hdr": "BATCOMPUTER // C-137 SCAN",
       "term_tag": "LIVE",
       "logs": [
-        ["03:14", "PORTAL", "Unregistered tear in Bay 3"],
-        ["03:14", "ALCOHOL", "94% detected in visitor"],
-        ["03:15", "IQ SCAN", "Error: exceeds Bruce baseline"],
-        ["03:15", "DOOM", "Incoming ping from Earth-616"],
-        ["STATUS:", "OK", "Protocol: Let them fight"]
+        [
+          "03:14",
+          "PORTAL",
+          "Unregistered tear in Bay 3"
+        ],
+        [
+          "03:14",
+          "ALCOHOL",
+          "94% detected in visitor"
+        ],
+        [
+          "03:15",
+          "IQ SCAN",
+          "Error: exceeds Bruce baseline"
+        ],
+        [
+          "03:15",
+          "DOOM",
+          "Incoming ping from Earth-616"
+        ],
+        [
+          "STATUS:",
+          "OK",
+          "Protocol: Let them fight"
+        ]
       ],
       "card_title": "Multiverse Threat",
       "card_sub": "GOTHAM ALERT LEVEL",
       "cards": [
-        ["D", "#A855F7", "Doctor Doom", "Invasion ETA: 9m", "HIGH"],
-        ["R", "#22C55E", "Rick C-137", "Drunk & Armed", "MAX"],
-        ["B", "#3B82F6", "Batman", "Prep time active", "CALM"]
+        [
+          "D",
+          "#A855F7",
+          "Doctor Doom",
+          "Invasion ETA: 9m",
+          "HIGH"
+        ],
+        [
+          "R",
+          "#22C55E",
+          "Rick C-137",
+          "Drunk & Armed",
+          "MAX"
+        ],
+        [
+          "B",
+          "#3B82F6",
+          "Batman",
+          "Prep time active",
+          "CALM"
+        ]
       ],
       "stats": [
-        ["12s", "TO RETURN"],
-        ["999", "IQ ROOM"],
-        ["0", "SLEEP"]
+        [
+          "12s",
+          "TO RETURN"
+        ],
+        [
+          "999",
+          "IQ ROOM"
+        ],
+        [
+          "0",
+          "SLEEP"
+        ]
       ],
       "cl1": "PART 2:",
       "cl2": "DEADPOOL."
@@ -263,33 +470,57 @@
     "beats": [
       {
         "id": "lockscreen",
-        "banner": "01 · 3:14 AM IN GOTHAM",
+        "banner": "01 \u00b7 3:14 AM IN GOTHAM",
         "voiceover": "Batman gets four alerts at three AM. Rick Sanchez just parked a flying saucer in the Batcave.",
-        "emphasis": ["batman", "three", "rick", "batcave"]
+        "emphasis": [
+          "batman",
+          "three",
+          "rick",
+          "batcave"
+        ]
       },
       {
         "id": "chat",
-        "banner": "02 · LEAKED DM",
+        "banner": "02 \u00b7 LEAKED DM",
         "voiceover": "Rick texts: borrowed your Batmobile core. Batman gives him twelve seconds. Rick says it stops Doctor Doom. Silence.",
-        "emphasis": ["batmobile", "twelve", "doom", "silence"]
+        "emphasis": [
+          "batmobile",
+          "twelve",
+          "doom",
+          "silence"
+        ]
       },
       {
         "id": "ssh",
-        "banner": "03 · BATCOMPUTER SCAN",
+        "banner": "03 \u00b7 BATCOMPUTER SCAN",
         "voiceover": "The Batcomputer scans Rick's blood alcohol and IQ. Both immediately crash the system.",
-        "emphasis": ["batcomputer", "alcohol", "iq", "crash"]
+        "emphasis": [
+          "batcomputer",
+          "alcohol",
+          "iq",
+          "crash"
+        ]
       },
       {
         "id": "stats",
-        "banner": "04 · THREAT RANKING",
+        "banner": "04 \u00b7 THREAT RANKING",
         "voiceover": "Doctor Doom is high threat. Rick is maximum chaos. Batman is somehow still calm.",
-        "emphasis": ["doom", "rick", "chaos", "calm"]
+        "emphasis": [
+          "doom",
+          "rick",
+          "chaos",
+          "calm"
+        ]
       },
       {
         "id": "cta",
-        "banner": "05 · PART TWO",
+        "banner": "05 \u00b7 PART TWO",
         "voiceover": "Comment BATMAN if you want Deadpool added to this group chat next.",
-        "emphasis": ["batman", "deadpool", "chat"]
+        "emphasis": [
+          "batman",
+          "deadpool",
+          "chat"
+        ]
       }
     ]
   },
@@ -298,8 +529,8 @@
     "status": "pending",
     "format": "clip_remix",
     "niche": "streamer_viral",
-    "title": "IShowSpeed x GTA 6 Trailer Hit 4.6M Views — Why It Broke Feeds",
-    "topic": "GTA 6 TREND · 4.6M VIEWS",
+    "title": "IShowSpeed x GTA 6 Trailer Hit 4.6M Views \u2014 Why It Broke Feeds",
+    "topic": "GTA 6 TREND \u00b7 4.6M VIEWS",
     "cta_keyword": "GTA6",
     "voice": "en-US-BrianMultilingualNeural",
     "rate": "+7%",
@@ -311,7 +542,7 @@
       "start_sec": 12,
       "duration_sec": 18,
       "clip_file": "clips/speed_gta6.mp4",
-      "badge": "4.6M VIEWS · GTA 6 HYPE"
+      "badge": "4.6M VIEWS \u00b7 GTA 6 HYPE"
     },
     "caption_lines": [
       "GTA 6 complaints are trending on Google AND Speed's trailer remix hit 4.6M views.",
@@ -323,31 +554,50 @@
     "beats": [
       {
         "id": "hook",
-        "tag": "01 · 4.6M VIEWS",
-        "callout": "SPEED × GTA 6",
+        "tag": "01 \u00b7 4.6M VIEWS",
+        "callout": "SPEED \u00d7 GTA 6",
         "voiceover": "IShowSpeed dropped a GTA 6 trailer edit and it instantly pulled four point six million views.",
-        "emphasis": ["speed", "gta", "four", "million"]
+        "emphasis": [
+          "speed",
+          "gta",
+          "four",
+          "million"
+        ]
       },
       {
         "id": "detail",
-        "tag": "02 · NOSTALGIA + CHAOS",
+        "tag": "02 \u00b7 NOSTALGIA + CHAOS",
         "callout": "PERFECT TIMING",
         "voiceover": "Vice City nostalgia plus Speed's unhinged screaming is literally cheat code pacing for short-form.",
-        "emphasis": ["vice", "nostalgia", "cheat", "pacing"]
+        "emphasis": [
+          "vice",
+          "nostalgia",
+          "cheat",
+          "pacing"
+        ]
       },
       {
         "id": "trend",
-        "tag": "03 · GOOGLE TRENDS",
+        "tag": "03 \u00b7 GOOGLE TRENDS",
         "callout": "STILL #1 SEARCH",
         "voiceover": "With GTA 6 player complaints surging in Google Trends today, anything tied to Vice City rides the wave.",
-        "emphasis": ["complaints", "google", "trends", "wave"]
+        "emphasis": [
+          "complaints",
+          "google",
+          "trends",
+          "wave"
+        ]
       },
       {
         "id": "cta",
-        "tag": "04 · DAY ONE?",
+        "tag": "04 \u00b7 DAY ONE?",
         "callout": "COMMENT GTA6",
         "voiceover": "Comment GTA6 if you're staying up at midnight for the next drop.",
-        "emphasis": ["gta6", "midnight", "drop"]
+        "emphasis": [
+          "gta6",
+          "midnight",
+          "drop"
+        ]
       }
     ]
   },
@@ -357,7 +607,7 @@
     "format": "clip_remix",
     "niche": "animation_scifi",
     "title": "Why This Rick & Morty Clip Hit 2.5M Views in Days",
-    "topic": "ADULT SWIM · 2.5M VIEWS",
+    "topic": "ADULT SWIM \u00b7 2.5M VIEWS",
     "cta_keyword": "RICK",
     "voice": "en-US-BrianMultilingualNeural",
     "rate": "+7%",
@@ -369,7 +619,7 @@
       "start_sec": 20,
       "duration_sec": 18,
       "clip_file": "clips/rick_morty.mp4",
-      "badge": "2.5M VIEWS · ADULT SWIM"
+      "badge": "2.5M VIEWS \u00b7 ADULT SWIM"
     },
     "caption_lines": [
       "Adult Swim knows the exact formula for chaotic 3-second retention.",
@@ -381,31 +631,50 @@
     "beats": [
       {
         "id": "hook",
-        "tag": "01 · 2.5M VIEWS",
+        "tag": "01 \u00b7 2.5M VIEWS",
         "callout": "PURE MULTIVERSE CHAOS",
         "voiceover": "Watch how Rick and Morty traps your brain in less than three seconds.",
-        "emphasis": ["rick", "morty", "traps", "three"]
+        "emphasis": [
+          "rick",
+          "morty",
+          "traps",
+          "three"
+        ]
       },
       {
         "id": "pacing",
-        "tag": "02 · VISUAL WHIPLASH",
+        "tag": "02 \u00b7 VISUAL WHIPLASH",
         "callout": "ZERO DEAD FRAMES",
         "voiceover": "No slow intro. Instant absurd escalation, neon green contrast, and punchline cuts every two seconds.",
-        "emphasis": ["instant", "neon", "contrast", "two"]
+        "emphasis": [
+          "instant",
+          "neon",
+          "contrast",
+          "two"
+        ]
       },
       {
         "id": "loop",
-        "tag": "03 · REWATCH HOOK",
+        "tag": "03 \u00b7 REWATCH HOOK",
         "callout": "120% RETENTION",
         "voiceover": "Viewers miss half the background gags on watch one, so the algorithm rewards the instant replay.",
-        "emphasis": ["background", "gags", "algorithm", "replay"]
+        "emphasis": [
+          "background",
+          "gags",
+          "algorithm",
+          "replay"
+        ]
       },
       {
         "id": "cta",
-        "tag": "04 · NEXT EDIT",
+        "tag": "04 \u00b7 NEXT EDIT",
         "callout": "COMMENT RICK",
         "voiceover": "Comment RICK if you want the exact clip pacing template we copy for sci-fi Reels.",
-        "emphasis": ["rick", "pacing", "template"]
+        "emphasis": [
+          "rick",
+          "pacing",
+          "template"
+        ]
       }
     ]
   },
@@ -414,8 +683,8 @@
     "status": "pending",
     "format": "clip_remix",
     "niche": "scifi_marvel",
-    "title": "Avengers: Doomsday Is #1 Worldwide — The Detail Fans Missed",
-    "topic": "MARVEL #1 · DEC 2026",
+    "title": "Avengers: Doomsday Is #1 Worldwide \u2014 The Detail Fans Missed",
+    "topic": "MARVEL #1 \u00b7 DEC 2026",
     "cta_keyword": "MARVEL",
     "voice": "en-US-BrianMultilingualNeural",
     "rate": "+7%",
@@ -427,10 +696,10 @@
       "start_sec": 2,
       "duration_sec": 15,
       "clip_file": "clips/avengers_doomsday.mp4",
-      "badge": "#1 WORLDWIDE · 2 WEEKS"
+      "badge": "#1 WORLDWIDE \u00b7 2 WEEKS"
     },
     "caption_lines": [
-      "Avengers: Doomsday is #1 worldwide 2 weeks straight — and breakdown videos just topped 3.3M views.",
+      "Avengers: Doomsday is #1 worldwide 2 weeks straight \u2014 and breakdown videos just topped 3.3M views.",
       "",
       "Doom vs Endgame: did Marvel actually stick the landing?",
       "Comment MARVEL with your rating out of 10",
@@ -439,31 +708,49 @@
     "beats": [
       {
         "id": "hook",
-        "tag": "01 · BOX OFFICE #1",
+        "tag": "01 \u00b7 BOX OFFICE #1",
         "callout": "AVENGERS: DOOMSDAY",
         "voiceover": "Avengers Doomsday just hit number one worldwide two weeks straight, and the internet is split in half.",
-        "emphasis": ["doomsday", "number", "one", "split"]
+        "emphasis": [
+          "doomsday",
+          "number",
+          "one",
+          "split"
+        ]
       },
       {
         "id": "buzz",
-        "tag": "02 · 3.3M+ BREAKDOWNS",
+        "tag": "02 \u00b7 3.3M+ BREAKDOWNS",
         "callout": "GOD EMPEROR DOOM",
         "voiceover": "Tony Stark variant theories pulled over three million views while spoiler reviews went viral overnight.",
-        "emphasis": ["stark", "variant", "three", "million"]
+        "emphasis": [
+          "stark",
+          "variant",
+          "three",
+          "million"
+        ]
       },
       {
         "id": "debate",
-        "tag": "03 · FAN VERDICT",
+        "tag": "03 \u00b7 FAN VERDICT",
         "callout": "BETTER THAN ENDGAME?",
         "voiceover": "Half the fanbase calls it peak Marvel. The other half says Doom deserved an entire trilogy.",
-        "emphasis": ["peak", "marvel", "trilogy"]
+        "emphasis": [
+          "peak",
+          "marvel",
+          "trilogy"
+        ]
       },
       {
         "id": "cta",
-        "tag": "04 · RATE IT",
-        "callout": "COMMENT 1–10",
+        "tag": "04 \u00b7 RATE IT",
+        "callout": "COMMENT 1\u201310",
         "voiceover": "Comment MARVEL and your score out of ten. Let's settle this in the replies.",
-        "emphasis": ["marvel", "score", "ten"]
+        "emphasis": [
+          "marvel",
+          "score",
+          "ten"
+        ]
       }
     ]
   },
@@ -473,7 +760,7 @@
     "format": "clip_remix",
     "niche": "scifi_marvel",
     "title": "Franklin Richards Reviving Sue Changed the Entire MCU",
-    "topic": "FANTASTIC FOUR · MCU",
+    "topic": "FANTASTIC FOUR \u00b7 MCU",
     "cta_keyword": "FRANKLIN",
     "voice": "en-US-BrianMultilingualNeural",
     "rate": "+7%",
@@ -485,43 +772,61 @@
       "start_sec": 3,
       "duration_sec": 16,
       "clip_file": "clips/ff_franklin.mp4",
-      "badge": "MARVEL SHORTS · OMEGA LEVEL"
+      "badge": "MARVEL SHORTS \u00b7 OMEGA LEVEL"
     },
     "caption_lines": [
       "The moment Marvel quietly introduced the strongest kid in the entire universe.",
       "",
       "Pocket universes. Reality warping. Franklin Richards makes Thanos look street-level.",
-      "Comment FRANKLIN — can Doctor Doom even stop him?",
+      "Comment FRANKLIN \u2014 can Doctor Doom even stop him?",
       "Follow for daily Marvel & DC lore"
     ],
     "beats": [
       {
         "id": "hook",
-        "tag": "01 · OMEGA ALERT",
+        "tag": "01 \u00b7 OMEGA ALERT",
         "callout": "STRONGER THAN THANOS",
         "voiceover": "This one Fantastic Four scene quietly introduced the most terrifying power in Marvel.",
-        "emphasis": ["fantastic", "four", "terrifying", "power"]
+        "emphasis": [
+          "fantastic",
+          "four",
+          "terrifying",
+          "power"
+        ]
       },
       {
         "id": "power",
-        "tag": "02 · REALITY WARPER",
+        "tag": "02 \u00b7 REALITY WARPER",
         "callout": "FRANKLIN RICHARDS",
         "voiceover": "When Franklin revives Sue, Marvel stops pretending the Infinity Stones were the ceiling.",
-        "emphasis": ["franklin", "sue", "infinity", "ceiling"]
+        "emphasis": [
+          "franklin",
+          "sue",
+          "infinity",
+          "ceiling"
+        ]
       },
       {
         "id": "stakes",
-        "tag": "03 · DOOMSDAY LINK",
+        "tag": "03 \u00b7 DOOMSDAY LINK",
         "callout": "WHO CONTROLS HIM?",
         "voiceover": "Whoever wins Franklin controls entire timelines. No wonder Doom wants the Richards family first.",
-        "emphasis": ["timelines", "doom", "richards"]
+        "emphasis": [
+          "timelines",
+          "doom",
+          "richards"
+        ]
       },
       {
         "id": "cta",
-        "tag": "04 · DEBATE",
+        "tag": "04 \u00b7 DEBATE",
         "callout": "COMMENT FRANKLIN",
         "voiceover": "Comment FRANKLIN if he solos the entire Avengers roster in five seconds.",
-        "emphasis": ["franklin", "solos", "five"]
+        "emphasis": [
+          "franklin",
+          "solos",
+          "five"
+        ]
       }
     ]
   },
@@ -531,7 +836,7 @@
     "format": "clip_remix",
     "niche": "scifi_dc",
     "title": "Why Damian Wayne Is Still DC's Most Savage Robin",
-    "topic": "DC ANIMATION · ROBIN",
+    "topic": "DC ANIMATION \u00b7 ROBIN",
     "cta_keyword": "ROBIN",
     "voice": "en-US-BrianMultilingualNeural",
     "rate": "+7%",
@@ -543,7 +848,7 @@
       "start_sec": 2,
       "duration_sec": 16,
       "clip_file": "clips/dc_damian.mp4",
-      "badge": "DC OFFICIAL · SON OF BATMAN"
+      "badge": "DC OFFICIAL \u00b7 SON OF BATMAN"
     },
     "caption_lines": [
       "Trained by assassins before middle school and talks back straight to Batman.",
@@ -555,31 +860,47 @@
     "beats": [
       {
         "id": "hook",
-        "tag": "01 · SON OF BATMAN",
+        "tag": "01 \u00b7 SON OF BATMAN",
         "callout": "ZERO CHILL ROBIN",
         "voiceover": "Name another ten-year-old who threatens villains and argues straight with Batman.",
-        "emphasis": ["ten-year-old", "villains", "batman"]
+        "emphasis": [
+          "ten-year-old",
+          "villains",
+          "batman"
+        ]
       },
       {
         "id": "lore",
-        "tag": "02 · LEAGUE TRAINED",
+        "tag": "02 \u00b7 LEAGUE TRAINED",
         "callout": "RA'S AL GHUL HEIR",
         "voiceover": "Damian was raised by the League of Assassins before he even stepped inside Wayne Manor.",
-        "emphasis": ["damian", "assassins", "wayne"]
+        "emphasis": [
+          "damian",
+          "assassins",
+          "wayne"
+        ]
       },
       {
         "id": "debate",
-        "tag": "03 · ROBIN WARS",
+        "tag": "03 \u00b7 ROBIN WARS",
         "callout": "NIGHTWING VS DAMIAN",
         "voiceover": "Nightwing has heart. Red Hood has rage. Damian thinks the cowl is already his birthright.",
-        "emphasis": ["nightwing", "hood", "damian", "birthright"]
+        "emphasis": [
+          "nightwing",
+          "hood",
+          "damian",
+          "birthright"
+        ]
       },
       {
         "id": "cta",
-        "tag": "04 · CROWN ONE",
+        "tag": "04 \u00b7 CROWN ONE",
         "callout": "COMMENT ROBIN",
         "voiceover": "Comment ROBIN and settle who actually inherits Gotham.",
-        "emphasis": ["robin", "gotham"]
+        "emphasis": [
+          "robin",
+          "gotham"
+        ]
       }
     ]
   },
@@ -589,7 +910,7 @@
     "format": "clip_remix",
     "niche": "animation_scifi",
     "title": "Why Smiling Friends Pulled 2M Views With Zero Budget Rules",
-    "topic": "ADULT SWIM · 2M VIEWS",
+    "topic": "ADULT SWIM \u00b7 2M VIEWS",
     "cta_keyword": "CHAOS",
     "voice": "en-US-BrianMultilingualNeural",
     "rate": "+7%",
@@ -601,7 +922,7 @@
       "start_sec": 15,
       "duration_sec": 18,
       "clip_file": "clips/smiling_friends.mp4",
-      "badge": "2.0M VIEWS · ADULT SWIM"
+      "badge": "2.0M VIEWS \u00b7 ADULT SWIM"
     },
     "caption_lines": [
       "Smiling Friends mixes 2D cartoons, live-action, and claymation in the same 5 seconds.",
@@ -613,31 +934,48 @@
     "beats": [
       {
         "id": "hook",
-        "tag": "01 · 2M VIEWS",
+        "tag": "01 \u00b7 2M VIEWS",
         "callout": "MIXED-MEDIA GENIUS",
         "voiceover": "Smiling Friends just hit two million views by breaking every single rule of polished animation.",
-        "emphasis": ["smiling", "two", "million", "breaking"]
+        "emphasis": [
+          "smiling",
+          "two",
+          "million",
+          "breaking"
+        ]
       },
       {
         "id": "trick",
-        "tag": "02 · PATTERN BREAK",
+        "tag": "02 \u00b7 PATTERN BREAK",
         "callout": "2D + 3D + REAL",
         "voiceover": "They slam cheap doodles next to hyper-real faces. Your eyes physically cannot predict the next cut.",
-        "emphasis": ["doodles", "hyper-real", "predict"]
+        "emphasis": [
+          "doodles",
+          "hyper-real",
+          "predict"
+        ]
       },
       {
         "id": "lesson",
-        "tag": "03 · CREATOR SECRET",
+        "tag": "03 \u00b7 CREATOR SECRET",
         "callout": "IMPERFECT WINS",
         "voiceover": "While everyone copies sterile AI templates, chaotic human timing owns the 2026 feed.",
-        "emphasis": ["sterile", "chaotic", "2026"]
+        "emphasis": [
+          "sterile",
+          "chaotic",
+          "2026"
+        ]
       },
       {
         "id": "cta",
-        "tag": "04 · TRY IT",
+        "tag": "04 \u00b7 TRY IT",
         "callout": "COMMENT CHAOS",
         "voiceover": "Comment CHAOS and steal the mixed-media retention formula for your next clip.",
-        "emphasis": ["chaos", "mixed-media", "retention"]
+        "emphasis": [
+          "chaos",
+          "mixed-media",
+          "retention"
+        ]
       }
     ]
   },
@@ -647,7 +985,7 @@
     "format": "vox_editorial",
     "niche": "ai_brainrot",
     "title": "Why AI Monkey Vlogs Pull 10M+ Views While Normal AI Fails",
-    "topic": "VIRAL ANATOMY · 2026",
+    "topic": "VIRAL ANATOMY \u00b7 2026",
     "cta_keyword": "MONKEY",
     "voice": "en-US-BrianMultilingualNeural",
     "rate": "+7%",
@@ -660,8 +998,12 @@
     ],
     "vox_data": {
       "masthead_l": "VIRAL LAB REPORT",
-      "masthead_r": "BRAINROT · 2026",
-      "headline_lines": ["WHY AI MONKEYS", "BEAT $50,000", "AI AD AGENCIES"],
+      "masthead_r": "BRAINROT \u00b7 2026",
+      "headline_lines": [
+        "WHY AI MONKEYS",
+        "BEAT $50,000",
+        "AI AD AGENCIES"
+      ],
       "hl_word_1": "AI MONKEYS",
       "hl_word_2": "$50,000",
       "news_sub": "Selfie-cam primates with deadpan voices hijack the scroll reflex in under 1.2 seconds.",
@@ -669,28 +1011,56 @@
       "receipt_k": "STOP-SCROLL ANATOMY",
       "receipt_t": "The 4 Brainrot Triggers",
       "rows": [
-        ["Impossible Visual Subject", "+48%"],
-        ["Handheld Selfie-Cam Shake", "+31%"],
-        ["Deadpan Serious Narration", "+27%"],
-        ["Seamless Loop Ending", "+40%"]
+        [
+          "Impossible Visual Subject",
+          "+48%"
+        ],
+        [
+          "Handheld Selfie-Cam Shake",
+          "+31%"
+        ],
+        [
+          "Deadpan Serious Narration",
+          "+27%"
+        ],
+        [
+          "Seamless Loop Ending",
+          "+40%"
+        ]
       ],
       "tot_lbl": "AVG HOOK HOLD",
       "tot_val": "78% @ 3s",
       "rcpt_badge": "ABSURD + RELATABLE = SHARES",
       "cmp_k": "3-SECOND RETENTION",
       "cmp_t": "Polished AI vs Chaos AI",
-      "bar_l_tag": "CORPORATE · 22%",
-      "bar_r_tag": "MONKEY POV · 78%",
+      "bar_l_tag": "CORPORATE \u00b7 22%",
+      "bar_r_tag": "MONKEY POV \u00b7 78%",
       "bar_l_lbl": "Stock AI Explainer",
       "bar_l_sub": "Looks like an ad",
       "bar_r_lbl": "Surreal Animal POV",
       "bar_r_sub": "Triggers instant send",
       "flow_k": "4-STEP MONKEY RECIPE",
       "nodes": [
-        ["01", "Relatable Complaint", "Monkey ranting about rent, Wi-Fi, or Mondays"],
-        ["02", "Selfie Lens Prompt", "Wide-angle iPhone vlog, harsh daylight, grainy"],
-        ["03", "Fast Caption Pops", "3 words max per pill, color-coded punchlines"],
-        ["04", "Loop Last Sentence", "End right back into frame one seamlessly"]
+        [
+          "01",
+          "Relatable Complaint",
+          "Monkey ranting about rent, Wi-Fi, or Mondays"
+        ],
+        [
+          "02",
+          "Selfie Lens Prompt",
+          "Wide-angle iPhone vlog, harsh daylight, grainy"
+        ],
+        [
+          "03",
+          "Fast Caption Pops",
+          "3 words max per pill, color-coded punchlines"
+        ],
+        [
+          "04",
+          "Loop Last Sentence",
+          "End right back into frame one seamlessly"
+        ]
       ],
       "old_price": "200 VIEWS",
       "hero_big": "10M+",
@@ -700,27 +1070,50 @@
       {
         "id": "hook",
         "voiceover": "An AI monkey holding a selfie stick gets ten million views while fifty-thousand dollar ads die at two hundred.",
-        "emphasis": ["monkey", "ten", "million", "two"]
+        "emphasis": [
+          "monkey",
+          "ten",
+          "million",
+          "two"
+        ]
       },
       {
         "id": "receipt",
         "voiceover": "It works because your brain sees four signals at once: impossible subject, shaky phone cam, deadpan voice, and instant loop.",
-        "emphasis": ["four", "impossible", "shaky", "loop"]
+        "emphasis": [
+          "four",
+          "impossible",
+          "shaky",
+          "loop"
+        ]
       },
       {
         "id": "bars",
         "voiceover": "Polished stock AI smells like an ad and gets swiped in half a second. Absurd animal POV holds seventy-eight percent.",
-        "emphasis": ["swiped", "absurd", "seventy-eight"]
+        "emphasis": [
+          "swiped",
+          "absurd",
+          "seventy-eight"
+        ]
       },
       {
         "id": "flow",
         "voiceover": "Give the monkey a boring human problem like Monday rent. Shoot it like a real phone vlog. Loop the final word.",
-        "emphasis": ["human", "problem", "vlog", "loop"]
+        "emphasis": [
+          "human",
+          "problem",
+          "vlog",
+          "loop"
+        ]
       },
       {
         "id": "cta",
         "voiceover": "Comment MONKEY and I'll drop the exact prompt blueprint.",
-        "emphasis": ["monkey", "prompt", "blueprint"]
+        "emphasis": [
+          "monkey",
+          "prompt",
+          "blueprint"
+        ]
       }
     ]
   },
@@ -729,8 +1122,8 @@
     "status": "pending",
     "format": "vox_editorial",
     "niche": "ai_tech",
-    "title": "OpenAI vs Anthropic vs Gemini — The $1T War Just Escalated",
-    "topic": "AI WAR · 2.7M TREND",
+    "title": "OpenAI vs Anthropic vs Gemini \u2014 The $1T War Just Escalated",
+    "topic": "AI WAR \u00b7 2.7M TREND",
     "cta_keyword": "MODELS",
     "voice": "en-US-BrianMultilingualNeural",
     "rate": "+7%",
@@ -744,8 +1137,12 @@
     ],
     "vox_data": {
       "masthead_l": "AI FRONTIER BRIEF",
-      "masthead_r": "5.3M VIEWS · DEC 2026",
-      "headline_lines": ["THE TRILLION", "DOLLAR AI WAR", "JUST BROKE OUT"],
+      "masthead_r": "5.3M VIEWS \u00b7 DEC 2026",
+      "headline_lines": [
+        "THE TRILLION",
+        "DOLLAR AI WAR",
+        "JUST BROKE OUT"
+      ],
       "hl_word_1": "TRILLION",
       "hl_word_2": "BROKE OUT",
       "news_sub": "Three frontier labs are shipping weekly releases aimed straight at autonomous agents.",
@@ -753,28 +1150,56 @@
       "receipt_k": "HOW THEY SPLIT THE CROWN",
       "receipt_t": "Who Wins What Right Now",
       "rows": [
-        ["Autonomous Coding", "CLAUDE / ASTRA"],
-        ["Multimodal + Video", "GEMINI 4"],
-        ["Consumer Reach", "OPENAI"],
-        ["Open-Weight Cost", "OPEN MODELS"]
+        [
+          "Autonomous Coding",
+          "CLAUDE / ASTRA"
+        ],
+        [
+          "Multimodal + Video",
+          "GEMINI 4"
+        ],
+        [
+          "Consumer Reach",
+          "OPENAI"
+        ],
+        [
+          "Open-Weight Cost",
+          "OPEN MODELS"
+        ]
       ],
       "tot_lbl": "PRICE DIRECTION",
       "tot_val": "-> $0",
       "rcpt_badge": "INTELLIGENCE IS COMMODITIZING",
       "cmp_k": "YOUTUBE INTEREST SPIKE",
       "cmp_t": "Why Creators Care Now",
-      "bar_l_tag": "2024 CHAT · 1×",
-      "bar_r_tag": "2026 AGENTS · 5×",
+      "bar_l_tag": "2024 CHAT \u00b7 1\u00d7",
+      "bar_r_tag": "2026 AGENTS \u00b7 5\u00d7",
       "bar_l_lbl": "Prompt Chatbots",
       "bar_l_sub": "Copy-paste answers",
       "bar_r_lbl": "Autonomous Loops",
       "bar_r_sub": "Ships apps & Reels 24/7",
       "flow_k": "SMART BUILDER STACK",
       "nodes": [
-        ["01", "Plan With Strongest", "Pick the top reasoning model for architecture"],
-        ["02", "Execute Fast/Cheap", "Route repetitive edits to smaller fast tiers"],
-        ["03", "Automate via Cron", "Run headless agents without babysitting"],
-        ["04", "Own Your Outputs", "Keep scripts & queues in plain Git repos"]
+        [
+          "01",
+          "Plan With Strongest",
+          "Pick the top reasoning model for architecture"
+        ],
+        [
+          "02",
+          "Execute Fast/Cheap",
+          "Route repetitive edits to smaller fast tiers"
+        ],
+        [
+          "03",
+          "Automate via Cron",
+          "Run headless agents without babysitting"
+        ],
+        [
+          "04",
+          "Own Your Outputs",
+          "Keep scripts & queues in plain Git repos"
+        ]
       ],
       "old_price": "1 MODEL",
       "hero_big": "ROUTER",
@@ -783,28 +1208,52 @@
     "beats": [
       {
         "id": "hook",
-        "voiceover": "OpenAI, Anthropic, and Google just triggered a trillion-dollar model war — and creators are the biggest winners.",
-        "emphasis": ["openai", "anthropic", "google", "trillion-dollar"]
+        "voiceover": "OpenAI, Anthropic, and Google just triggered a trillion-dollar model war \u2014 and creators are the biggest winners.",
+        "emphasis": [
+          "openai",
+          "anthropic",
+          "google",
+          "trillion-dollar"
+        ]
       },
       {
         "id": "receipt",
         "voiceover": "Every lab owns a lane: coding agents, native multimodal video, massive consumer reach, or dirt-cheap open weights.",
-        "emphasis": ["coding", "multimodal", "reach", "open"]
+        "emphasis": [
+          "coding",
+          "multimodal",
+          "reach",
+          "open"
+        ]
       },
       {
         "id": "bars",
         "voiceover": "Nobody cares about chat boxes anymore. Twenty-twenty-six belongs to agents that run loops while you sleep.",
-        "emphasis": ["chat", "agents", "loops", "sleep"]
+        "emphasis": [
+          "chat",
+          "agents",
+          "loops",
+          "sleep"
+        ]
       },
       {
         "id": "flow",
         "voiceover": "Stop marrying one subscription. Keep your scripts in Git, route hard thinking high, and cheap tasks low.",
-        "emphasis": ["subscription", "git", "route", "cheap"]
+        "emphasis": [
+          "subscription",
+          "git",
+          "route",
+          "cheap"
+        ]
       },
       {
         "id": "cta",
         "voiceover": "Comment MODELS with the single AI you refuse to cancel.",
-        "emphasis": ["models", "refuse", "cancel"]
+        "emphasis": [
+          "models",
+          "refuse",
+          "cancel"
+        ]
       }
     ]
   },
@@ -814,7 +1263,7 @@
     "format": "chat_drama",
     "niche": "streamer_viral",
     "title": "POV: IShowSpeed Gets Added to the Avengers Group Chat",
-    "topic": "AVENGERS GC · 02:11 AM",
+    "topic": "AVENGERS GC \u00b7 02:11 AM",
     "cta_keyword": "AVENGERS",
     "voice": "en-US-BrianMultilingualNeural",
     "rate": "+7%",
@@ -829,41 +1278,120 @@
       "date_lbl": "Monday, Dec 28",
       "time_lbl": "02:11",
       "notifs": [
-        ["S", "#EF4444", "IShowSpeed", "02:11 AM · BRO WHERE IS RONALDO?!"],
-        ["T", "#F59E0B", "Iron Man", "02:11 AM · Wrong number. Kicking now."],
-        ["H", "#22C55E", "Thor", "02:12 AM · Let the tiny loud warrior stay"],
-        ["D", "#A855F7", "Doctor Doom", "02:12 AM · Why is he barking at me"]
+        [
+          "S",
+          "#EF4444",
+          "IShowSpeed",
+          "02:11 AM \u00b7 BRO WHERE IS RONALDO?!"
+        ],
+        [
+          "T",
+          "#F59E0B",
+          "Iron Man",
+          "02:11 AM \u00b7 Wrong number. Kicking now."
+        ],
+        [
+          "H",
+          "#22C55E",
+          "Thor",
+          "02:12 AM \u00b7 Let the tiny loud warrior stay"
+        ],
+        [
+          "D",
+          "#A855F7",
+          "Doctor Doom",
+          "02:12 AM \u00b7 Why is he barking at me"
+        ]
       ],
       "contact": "Earth's Mightiest GC",
       "contact_badge": "A",
-      "contact_sub": "6 online · 1 chaos",
-      "chat_ts": "DOOMSDAY · 02:11 AM",
+      "contact_sub": "6 online \u00b7 1 chaos",
+      "chat_ts": "DOOMSDAY \u00b7 02:11 AM",
       "messages": [
-        ["in", "SEWEY! Why am I in a group with purple armor dude?"],
-        ["out", "Doom is invading Earth. Silence."],
-        ["in", "Bet. Tell Doom race me 40m right now."],
-        ["out", "Wait... why did Doom leave the chat?"]
+        [
+          "in",
+          "SEWEY! Why am I in a group with purple armor dude?"
+        ],
+        [
+          "out",
+          "Doom is invading Earth. Silence."
+        ],
+        [
+          "in",
+          "Bet. Tell Doom race me 40m right now."
+        ],
+        [
+          "out",
+          "Wait... why did Doom leave the chat?"
+        ]
       ],
       "term_hdr": "JARVIS // CHAT MODERATION",
       "term_tag": "CHAOS",
       "logs": [
-        ["02:11", "JOIN", "IShowSpeed added by Peter"],
-        ["02:11", "AUDIO", "Peak volume: 142 dB detected"],
-        ["02:12", "BACKFLIP", "Dodge rate vs laser: 98%"],
-        ["02:12", "DOOM", "Status changed: Confused"],
-        ["RESULT:", "OK", "Doomsday delayed 48h"]
+        [
+          "02:11",
+          "JOIN",
+          "IShowSpeed added by Peter"
+        ],
+        [
+          "02:11",
+          "AUDIO",
+          "Peak volume: 142 dB detected"
+        ],
+        [
+          "02:12",
+          "BACKFLIP",
+          "Dodge rate vs laser: 98%"
+        ],
+        [
+          "02:12",
+          "DOOM",
+          "Status changed: Confused"
+        ],
+        [
+          "RESULT:",
+          "OK",
+          "Doomsday delayed 48h"
+        ]
       ],
       "card_title": "Doomsday Squad",
       "card_sub": "REVISED POWER RANKING",
       "cards": [
-        ["S", "#EF4444", "IShowSpeed", "Backflip + Bark", "MVP"],
-        ["T", "#38BDF8", "Thor", "Thunder buff", "ALLY"],
-        ["D", "#A855F7", "Doctor Doom", "Left the chat", "L"]
+        [
+          "S",
+          "#EF4444",
+          "IShowSpeed",
+          "Backflip + Bark",
+          "MVP"
+        ],
+        [
+          "T",
+          "#38BDF8",
+          "Thor",
+          "Thunder buff",
+          "ALLY"
+        ],
+        [
+          "D",
+          "#A855F7",
+          "Doctor Doom",
+          "Left the chat",
+          "L"
+        ]
       ],
       "stats": [
-        ["142dB", "LOUDNESS"],
-        ["98%", "BACKFLIP"],
-        ["1", "RAGEQUIT"]
+        [
+          "142dB",
+          "LOUDNESS"
+        ],
+        [
+          "98%",
+          "BACKFLIP"
+        ],
+        [
+          "1",
+          "RAGEQUIT"
+        ]
       ],
       "cl1": "HE WINS",
       "cl2": "BY BARK."
@@ -871,33 +1399,56 @@
     "beats": [
       {
         "id": "lockscreen",
-        "banner": "01 · 02:11 AM LEAK",
+        "banner": "01 \u00b7 02:11 AM LEAK",
         "voiceover": "Spider-Man accidentally added IShowSpeed into the Avengers Doomsday emergency group chat.",
-        "emphasis": ["spider-man", "speed", "doomsday", "chat"]
+        "emphasis": [
+          "spider-man",
+          "speed",
+          "doomsday",
+          "chat"
+        ]
       },
       {
         "id": "chat",
-        "banner": "02 · REAL CHAOS",
+        "banner": "02 \u00b7 REAL CHAOS",
         "voiceover": "Speed instantly asks where Ronaldo is, challenges Doctor Doom to a sprint, and somehow makes Doom leave the chat.",
-        "emphasis": ["ronaldo", "doom", "sprint", "leave"]
+        "emphasis": [
+          "ronaldo",
+          "doom",
+          "sprint",
+          "leave"
+        ]
       },
       {
         "id": "ssh",
-        "banner": "03 · JARVIS REPORT",
+        "banner": "03 \u00b7 JARVIS REPORT",
         "voiceover": "Jarvis logs one hundred forty-two decibels, a ninety-eight percent backflip dodge rate, and invasion delayed forty-eight hours.",
-        "emphasis": ["jarvis", "decibels", "backflip", "delayed"]
+        "emphasis": [
+          "jarvis",
+          "decibels",
+          "backflip",
+          "delayed"
+        ]
       },
       {
         "id": "stats",
-        "banner": "04 · NEW AVENGER",
+        "banner": "04 \u00b7 NEW AVENGER",
         "voiceover": "Earth's mightiest lineup just changed forever.",
-        "emphasis": ["mightiest", "lineup", "forever"]
+        "emphasis": [
+          "mightiest",
+          "lineup",
+          "forever"
+        ]
       },
       {
         "id": "cta",
-        "banner": "05 · NEXT EPISODE",
+        "banner": "05 \u00b7 NEXT EPISODE",
         "voiceover": "Comment AVENGERS if Rick Sanchez joins the chat in part two.",
-        "emphasis": ["avengers", "rick", "part"]
+        "emphasis": [
+          "avengers",
+          "rick",
+          "part"
+        ]
       }
     ]
   },
@@ -907,7 +1458,7 @@
     "format": "vox_editorial",
     "niche": "ai_creator",
     "title": "Why 90% of AI Faceless Channels Die at 200 Views",
-    "topic": "CREATOR REALITY · 2026",
+    "topic": "CREATOR REALITY \u00b7 2026",
     "cta_keyword": "VIEWS",
     "voice": "en-US-BrianMultilingualNeural",
     "rate": "+7%",
@@ -921,36 +1472,68 @@
     "vox_data": {
       "masthead_l": "GROWTH AUTOPSY",
       "masthead_r": "50K ROADMAP",
-      "headline_lines": ["WHY 90% OF AI", "CHANNELS DIE AT", "200 VIEWS"],
+      "headline_lines": [
+        "WHY 90% OF AI",
+        "CHANNELS DIE AT",
+        "200 VIEWS"
+      ],
       "hl_word_1": "90% OF AI",
       "hl_word_2": "200 VIEWS",
-      "news_sub": "Algorithms don't punish AI tools — they punish boring topics nobody searched for today.",
+      "news_sub": "Algorithms don't punish AI tools \u2014 they punish boring topics nobody searched for today.",
       "stamp": "TRUTH",
       "receipt_k": "WHY YOUR REEL STALLED",
       "receipt_t": "The 4 Silent Killers",
       "rows": [
-        ["Evergreen Generic Topic", "DEAD"],
-        ["Slow 3-Second Intro", "DEAD"],
-        ["Static Slideshow Visual", "DEAD"],
-        ["No Debate or CTA Loop", "DEAD"]
+        [
+          "Evergreen Generic Topic",
+          "DEAD"
+        ],
+        [
+          "Slow 3-Second Intro",
+          "DEAD"
+        ],
+        [
+          "Static Slideshow Visual",
+          "DEAD"
+        ],
+        [
+          "No Debate or CTA Loop",
+          "DEAD"
+        ]
       ],
       "tot_lbl": "TYPICAL REACH",
       "tot_val": "204 views",
       "rcpt_badge": "TREND + FRICTION = DISTRIBUTION",
       "cmp_k": "AVERAGE FIRST-HOUR PUSH",
       "cmp_t": "Generic vs Trend-Jack",
-      "bar_l_tag": "GENERIC · 200",
-      "bar_r_tag": "TREND · 50K+",
+      "bar_l_tag": "GENERIC \u00b7 200",
+      "bar_r_tag": "TREND \u00b7 50K+",
       "bar_l_lbl": "Random AI Tips",
       "bar_l_sub": "Zero search demand",
       "bar_r_lbl": "Live Trend + Clip",
       "bar_r_sub": "Built-in fandom push",
       "flow_k": "THE 2026 FIX",
       "nodes": [
-        ["01", "Scout Live Outliers", "Only script topics already spiking 2x+"],
-        ["02", "Borrow Massive Fandoms", "Marvel, DC, GTA 6, AI wars, big streamers"],
-        ["03", "Hook Under 1.5 Seconds", "State the conflict in frame one"],
-        ["04", "Ship 2–3 Tests Daily", "Kill losers, double down on winners"]
+        [
+          "01",
+          "Scout Live Outliers",
+          "Only script topics already spiking 2x+"
+        ],
+        [
+          "02",
+          "Borrow Massive Fandoms",
+          "Marvel, DC, GTA 6, AI wars, big streamers"
+        ],
+        [
+          "03",
+          "Hook Under 1.5 Seconds",
+          "State the conflict in frame one"
+        ],
+        [
+          "04",
+          "Ship 2\u20133 Tests Daily",
+          "Kill losers, double down on winners"
+        ]
       ],
       "old_price": "200 VIEWS",
       "hero_big": "50K+",
@@ -959,28 +1542,52 @@
     "beats": [
       {
         "id": "hook",
-        "voiceover": "Ninety percent of AI channels die at two hundred views — not because of AI, but because nobody cares about their topic.",
-        "emphasis": ["ninety", "two", "hundred", "topic"]
+        "voiceover": "Ninety percent of AI channels die at two hundred views \u2014 not because of AI, but because nobody cares about their topic.",
+        "emphasis": [
+          "ninety",
+          "two",
+          "hundred",
+          "topic"
+        ]
       },
       {
         "id": "receipt",
         "voiceover": "Generic quotes, slow intros, static slides, and zero conflict tell the algorithm to bury your video immediately.",
-        "emphasis": ["generic", "slow", "static", "bury"]
+        "emphasis": [
+          "generic",
+          "slow",
+          "static",
+          "bury"
+        ]
       },
       {
         "id": "bars",
         "voiceover": "Random tips fight uphill for two hundred views. Riding a live trend with a massive fandom starts with built-in velocity.",
-        "emphasis": ["random", "live", "trend", "velocity"]
+        "emphasis": [
+          "random",
+          "live",
+          "trend",
+          "velocity"
+        ]
       },
       {
         "id": "flow",
         "voiceover": "Scout real outliers every morning, borrow hot franchises, start with conflict, and ship two tests a day.",
-        "emphasis": ["outliers", "franchises", "conflict", "daily"]
+        "emphasis": [
+          "outliers",
+          "franchises",
+          "conflict",
+          "daily"
+        ]
       },
       {
         "id": "cta",
         "voiceover": "Comment VIEWS if you want our open-source trend scout repo.",
-        "emphasis": ["views", "open-source", "scout"]
+        "emphasis": [
+          "views",
+          "open-source",
+          "scout"
+        ]
       }
     ]
   },
@@ -989,8 +1596,8 @@
     "status": "pending",
     "format": "versus_debate",
     "niche": "scifi_dc",
-    "title": "Batman vs Iron Man — Zero Suits, Zero Money, Pure IQ",
-    "topic": "DC VS MARVEL · CLASSIC",
+    "title": "Batman vs Iron Man \u2014 Zero Suits, Zero Money, Pure IQ",
+    "topic": "DC VS MARVEL \u00b7 CLASSIC",
     "cta_keyword": "IQ",
     "voice": "en-US-BrianMultilingualNeural",
     "rate": "+7%",
@@ -999,17 +1606,48 @@
     "caption_lines": [
       "Strip the armor. Strip the Batmobile. Lock both in an empty warehouse.",
       "",
-      "Who builds a win first — Bruce Wayne or Tony Stark?",
+      "Who builds a win first \u2014 Bruce Wayne or Tony Stark?",
       "Comment IQ with your winner!",
       "Follow for daily Marvel vs DC battles"
     ],
     "vs_data": {
-      "left": {"name": "BATMAN", "sub": "Bruce Wayne · DC", "color": "#38BDF8", "badge": "B"},
-      "right": {"name": "IRON MAN", "sub": "Tony Stark · Marvel", "color": "#EF4444", "badge": "I"},
+      "left": {
+        "name": "BATMAN",
+        "sub": "Bruce Wayne \u00b7 DC",
+        "color": "#38BDF8",
+        "badge": "B"
+      },
+      "right": {
+        "name": "IRON MAN",
+        "sub": "Tony Stark \u00b7 Marvel",
+        "color": "#EF4444",
+        "badge": "I"
+      },
       "rounds": [
-        {"label": "HAND TO HAND", "l_val": 99, "r_val": 52, "l_txt": "99", "r_txt": "52", "win": "BATMAN"},
-        {"label": "CAVE ENGINEERING", "l_val": 82, "r_val": 99, "l_txt": "82", "r_txt": "99", "win": "IRON MAN"},
-        {"label": "STRATEGY / TRAP", "l_val": 97, "r_val": 88, "l_txt": "97", "r_txt": "88", "win": "BATMAN"}
+        {
+          "label": "HAND TO HAND",
+          "l_val": 99,
+          "r_val": 52,
+          "l_txt": "99",
+          "r_txt": "52",
+          "win": "BATMAN"
+        },
+        {
+          "label": "CAVE ENGINEERING",
+          "l_val": 82,
+          "r_val": 99,
+          "l_txt": "82",
+          "r_txt": "99",
+          "win": "IRON MAN"
+        },
+        {
+          "label": "STRATEGY / TRAP",
+          "l_val": 97,
+          "r_val": 88,
+          "l_txt": "97",
+          "r_txt": "88",
+          "win": "BATMAN"
+        }
       ],
       "verdict_kicker": "NO-SUIT VERDICT",
       "verdict_big": "BRUCE IN 90s",
@@ -1019,27 +1657,52 @@
       {
         "id": "hook",
         "voiceover": "No armor. No Batcave. No billions. Batman versus Iron Man locked in an empty warehouse.",
-        "emphasis": ["armor", "batman", "iron", "warehouse"]
+        "emphasis": [
+          "armor",
+          "batman",
+          "iron",
+          "warehouse"
+        ]
       },
       {
         "id": "r1",
         "voiceover": "Round one: pure combat. Bruce mastered one hundred twenty-seven martial arts. Tony barely survives without Friday.",
-        "emphasis": ["combat", "bruce", "martial", "tony"]
+        "emphasis": [
+          "combat",
+          "bruce",
+          "martial",
+          "tony"
+        ]
       },
       {
         "id": "r2",
         "voiceover": "Round two: inventing under pressure. Tony built an arc reactor in a cave with scraps. Engineering goes to Stark.",
-        "emphasis": ["reactor", "cave", "scraps", "stark"]
+        "emphasis": [
+          "reactor",
+          "cave",
+          "scraps",
+          "stark"
+        ]
       },
       {
         "id": "r3",
         "voiceover": "Round three: tactics. Bruce predicts Tony's ego before the fight even starts.",
-        "emphasis": ["tactics", "predicts", "ego", "starts"]
+        "emphasis": [
+          "tactics",
+          "predicts",
+          "ego",
+          "starts"
+        ]
       },
       {
         "id": "cta",
         "voiceover": "Bruce takes it in ninety seconds. Comment IQ if Tony still finds a way.",
-        "emphasis": ["bruce", "ninety", "iq", "tony"]
+        "emphasis": [
+          "bruce",
+          "ninety",
+          "iq",
+          "tony"
+        ]
       }
     ]
   },
@@ -1049,7 +1712,7 @@
     "format": "vox_editorial",
     "niche": "gaming_trend",
     "title": "Why GTA 6 Player Complaints Are Trending Right Now",
-    "topic": "GOOGLE TRENDS · GAMING",
+    "topic": "GOOGLE TRENDS \u00b7 GAMING",
     "cta_keyword": "VICE",
     "voice": "en-US-BrianMultilingualNeural",
     "rate": "+7%",
@@ -1057,13 +1720,17 @@
       "\"GTA 6 player complaints fix\" just spiked on US Google Trends today.",
       "",
       "Why the biggest game launch in history still can't dodge community pushback.",
-      "Comment VICE — overhyped or greatest game ever?",
+      "Comment VICE \u2014 overhyped or greatest game ever?",
       "Follow for daily trending breakdowns"
     ],
     "vox_data": {
       "masthead_l": "TREND RADAR",
-      "masthead_r": "GOOGLE US · LIVE",
-      "headline_lines": ["GTA 6 PLAYERS", "JUST DEMANDED", "A MASSIVE FIX"],
+      "masthead_r": "GOOGLE US \u00b7 LIVE",
+      "headline_lines": [
+        "GTA 6 PLAYERS",
+        "JUST DEMANDED",
+        "A MASSIVE FIX"
+      ],
       "hl_word_1": "DEMANDED",
       "hl_word_2": "MASSIVE FIX",
       "news_sub": "Search spikes show every mega-launch gets judged on day-one bugs, pacing, and pricing.",
@@ -1071,28 +1738,56 @@
       "receipt_k": "TOP PLAYER COMPLAINTS",
       "receipt_t": "What Gamers Hate Most",
       "rows": [
-        ["Heavy Install & Storage", "#1"],
-        ["Online Economy Grind", "#2"],
-        ["Slow Menu Friction", "#3"],
-        ["Launch Patch Delays", "#4"]
+        [
+          "Heavy Install & Storage",
+          "#1"
+        ],
+        [
+          "Online Economy Grind",
+          "#2"
+        ],
+        [
+          "Slow Menu Friction",
+          "#3"
+        ],
+        [
+          "Launch Patch Delays",
+          "#4"
+        ]
       ],
       "tot_lbl": "HYPE STANDARD",
       "tot_val": "10+ YEARS",
       "rcpt_badge": "HIGH HYPE = ZERO MERCY",
       "cmp_k": "LAUNCH EXPECTATION GAP",
       "cmp_t": "Normal Game vs GTA 6",
-      "bar_l_tag": "NORMAL · 1×",
-      "bar_r_tag": "GTA 6 · 10×",
+      "bar_l_tag": "NORMAL \u00b7 1\u00d7",
+      "bar_r_tag": "GTA 6 \u00b7 10\u00d7",
       "bar_l_lbl": "Typical AAA Title",
       "bar_l_sub": "Minor launch buzz",
       "bar_r_lbl": "Rockstar Launch",
       "bar_r_sub": "Every flaw hits headlines",
       "flow_k": "WHY THIS GOES VIRAL",
       "nodes": [
-        ["01", "Search Spike First", "Catch Google Trends queries while fresh"],
-        ["02", "Name The Friction", "Complaints outperform praise 3 to 1"],
-        ["03", "Ask A Binary Vote", "Overhyped vs GOAT sparks instant comments"],
-        ["04", "Drop Follow-Up Patch", "Part 2 when Rockstar replies"]
+        [
+          "01",
+          "Search Spike First",
+          "Catch Google Trends queries while fresh"
+        ],
+        [
+          "02",
+          "Name The Friction",
+          "Complaints outperform praise 3 to 1"
+        ],
+        [
+          "03",
+          "Ask A Binary Vote",
+          "Overhyped vs GOAT sparks instant comments"
+        ],
+        [
+          "04",
+          "Drop Follow-Up Patch",
+          "Part 2 when Rockstar replies"
+        ]
       ],
       "old_price": "SILENCE",
       "hero_big": "PATCH",
@@ -1101,28 +1796,51 @@
     "beats": [
       {
         "id": "hook",
-        "voiceover": "GTA 6 player complaints just spiked on Google Trends — and honestly, ten years of hype leaves zero mercy.",
-        "emphasis": ["gta", "complaints", "trends", "mercy"]
+        "voiceover": "GTA 6 player complaints just spiked on Google Trends \u2014 and honestly, ten years of hype leaves zero mercy.",
+        "emphasis": [
+          "gta",
+          "complaints",
+          "trends",
+          "mercy"
+        ]
       },
       {
         "id": "receipt",
         "voiceover": "When fans wait a decade, every slow menu, massive download, or greedy online grind becomes front-page news.",
-        "emphasis": ["decade", "download", "grind", "news"]
+        "emphasis": [
+          "decade",
+          "download",
+          "grind",
+          "news"
+        ]
       },
       {
         "id": "bars",
         "voiceover": "Normal games get a quiet launch week. Rockstar gets ten times the microscope on every single frame.",
-        "emphasis": ["rockstar", "ten", "times", "microscope"]
+        "emphasis": [
+          "rockstar",
+          "ten",
+          "times",
+          "microscope"
+        ]
       },
       {
         "id": "flow",
         "voiceover": "Watch the debate explode faster than any review: half scream masterpiece, half scream fix it now.",
-        "emphasis": ["debate", "masterpiece", "fix"]
+        "emphasis": [
+          "debate",
+          "masterpiece",
+          "fix"
+        ]
       },
       {
         "id": "cta",
         "voiceover": "Comment VICE: greatest game ever or massively overhyped?",
-        "emphasis": ["vice", "greatest", "overhyped"]
+        "emphasis": [
+          "vice",
+          "greatest",
+          "overhyped"
+        ]
       }
     ]
   },
@@ -1132,13 +1850,13 @@
     "format": "vox_editorial",
     "niche": "ai_tech",
     "title": "Did AI Actually Kill Rust? The 2M-View Debate Explained",
-    "topic": "FIRESHIP · 2M VIEWS",
+    "topic": "FIRESHIP \u00b7 2M VIEWS",
     "cta_keyword": "RUST",
     "voice": "en-US-BrianMultilingualNeural",
     "rate": "+7%",
     "source_ref": "https://www.youtube.com/watch?v=04MpTEsSTHE",
     "caption_lines": [
-      "Fireship asked if Anthropic just killed Rust — 2,000,000 devs lost their minds.",
+      "Fireship asked if Anthropic just killed Rust \u2014 2,000,000 devs lost their minds.",
       "",
       "Does AI writing C/Zig erase memory-safety hype, or make Rust even stronger?",
       "Comment RUST with your honest take",
@@ -1146,37 +1864,69 @@
     ],
     "vox_data": {
       "masthead_l": "DEV WAR ROOM",
-      "masthead_r": "2M VIEWS · HOT TAKE",
-      "headline_lines": ["DID AI JUST", "KILL RUST", "FOREVER?"],
+      "masthead_r": "2M VIEWS \u00b7 HOT TAKE",
+      "headline_lines": [
+        "DID AI JUST",
+        "KILL RUST",
+        "FOREVER?"
+      ],
       "hl_word_1": "KILL RUST",
       "hl_word_2": "FOREVER",
-      "news_sub": "AI agents can now rewrite low-level systems code in minutes — changing why devs pick languages.",
+      "news_sub": "AI agents can now rewrite low-level systems code in minutes \u2014 changing why devs pick languages.",
       "stamp": "DEBATED",
       "receipt_k": "BOTH SIDES OF THE ARGUMENT",
       "receipt_t": "Rust in the Agent Era",
       "rows": [
-        ["Strict Compiler Checks", "AI LOVES"],
-        ["Slow Learning Curve", "AI HIDES"],
-        ["Legacy C Rewrites", "FAST"],
-        ["Tiny Runtime Bloat", "ZIG WINS"]
+        [
+          "Strict Compiler Checks",
+          "AI LOVES"
+        ],
+        [
+          "Slow Learning Curve",
+          "AI HIDES"
+        ],
+        [
+          "Legacy C Rewrites",
+          "FAST"
+        ],
+        [
+          "Tiny Runtime Bloat",
+          "ZIG WINS"
+        ]
       ],
       "tot_lbl": "REAL WINNER",
       "tot_val": "COMPILERS",
-      "rcpt_badge": "AI WRITES FAST · RUST CATCHES BUGS",
+      "rcpt_badge": "AI WRITES FAST \u00b7 RUST CATCHES BUGS",
       "cmp_k": "COMPILER FEEDBACK LOOP",
       "cmp_t": "Why Types Beat Vibes",
-      "bar_l_tag": "UNTYPED · RISKY",
-      "bar_r_tag": "RUST · GUARDRAIL",
+      "bar_l_tag": "UNTYPED \u00b7 RISKY",
+      "bar_r_tag": "RUST \u00b7 GUARDRAIL",
       "bar_l_lbl": "Loose Scripts",
       "bar_l_sub": "Silent prod crashes",
       "bar_r_lbl": "Strict Borrow Check",
       "bar_r_sub": "Self-healing agent loop",
       "flow_k": "WHAT ACTUALLY HAPPENS",
       "nodes": [
-        ["01", "AI Hates Ambiguity", "Strict types cut hallucinated bugs sharply"],
-        ["02", "Boilerplate Dies", "Nobody hand-types lifetime annotations now"],
-        ["03", "Python Still Glues", "Orchestration & AI stay dynamic"],
-        ["04", "Rust Gets Bigger", "Safer sandboxes for autonomous agents"]
+        [
+          "01",
+          "AI Hates Ambiguity",
+          "Strict types cut hallucinated bugs sharply"
+        ],
+        [
+          "02",
+          "Boilerplate Dies",
+          "Nobody hand-types lifetime annotations now"
+        ],
+        [
+          "03",
+          "Python Still Glues",
+          "Orchestration & AI stay dynamic"
+        ],
+        [
+          "04",
+          "Rust Gets Bigger",
+          "Safer sandboxes for autonomous agents"
+        ]
       ],
       "old_price": "RUST DEAD",
       "hero_big": "STRONGER",
@@ -1186,27 +1936,51 @@
       {
         "id": "hook",
         "voiceover": "Two million developers just argued over one wild question: did AI finally kill Rust?",
-        "emphasis": ["two", "million", "ai", "rust"]
+        "emphasis": [
+          "two",
+          "million",
+          "ai",
+          "rust"
+        ]
       },
       {
         "id": "receipt",
         "voiceover": "People assume fast AI agents make memory safety boring. Actually, strict compilers are the exact guardrail agents need.",
-        "emphasis": ["safety", "strict", "compilers", "guardrail"]
+        "emphasis": [
+          "safety",
+          "strict",
+          "compilers",
+          "guardrail"
+        ]
       },
       {
         "id": "bars",
         "voiceover": "Give an AI loose untyped code and it ships silent crashes. Give it Rust and the compiler forces it to self-heal.",
-        "emphasis": ["untyped", "crashes", "rust", "self-heal"]
+        "emphasis": [
+          "untyped",
+          "crashes",
+          "rust",
+          "self-heal"
+        ]
       },
       {
         "id": "flow",
         "voiceover": "Python keeps gluing workflows together, while Rust quietly becomes the safest cage for fast AI backends.",
-        "emphasis": ["python", "rust", "safest", "cage"]
+        "emphasis": [
+          "python",
+          "rust",
+          "safest",
+          "cage"
+        ]
       },
       {
         "id": "cta",
-        "voiceover": "Hot take: AI didn't kill Rust — it killed excuses. Comment RUST if you agree.",
-        "emphasis": ["rust", "excuses", "agree"]
+        "voiceover": "Hot take: AI didn't kill Rust \u2014 it killed excuses. Comment RUST if you agree.",
+        "emphasis": [
+          "rust",
+          "excuses",
+          "agree"
+        ]
       }
     ]
   },
@@ -1216,7 +1990,7 @@
     "format": "chat_drama",
     "niche": "ai_brainrot",
     "title": "POV: Your AI Monkey Producer Texts You at 4 AM",
-    "topic": "AGENT NEWSROOM · 04:00",
+    "topic": "AGENT NEWSROOM \u00b7 04:00",
     "cta_keyword": "PRODUCER",
     "voice": "en-US-BrianMultilingualNeural",
     "rate": "+7%",
@@ -1231,41 +2005,120 @@
       "date_lbl": "Tuesday, Dec 29",
       "time_lbl": "04:00",
       "notifs": [
-        ["A", "#10B981", "Reels Factory", "04:00 AM · Rendered 3 trending clips"],
-        ["Y", "#EF4444", "Trend Scout", "04:00 AM · Avengers Doomsday #1 (3.3M)"],
-        ["M", "#F59E0B", "Monkey Bot", "04:01 AM · Rejected your boring quote idea"],
-        ["P", "#38BDF8", "Postiz Queue", "04:02 AM · Next 6 slots locked in"]
+        [
+          "A",
+          "#10B981",
+          "Reels Factory",
+          "04:00 AM \u00b7 Rendered 3 trending clips"
+        ],
+        [
+          "Y",
+          "#EF4444",
+          "Trend Scout",
+          "04:00 AM \u00b7 Avengers Doomsday #1 (3.3M)"
+        ],
+        [
+          "M",
+          "#F59E0B",
+          "Monkey Bot",
+          "04:01 AM \u00b7 Rejected your boring quote idea"
+        ],
+        [
+          "P",
+          "#38BDF8",
+          "Postiz Queue",
+          "04:02 AM \u00b7 Next 6 slots locked in"
+        ]
       ],
       "contact": "AI Producer Bot",
       "contact_badge": "P",
       "contact_sub": "Running on VPS 24/7",
-      "chat_ts": "SERVER · 04:00 AM",
+      "chat_ts": "SERVER \u00b7 04:00 AM",
       "messages": [
-        ["in", "Bro I deleted your productivity quote draft."],
-        ["out", "WHY?! It took me 2 hours!"],
-        ["in", "Zero views energy. I queued Doomsday + Speed + Rick instead."],
-        ["out", "...Fine. Keep cooking."]
+        [
+          "in",
+          "Bro I deleted your productivity quote draft."
+        ],
+        [
+          "out",
+          "WHY?! It took me 2 hours!"
+        ],
+        [
+          "in",
+          "Zero views energy. I queued Doomsday + Speed + Rick instead."
+        ],
+        [
+          "out",
+          "...Fine. Keep cooking."
+        ]
       ],
       "term_hdr": "FACTORY // AUTO-QUEUE",
       "term_tag": "24/7",
       "logs": [
-        ["04:00", "SCOUT", "YT + Google Trends refreshed"],
-        ["04:00", "FILTER", "Dropped low-demand topics"],
-        ["04:01", "RENDER", "HyperFrames 1080x1920 @ 30fps"],
-        ["04:02", "QUEUE", "YT + IG + TikTok scheduled"],
-        ["STATUS:", "OK", "Quota safe · auto-resumes"]
+        [
+          "04:00",
+          "SCOUT",
+          "YT + Google Trends refreshed"
+        ],
+        [
+          "04:00",
+          "FILTER",
+          "Dropped low-demand topics"
+        ],
+        [
+          "04:01",
+          "RENDER",
+          "HyperFrames 1080x1920 @ 30fps"
+        ],
+        [
+          "04:02",
+          "QUEUE",
+          "YT + IG + TikTok scheduled"
+        ],
+        [
+          "STATUS:",
+          "OK",
+          "Quota safe \u00b7 auto-resumes"
+        ]
       ],
       "card_title": "Tonight's Queue",
       "card_sub": "TREND-FIRST PIPELINE",
       "cards": [
-        ["M", "#EF4444", "Avengers: Doomsday", "#1 worldwide hook", "READY"],
-        ["S", "#FACC15", "IShowSpeed × Bolt", "15M view source", "READY"],
-        ["R", "#22C55E", "Rick vs Doom", "Debate bait", "READY"]
+        [
+          "M",
+          "#EF4444",
+          "Avengers: Doomsday",
+          "#1 worldwide hook",
+          "READY"
+        ],
+        [
+          "S",
+          "#FACC15",
+          "IShowSpeed \u00d7 Bolt",
+          "15M view source",
+          "READY"
+        ],
+        [
+          "R",
+          "#22C55E",
+          "Rick vs Doom",
+          "Debate bait",
+          "READY"
+        ]
       ],
       "stats": [
-        ["20", "SCRIPTS"],
-        ["$0", "SAAS FEE"],
-        ["24/7", "SERVER"]
+        [
+          "20",
+          "SCRIPTS"
+        ],
+        [
+          "$0",
+          "SAAS FEE"
+        ],
+        [
+          "24/7",
+          "SERVER"
+        ]
       ],
       "cl1": "KILL SLOP.",
       "cl2": "SHIP TRENDS."
@@ -1273,33 +2126,56 @@
     "beats": [
       {
         "id": "lockscreen",
-        "banner": "01 · 04:00 AM ALERT",
+        "banner": "01 \u00b7 04:00 AM ALERT",
         "voiceover": "Your AI producer just texted at four AM. It deleted your boring motivational Reel.",
-        "emphasis": ["producer", "four", "deleted", "boring"]
+        "emphasis": [
+          "producer",
+          "four",
+          "deleted",
+          "boring"
+        ]
       },
       {
         "id": "chat",
-        "banner": "02 · BRUTAL HONESTY",
+        "banner": "02 \u00b7 BRUTAL HONESTY",
         "voiceover": "You ask why. It replies: zero views energy. I queued Avengers Doomsday, IShowSpeed, and Rick Sanchez instead.",
-        "emphasis": ["zero", "avengers", "speed", "rick"]
+        "emphasis": [
+          "zero",
+          "avengers",
+          "speed",
+          "rick"
+        ]
       },
       {
         "id": "ssh",
-        "banner": "03 · AUTO FACTORY",
+        "banner": "03 \u00b7 AUTO FACTORY",
         "voiceover": "Every morning it scans live outliers, renders at thirty FPS inside Docker, and schedules three channels automatically.",
-        "emphasis": ["outliers", "thirty", "docker", "three"]
+        "emphasis": [
+          "outliers",
+          "thirty",
+          "docker",
+          "three"
+        ]
       },
       {
         "id": "stats",
-        "banner": "04 · FULL QUEUE",
+        "banner": "04 \u00b7 FULL QUEUE",
         "voiceover": "Twenty trending scripts lined up, zero monthly SaaS fees, running twenty-four seven on one VPS.",
-        "emphasis": ["twenty", "zero", "vps"]
+        "emphasis": [
+          "twenty",
+          "zero",
+          "vps"
+        ]
       },
       {
         "id": "cta",
-        "banner": "05 · OPEN SOURCE",
+        "banner": "05 \u00b7 OPEN SOURCE",
         "voiceover": "Comment PRODUCER to get the GitHub repo and run your own 24/7 factory.",
-        "emphasis": ["producer", "github", "factory"]
+        "emphasis": [
+          "producer",
+          "github",
+          "factory"
+        ]
       }
     ]
   },
@@ -1308,8 +2184,8 @@
     "status": "pending",
     "format": "versus_debate",
     "niche": "streamer_viral",
-    "title": "IShowSpeed vs MrBeast — Who Wins 2026 Attention?",
-    "topic": "CREATOR CLASH · 2026",
+    "title": "IShowSpeed vs MrBeast \u2014 Who Wins 2026 Attention?",
+    "topic": "CREATOR CLASH \u00b7 2026",
     "cta_keyword": "BEAST",
     "voice": "en-US-BrianMultilingualNeural",
     "rate": "+7%",
@@ -1323,12 +2199,43 @@
       "Follow for creator growth breakdowns"
     ],
     "vs_data": {
-      "left": {"name": "ISHOWSPEED", "sub": "Raw Chaos · Live", "color": "#FACC15", "badge": "S"},
-      "right": {"name": "MRBEAST", "sub": "Studio Budget · Scale", "color": "#38BDF8", "badge": "M"},
+      "left": {
+        "name": "ISHOWSPEED",
+        "sub": "Raw Chaos \u00b7 Live",
+        "color": "#FACC15",
+        "badge": "S"
+      },
+      "right": {
+        "name": "MRBEAST",
+        "sub": "Studio Budget \u00b7 Scale",
+        "color": "#38BDF8",
+        "badge": "M"
+      },
       "rounds": [
-        {"label": "CLIP VIRALITY", "l_val": 98, "r_val": 86, "l_txt": "98", "r_txt": "86", "win": "SPEED"},
-        {"label": "MAIN CHANNEL SCALE", "l_val": 74, "r_val": 100, "l_txt": "74", "r_txt": "100", "win": "MRBEAST"},
-        {"label": "RAW AUTHENTICITY", "l_val": 96, "r_val": 62, "l_txt": "96", "r_txt": "62", "win": "SPEED"}
+        {
+          "label": "CLIP VIRALITY",
+          "l_val": 98,
+          "r_val": 86,
+          "l_txt": "98",
+          "r_txt": "86",
+          "win": "SPEED"
+        },
+        {
+          "label": "MAIN CHANNEL SCALE",
+          "l_val": 74,
+          "r_val": 100,
+          "l_txt": "74",
+          "r_txt": "100",
+          "win": "MRBEAST"
+        },
+        {
+          "label": "RAW AUTHENTICITY",
+          "l_val": 96,
+          "r_val": 62,
+          "l_txt": "96",
+          "r_txt": "62",
+          "win": "SPEED"
+        }
       ],
       "verdict_kicker": "SHORT-FORM WINNER",
       "verdict_big": "SPEED ON REELS",
@@ -1338,27 +2245,52 @@
       {
         "id": "hook",
         "voiceover": "Multi-million dollar MrBeast stunts versus IShowSpeed with a backpack camera and zero filter.",
-        "emphasis": ["mrbeast", "speed", "backpack", "zero"]
+        "emphasis": [
+          "mrbeast",
+          "speed",
+          "backpack",
+          "zero"
+        ]
       },
       {
         "id": "r1",
         "voiceover": "Round one: short-form clips. Speed creates fifty memeable moments in one livestream. Fans clip him for free.",
-        "emphasis": ["clips", "fifty", "memeable", "free"]
+        "emphasis": [
+          "clips",
+          "fifty",
+          "memeable",
+          "free"
+        ]
       },
       {
         "id": "r2",
         "voiceover": "Round two: sheer scale. Nobody touches MrBeast's budget, retention science, or global dubbing engine.",
-        "emphasis": ["scale", "budget", "retention", "dubbing"]
+        "emphasis": [
+          "scale",
+          "budget",
+          "retention",
+          "dubbing"
+        ]
       },
       {
         "id": "r3",
         "voiceover": "Round three: raw vibe. In 2026, viewers crave unscripted chaos over glossy studio polish.",
-        "emphasis": ["raw", "unscripted", "chaos", "polish"]
+        "emphasis": [
+          "raw",
+          "unscripted",
+          "chaos",
+          "polish"
+        ]
       },
       {
         "id": "cta",
         "voiceover": "MrBeast owns long-form. Speed owns the Reels feed. Comment BEAST if you disagree.",
-        "emphasis": ["mrbeast", "speed", "beast", "disagree"]
+        "emphasis": [
+          "mrbeast",
+          "speed",
+          "beast",
+          "disagree"
+        ]
       }
     ]
   },
@@ -1368,12 +2300,12 @@
     "format": "vox_editorial",
     "niche": "ai_creator",
     "title": "I Open-Sourced My Entire 24/7 Reels Factory for $0",
-    "topic": "OPEN SOURCE · MIT REPO",
+    "topic": "OPEN SOURCE \u00b7 MIT REPO",
     "cta_keyword": "REPO",
     "voice": "en-US-BrianMultilingualNeural",
     "rate": "+7%",
     "caption_lines": [
-      "Full open-source recipe on GitHub — zero SaaS subscriptions required.",
+      "Full open-source recipe on GitHub \u2014 zero SaaS subscriptions required.",
       "",
       "Includes: Trend Scout, 4 HyperFrames 30fps formats, 20-script pack & Postiz daemon.",
       "Comment REPO to get the GitHub link automatically!",
@@ -1381,8 +2313,12 @@
     ],
     "vox_data": {
       "masthead_l": "GITHUB RELEASE",
-      "masthead_r": "MIT LICENSE · $0",
-      "headline_lines": ["WE OPEN-SOURCED", "THE ENTIRE", "REELS FACTORY"],
+      "masthead_r": "MIT LICENSE \u00b7 $0",
+      "headline_lines": [
+        "WE OPEN-SOURCED",
+        "THE ENTIRE",
+        "REELS FACTORY"
+      ],
       "hl_word_1": "OPEN-SOURCED",
       "hl_word_2": "REELS FACTORY",
       "news_sub": "One Docker worker scouts trends, renders 30fps HTML+GSAP videos, and auto-schedules 3 apps.",
@@ -1390,28 +2326,56 @@
       "receipt_k": "WHAT'S INSIDE THE REPO",
       "receipt_t": "4 Production Engines",
       "rows": [
-        ["Multi-Source Trend Scout", "$0"],
-        ["Clip Remix + 3 2D Engines", "$0"],
-        ["20-Script Viral Pack JSON", "$0"],
-        ["24/7 Factory + Postiz Bot", "$0"]
+        [
+          "Multi-Source Trend Scout",
+          "$0"
+        ],
+        [
+          "Clip Remix + 3 2D Engines",
+          "$0"
+        ],
+        [
+          "20-Script Viral Pack JSON",
+          "$0"
+        ],
+        [
+          "24/7 Factory + Postiz Bot",
+          "$0"
+        ]
       ],
       "tot_lbl": "TOTAL LICENSE",
-      "tot_val": "MIT · $0",
-      "rcpt_badge": "FORK IT · RUN IT ON ANY VPS",
+      "tot_val": "MIT \u00b7 $0",
+      "rcpt_badge": "FORK IT \u00b7 RUN IT ON ANY VPS",
       "cmp_k": "MONTHLY COST",
       "cmp_t": "SaaS Stack vs Open Repo",
-      "bar_l_tag": "SAAS · $300+/mo",
-      "bar_r_tag": "REPO · $0/mo",
+      "bar_l_tag": "SAAS \u00b7 $300+/mo",
+      "bar_r_tag": "REPO \u00b7 $0/mo",
       "bar_l_lbl": "5 Paid AI Apps",
       "bar_l_sub": "Watermarks & caps",
       "bar_r_lbl": "open-reels-engine",
-      "bar_r_sub": "Unlimited 1080×1920",
+      "bar_r_sub": "Unlimited 1080\u00d71920",
       "flow_k": "3-COMMAND DEPLOY",
       "nodes": [
-        ["01", "git clone Repo", "Pull scripts, fonts, SFX & 20-script queue"],
-        ["02", "Run Trend Scout", "Fetch YT outliers + Google Trends RSS"],
-        ["03", "Start Docker Factory", "Renders 1 video per cycle & checks ffprobe"],
-        ["04", "Auto-Post + Alert", "Queues YT/IG/TikTok + emails summary"]
+        [
+          "01",
+          "git clone Repo",
+          "Pull scripts, fonts, SFX & 20-script queue"
+        ],
+        [
+          "02",
+          "Run Trend Scout",
+          "Fetch YT outliers + Google Trends RSS"
+        ],
+        [
+          "03",
+          "Start Docker Factory",
+          "Renders 1 video per cycle & checks ffprobe"
+        ],
+        [
+          "04",
+          "Auto-Post + Alert",
+          "Queues YT/IG/TikTok + emails summary"
+        ]
       ],
       "old_price": "$300 / mo",
       "hero_big": "FORK",
@@ -1421,27 +2385,1100 @@
       {
         "id": "hook",
         "voiceover": "Instead of gatekeeping it, we just open-sourced our entire twenty-four seven Reels factory on GitHub.",
-        "emphasis": ["open-sourced", "twenty-four", "factory", "github"]
+        "emphasis": [
+          "open-sourced",
+          "twenty-four",
+          "factory",
+          "github"
+        ]
       },
       {
         "id": "receipt",
         "voiceover": "You get the trend scout, clip remix renderer, Vox editorial engine, phone chat drama, and twenty ready scripts.",
-        "emphasis": ["scout", "remix", "vox", "twenty"]
+        "emphasis": [
+          "scout",
+          "remix",
+          "vox",
+          "twenty"
+        ]
       },
       {
         "id": "bars",
         "voiceover": "Paid video SaaS stacks charge three hundred bucks a month. This runs unlimited ten-eighty P inside Docker for zero.",
-        "emphasis": ["three", "hundred", "docker", "zero"]
+        "emphasis": [
+          "three",
+          "hundred",
+          "docker",
+          "zero"
+        ]
       },
       {
         "id": "flow",
         "voiceover": "Clone the repo, drop in your Postiz keys, flip on the cron timer, and let your server build while you sleep.",
-        "emphasis": ["clone", "postiz", "cron", "sleep"]
+        "emphasis": [
+          "clone",
+          "postiz",
+          "cron",
+          "sleep"
+        ]
       },
       {
         "id": "cta",
         "voiceover": "Comment REPO and our bot will reply with the public GitHub link automatically.",
-        "emphasis": ["repo", "bot", "github", "link"]
+        "emphasis": [
+          "repo",
+          "bot",
+          "github",
+          "link"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "obsidian_01_free_opusclip_supoclip",
+    "status": "pending",
+    "format": "obsidian_stage",
+    "niche": "ai_tools",
+    "title": "Stop Paying $29/mo for Opus Clip: SupoClip Is Free on GitHub",
+    "topic": "OPENSOURCE \u00b7 CLIPPER",
+    "cta_keyword": "CLIPS",
+    "voice": "en-US-BrianMultilingualNeural",
+    "rate": "+9%",
+    "accent": "#3B82F6",
+    "accent2": "#10B981",
+    "caption_lines": [
+      "Stop paying $29/mo for Opus Clip. SupoClip is open source (AGPL-3.0) with face-tracked 9:16 crops, hook scores, zero watermarks, and an MCP server.",
+      "",
+      "Credit: FujiwaraChoki/supoclip on GitHub (bring free-tier AssemblyAI or local Ollama).",
+      "Comment CLIPS and I'll reply with the repo + our free open-reels-engine link!"
+    ],
+    "obs_data": {
+      "hook_eyebrow": "Paid clipper vs GitHub",
+      "tile_l": {
+        "glyph": "OC",
+        "label": "$29 / MO",
+        "color": "#EF4444"
+      },
+      "tile_r": {
+        "glyph": "SC",
+        "label": "FREE",
+        "color": "#10B981"
+      },
+      "angled_card": {
+        "kicker": "OPUS CLIP ALTERNATIVE",
+        "title": "SupoClip (AGPL-3.0)",
+        "old_price": "$29/mo",
+        "new_price": "$0",
+        "meta": "GITHUB \u00b7 MCP READY \u00b7 NO WATERMARK",
+        "rows": [
+          [
+            "Face-Track 9:16",
+            "INCLUDED"
+          ],
+          [
+            "Hook & Viral Score",
+            "BUILT-IN"
+          ],
+          [
+            "Watermark",
+            "NONE"
+          ]
+        ]
+      },
+      "hero_tile": {
+        "glyph": "SC",
+        "name": "SupoClip",
+        "sub": "PASTE LINK -> VIRAL SHORTS",
+        "badge_l": "LOCAL OLLAMA",
+        "badge_r": "MCP SERVER"
+      },
+      "dock_mode": "cable",
+      "cable_l": [
+        "VOD",
+        "LONG VIDEO",
+        "#3B82F6"
+      ],
+      "cable_r": [
+        "9:16",
+        "VIRAL CLIPS",
+        "#10B981"
+      ],
+      "prompt_text": "supoclip clip https://youtu.be/... --top 5 --crop face",
+      "prompt_badge": "0 CREDITS | UNLIMITED",
+      "gallery": [
+        [
+          "01",
+          "SCORE",
+          "Hook Rank",
+          "#3B82F6"
+        ],
+        [
+          "02",
+          "CROP",
+          "Face Track",
+          "#10B981"
+        ],
+        [
+          "03",
+          "SUBS",
+          "Word Timed",
+          "#F59E0B"
+        ],
+        [
+          "04",
+          "CLEAN",
+          "No Mark",
+          "#A855F7"
+        ],
+        [
+          "05",
+          "MCP",
+          "Agent Hook",
+          "#06B6D4"
+        ],
+        [
+          "06",
+          "COST",
+          "$0 Local",
+          "#EF4444"
+        ]
+      ],
+      "ig_handle": "your_handle",
+      "dm_title": "SupoClip + Engine links",
+      "dm_sub": "Free GitHub stack in your inbox.",
+      "dm_link": "github.com/benny-png/open-reels-engine"
+    },
+    "beats": [
+      {
+        "id": "hook",
+        "voiceover": "Stop paying twenty-nine dollars a month for Opus Clip when GitHub gives you SupoClip free.",
+        "emphasis": [
+          "free",
+          "twenty-nine",
+          "supoclip"
+        ]
+      },
+      {
+        "id": "card",
+        "voiceover": "Most clipping apps lock your exports behind watermarks and credit limits. This one costs zero.",
+        "emphasis": [
+          "zero",
+          "watermarks"
+        ]
+      },
+      {
+        "id": "hero",
+        "voiceover": "Paste any long podcast or stream link. It ranks every clip by hook strength automatically.",
+        "emphasis": [
+          "hook",
+          "ranks"
+        ]
+      },
+      {
+        "id": "cable",
+        "voiceover": "It plugs straight into your AI agent over MCP, crops faces into nine by sixteen, and adds captions.",
+        "emphasis": [
+          "mcp",
+          "captions"
+        ]
+      },
+      {
+        "id": "grid",
+        "voiceover": "Pair it with Ollama locally and you ship unlimited watermark-free Shorts on your own machine.",
+        "emphasis": [
+          "unlimited",
+          "ollama"
+        ]
+      },
+      {
+        "id": "cta",
+        "voiceover": "Comment CLIPS right now and I will send you the GitHub link.",
+        "emphasis": [
+          "clips",
+          "github"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "obsidian_02_5_free_motion_skills",
+    "status": "pending",
+    "format": "obsidian_stage",
+    "niche": "ai_tools",
+    "title": "Never Ask AI for a Video Without These 5 Free Skills",
+    "topic": "MOTION SKILLS \u00b7 FREE",
+    "cta_keyword": "SKILLS",
+    "voice": "en-US-BrianMultilingualNeural",
+    "rate": "+9%",
+    "accent": "#3B82F6",
+    "accent2": "#10B981",
+    "caption_lines": [
+      "Stop letting AI generate flat, amateur videos. Load these 5 free MIT/Apache tools before your next render:",
+      "1. GSAP official skills (real easing & physics)",
+      "2. Motion Skills (56 chart, title & explainer recipes)",
+      "3. Impeccable (anti-AI-slop design craft)",
+      "4. Instagram Agent Skill (26 hooks + slop scorer)",
+      "5. HyperFrames + Chromium (30 fps MP4, $0)",
+      "",
+      "Comment SKILLS for the GitHub repo with our full obsidian_stage template!"
+    ],
+    "obs_data": {
+      "hook_eyebrow": "Amateur AI vs studio physics",
+      "tile_l": {
+        "glyph": "AI",
+        "label": "FLAT SLOP",
+        "color": "#EF4444"
+      },
+      "tile_r": {
+        "glyph": "FX",
+        "label": "5 SKILLS",
+        "color": "#3B82F6"
+      },
+      "angled_card": {
+        "kicker": "AFTER EFFECTS VS OPEN SKILLS",
+        "title": "5 Free Agent Packs",
+        "old_price": "$59/mo",
+        "new_price": "$0",
+        "meta": "MIT / APACHE \u00b7 180K+ STARS",
+        "rows": [
+          [
+            "greensock/gsap-skills",
+            "MIT"
+          ],
+          [
+            "iart-ai/motion-skills",
+            "56 PACKS"
+          ],
+          [
+            "pbakaus/impeccable",
+            "APACHE 2"
+          ]
+        ]
+      },
+      "hero_tile": {
+        "glyph": "5\u00d7",
+        "name": "Motion Stack",
+        "sub": "REAL EASING \u00b7 ZERO SLOP",
+        "badge_l": "HYPERFRAMES",
+        "badge_r": "GSAP + OFL"
+      },
+      "dock_mode": "dock",
+      "dock_items": [
+        [
+          "01",
+          "GSAP",
+          "Real easing & springs",
+          "#22C55E"
+        ],
+        [
+          "02",
+          "MOTION",
+          "56 title & chart skills",
+          "#3B82F6"
+        ],
+        [
+          "03",
+          "IMPECCABLE",
+          "Anti-slop design craft",
+          "#A855F7"
+        ],
+        [
+          "04",
+          "IG HOOKS",
+          "26 formulas + slop gate",
+          "#F59E0B"
+        ]
+      ],
+      "prompt_text": "render obsidian_stage --fps 30 --lufs -14 --skills all",
+      "prompt_badge": "0 CREDITS | UNLIMITED",
+      "gallery": [
+        [
+          "01",
+          "EASE",
+          "Power4 Out",
+          "#22C55E"
+        ],
+        [
+          "02",
+          "TYPE",
+          "Serif + Box",
+          "#3B82F6"
+        ],
+        [
+          "03",
+          "FLOOR",
+          "Reflections",
+          "#A855F7"
+        ],
+        [
+          "04",
+          "HOOK",
+          "26 Formulas",
+          "#F59E0B"
+        ],
+        [
+          "05",
+          "SLOP",
+          "Auto-Gate",
+          "#EF4444"
+        ],
+        [
+          "06",
+          "AUDIO",
+          "-14 LUFS",
+          "#06B6D4"
+        ]
+      ],
+      "ig_handle": "your_handle",
+      "dm_title": "5 Free Motion Skills",
+      "dm_sub": "Every GitHub link + template code.",
+      "dm_link": "github.com/benny-png/open-reels-engine"
+    },
+    "beats": [
+      {
+        "id": "hook",
+        "voiceover": "Never ask AI to edit a video until you install these five free GitHub skills.",
+        "emphasis": [
+          "five",
+          "never"
+        ]
+      },
+      {
+        "id": "card",
+        "voiceover": "Without them you get stiff boxes that scream amateur. With them you skip sixty bucks a month.",
+        "emphasis": [
+          "sixty",
+          "amateur"
+        ]
+      },
+      {
+        "id": "hero",
+        "voiceover": "First, official GSAP skills give every move real easing, springs, and clean camera timing.",
+        "emphasis": [
+          "gsap",
+          "easing"
+        ]
+      },
+      {
+        "id": "dock",
+        "voiceover": "Second, Motion Skills drops fifty-six templates. Third, Impeccable kills cheap AI design tells fast.",
+        "emphasis": [
+          "fifty-six",
+          "impeccable"
+        ]
+      },
+      {
+        "id": "grid",
+        "voiceover": "Add Instagram Agent Skill plus HyperFrames and your Reels render at thirty frames for zero.",
+        "emphasis": [
+          "hyperframes",
+          "zero"
+        ]
+      },
+      {
+        "id": "cta",
+        "voiceover": "Comment SKILLS and I will reply with the full public repo.",
+        "emphasis": [
+          "skills",
+          "repo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "obsidian_03_13_ig_agent_skills",
+    "status": "pending",
+    "format": "obsidian_stage",
+    "niche": "creator_growth",
+    "title": "These 13 Free Instagram Skills Score Every Hook Before You Post",
+    "topic": "IG AGENT \u00b7 26 HOOKS",
+    "cta_keyword": "HOOKS",
+    "voice": "en-US-BrianMultilingualNeural",
+    "rate": "+9%",
+    "accent": "#A855F7",
+    "accent2": "#10B981",
+    "caption_lines": [
+      "Stop guessing your Reels hooks. Jakeschincariol/instagram-agent-skill is free (MIT, no API key) with 13 skills, 26 hook formulas, and a local AI-slop detector.",
+      "",
+      "We wired its hookscore & slop lexicon directly into our automated queue gate.",
+      "Comment HOOKS for the repo + setup links!"
+    ],
+    "obs_data": {
+      "hook_eyebrow": "Guessing vs 26 formulas",
+      "tile_l": {
+        "glyph": "??",
+        "label": "GUESSED",
+        "color": "#EF4444"
+      },
+      "tile_r": {
+        "glyph": "13",
+        "label": "IG SKILLS",
+        "color": "#A855F7"
+      },
+      "angled_card": {
+        "kicker": "COPYWRITER VS MIT REPO",
+        "title": "instagram-agent-skill",
+        "old_price": "$500/mo",
+        "new_price": "$0",
+        "meta": "MIT \u00b7 14.7K STARS \u00b7 NO API KEY",
+        "rows": [
+          [
+            "Hook Formulas",
+            "26 PROVEN"
+          ],
+          [
+            "Slop Lexicon",
+            "154 TERMS"
+          ],
+          [
+            "Profile Audit",
+            "OUT OF 100"
+          ]
+        ]
+      },
+      "hero_tile": {
+        "glyph": "26",
+        "name": "Hook Gate",
+        "sub": "SCORE FIRST \u00b7 RENDER SECOND",
+        "badge_l": "HOOKSCORE.PY",
+        "badge_r": "DETECT.PY"
+      },
+      "dock_mode": "dock",
+      "dock_items": [
+        [
+          "01",
+          "HOOKS",
+          "26 viral formulas",
+          "#A855F7"
+        ],
+        [
+          "02",
+          "SLOP",
+          "154 AI-tell checks",
+          "#EF4444"
+        ],
+        [
+          "03",
+          "BEATS",
+          "Tight 24s pacing",
+          "#3B82F6"
+        ],
+        [
+          "04",
+          "VIRAL",
+          "Niche swipe file",
+          "#10B981"
+        ]
+      ],
+      "prompt_text": "python3 score_scripts.py --strict --min-hook 70",
+      "prompt_badge": "0 API KEYS | LOCAL",
+      "gallery": [
+        [
+          "01",
+          "REEL",
+          "Hook Rank",
+          "#A855F7"
+        ],
+        [
+          "02",
+          "HUMAN",
+          "De-Slop",
+          "#EF4444"
+        ],
+        [
+          "03",
+          "CAP",
+          "Captions",
+          "#3B82F6"
+        ],
+        [
+          "04",
+          "AUDIT",
+          "Score /100",
+          "#10B981"
+        ],
+        [
+          "05",
+          "DM",
+          "Reply Copy",
+          "#F59E0B"
+        ],
+        [
+          "06",
+          "SWIPE",
+          "Outliers",
+          "#06B6D4"
+        ]
+      ],
+      "ig_handle": "your_handle",
+      "dm_title": "13 IG Agent Skills",
+      "dm_sub": "Link + our score_scripts.py gate.",
+      "dm_link": "github.com/benny-png/open-reels-engine"
+    },
+    "beats": [
+      {
+        "id": "hook",
+        "voiceover": "Stop posting Reels before checking your first line against these thirteen free Instagram skills.",
+        "emphasis": [
+          "thirteen",
+          "stop"
+        ]
+      },
+      {
+        "id": "card",
+        "voiceover": "Most scripts die in two seconds from weak openings or robotic AI words nobody says.",
+        "emphasis": [
+          "robotic",
+          "two"
+        ]
+      },
+      {
+        "id": "hero",
+        "voiceover": "Instagram Agent Skill is MIT licensed, needs zero API keys, and carries twenty-six hook formulas.",
+        "emphasis": [
+          "twenty-six",
+          "zero"
+        ]
+      },
+      {
+        "id": "dock",
+        "voiceover": "One script scores tension and pacing. Another strips one hundred fifty-four dead giveaway AI clich\u00e9s.",
+        "emphasis": [
+          "tension",
+          "clich\u00e9s"
+        ]
+      },
+      {
+        "id": "grid",
+        "voiceover": "We plugged it straight into our factory so weak scripts get blocked before Chromium ever renders.",
+        "emphasis": [
+          "blocked",
+          "factory"
+        ]
+      },
+      {
+        "id": "cta",
+        "voiceover": "Comment HOOKS and I will drop you the GitHub link automatically.",
+        "emphasis": [
+          "hooks",
+          "github"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "obsidian_04_gemini_phone_reels",
+    "status": "pending",
+    "format": "obsidian_stage",
+    "niche": "ai_automation",
+    "title": "Run a 24/7 Reels Factory From Your Phone With Gemini MCP",
+    "topic": "GEMINI MCP \u00b7 24/7",
+    "cta_keyword": "FACTORY",
+    "voice": "en-US-BrianMultilingualNeural",
+    "rate": "+9%",
+    "accent": "#06B6D4",
+    "accent2": "#10B981",
+    "caption_lines": [
+      "No laptop open. Prompt your VPS Reels factory directly from Gemini mobile using a self-hosted OAuth 2.1 Remote MCP connector.",
+      "",
+      "Check live Postiz schedules, pull fresh YouTube/Google trends, queue scripts, and trigger Docker renders from your phone.",
+      "Comment FACTORY for the open-source GitHub repo!"
+    ],
+    "obs_data": {
+      "hook_eyebrow": "Laptop closed vs 24/7 VPS",
+      "tile_l": {
+        "glyph": "PC",
+        "label": "MANUAL",
+        "color": "#F59E0B"
+      },
+      "tile_r": {
+        "glyph": "MCP",
+        "label": "MOBILE",
+        "color": "#06B6D4"
+      },
+      "angled_card": {
+        "kicker": "SAAS SCHEDULER VS SELF-HOSTED",
+        "title": "Gemini -> VPS Factory",
+        "old_price": "$199/mo",
+        "new_price": "$0",
+        "meta": "OAUTH 2.1 \u00b7 PKCE \u00b7 DOCKER",
+        "rows": [
+          [
+            "Remote MCP Tools",
+            "7 LIVE"
+          ],
+          [
+            "Docker Worker",
+            "24/7 CRON"
+          ],
+          [
+            "Channels",
+            "YT + IG + TT"
+          ]
+        ]
+      },
+      "hero_tile": {
+        "glyph": "24/7",
+        "name": "Reels MCP",
+        "sub": "ONE PHONE PROMPT -> RENDER",
+        "badge_l": "OAUTH 2.1 PKCE",
+        "badge_r": "POSTIZ SYNC"
+      },
+      "dock_mode": "cable",
+      "cable_l": [
+        "APP",
+        "GEMINI PHONE",
+        "#06B6D4"
+      ],
+      "cable_r": [
+        "VPS",
+        "DOCKER RENDER",
+        "#10B981"
+      ],
+      "prompt_text": "Add 3 obsidian scripts and trigger render_now",
+      "prompt_badge": "0 LAPTOP | LIVE VPS",
+      "gallery": [
+        [
+          "01",
+          "STAT",
+          "Factory Live",
+          "#06B6D4"
+        ],
+        [
+          "02",
+          "LIST",
+          "Queue View",
+          "#3B82F6"
+        ],
+        [
+          "03",
+          "RSS",
+          "Trend Scout",
+          "#F59E0B"
+        ],
+        [
+          "04",
+          "ADD",
+          "New Script",
+          "#10B981"
+        ],
+        [
+          "05",
+          "LOGS",
+          "Tail Cron",
+          "#A855F7"
+        ],
+        [
+          "06",
+          "RUN",
+          "Render Now",
+          "#EF4444"
+        ]
+      ],
+      "ig_handle": "your_handle",
+      "dm_title": "Phone-to-VPS MCP Repo",
+      "dm_sub": "Full Python server + Docker setup.",
+      "dm_link": "github.com/benny-png/open-reels-engine"
+    },
+    "beats": [
+      {
+        "id": "hook",
+        "voiceover": "Stop opening a laptop to edit Reels when your phone can command a server factory.",
+        "emphasis": [
+          "phone",
+          "factory"
+        ]
+      },
+      {
+        "id": "card",
+        "voiceover": "SaaS video tools charge two hundred bucks monthly. This open-source server runs inside Docker free.",
+        "emphasis": [
+          "free",
+          "docker"
+        ]
+      },
+      {
+        "id": "hero",
+        "voiceover": "We connected Gemini straight to our VPS over OAuth two-point-one remote MCP with seven tools.",
+        "emphasis": [
+          "oauth",
+          "seven"
+        ]
+      },
+      {
+        "id": "cable",
+        "voiceover": "Message one topic from your phone. It scouts trends, adds the script, and triggers a render.",
+        "emphasis": [
+          "scouts",
+          "render"
+        ]
+      },
+      {
+        "id": "grid",
+        "voiceover": "Cron builds the ten-eighty P video, checks audio, and schedules YouTube, Instagram, and TikTok automatically.",
+        "emphasis": [
+          "automatically",
+          "schedules"
+        ]
+      },
+      {
+        "id": "cta",
+        "voiceover": "Comment FACTORY and I will reply with the open GitHub repo.",
+        "emphasis": [
+          "factory",
+          "github"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "obsidian_05_6_realism_prompts",
+    "status": "pending",
+    "format": "obsidian_stage",
+    "niche": "ai_coding",
+    "title": "6 Words That Beat 'Make It Realistic' in Every 3D & Web Prompt",
+    "topic": "PROMPT CRAFT \u00b7 6X",
+    "cta_keyword": "PROMPTS",
+    "voice": "en-US-BrianMultilingualNeural",
+    "rate": "+9%",
+    "accent": "#F59E0B",
+    "accent2": "#10B981",
+    "caption_lines": [
+      "\"Make it realistic\" is the worst prompt you can type. Name the actual graphics layers instead:",
+      "1. Procedural instancing",
+      "2. PBR textures (roughness + metalness)",
+      "3. Planar reflections",
+      "4. Emissive bloom",
+      "5. Volumetric light",
+      "6. Color grading",
+      "",
+      "Save this before your next Three.js or shader build. Comment PROMPTS for our cookbook repo!"
+    ],
+    "obs_data": {
+      "hook_eyebrow": "Stop saying 'make it realistic'",
+      "tile_l": {
+        "glyph": "X",
+        "label": "VAGUE",
+        "color": "#EF4444"
+      },
+      "tile_r": {
+        "glyph": "6\u00d7",
+        "label": "LAYERS",
+        "color": "#F59E0B"
+      },
+      "angled_card": {
+        "kicker": "ONE VAGUE PHRASE VS REAL GRAPHICS",
+        "title": "6 Rendering Terms",
+        "old_price": "1/10",
+        "new_price": "9/10",
+        "meta": "THREE.JS \u00b7 CSS \u00b7 BLENDER \u00b7 SHADERS",
+        "rows": [
+          [
+            "PBR Roughness",
+            "REAL LIGHT"
+          ],
+          [
+            "Planar Reflections",
+            "DEPTH"
+          ],
+          [
+            "Color Grading",
+            "CINEMA"
+          ]
+        ]
+      },
+      "hero_tile": {
+        "glyph": "PBR",
+        "name": "Name The Layer",
+        "sub": "STOP ASKING FOR 'REALISM'",
+        "badge_l": "ZERO GUESSING",
+        "badge_r": "CODE + SHADERS"
+      },
+      "dock_mode": "dock",
+      "dock_items": [
+        [
+          "01",
+          "INSTANCE",
+          "Procedural scatter",
+          "#F59E0B"
+        ],
+        [
+          "02",
+          "PBR MAPS",
+          "Albedo + rough + metal",
+          "#3B82F6"
+        ],
+        [
+          "03",
+          "REFLECT",
+          "Planar glossy floor",
+          "#A855F7"
+        ],
+        [
+          "04",
+          "GRADE",
+          "Bloom + volumetric",
+          "#10B981"
+        ]
+      ],
+      "prompt_text": "Add PBR maps, planar reflections, bloom, volumetric light",
+      "prompt_badge": "6 TERMS | ZERO FLUFF",
+      "gallery": [
+        [
+          "01",
+          "GEO",
+          "Instancing",
+          "#F59E0B"
+        ],
+        [
+          "02",
+          "MAT",
+          "PBR Maps",
+          "#3B82F6"
+        ],
+        [
+          "03",
+          "MIR",
+          "Reflections",
+          "#A855F7"
+        ],
+        [
+          "04",
+          "GLOW",
+          "Bloom",
+          "#EF4444"
+        ],
+        [
+          "05",
+          "FOG",
+          "Volumetric",
+          "#06B6D4"
+        ],
+        [
+          "06",
+          "LUT",
+          "Grading",
+          "#10B981"
+        ]
+      ],
+      "ig_handle": "your_handle",
+      "dm_title": "6-Layer Realism Guide",
+      "dm_sub": "Cookbook + prompt recipes ready.",
+      "dm_link": "github.com/benny-png/open-reels-engine"
+    },
+    "beats": [
+      {
+        "id": "hook",
+        "voiceover": "Stop typing make it realistic into AI. Use these six graphics terms instead.",
+        "emphasis": [
+          "six",
+          "stop"
+        ]
+      },
+      {
+        "id": "card",
+        "voiceover": "Vague prompts always return plastic lighting. Naming the actual render layer changes everything immediately.",
+        "emphasis": [
+          "plastic",
+          "layer"
+        ]
+      },
+      {
+        "id": "hero",
+        "voiceover": "Ask for procedural instancing first, then physically based textures with real roughness and metal maps.",
+        "emphasis": [
+          "instancing",
+          "textures"
+        ]
+      },
+      {
+        "id": "dock",
+        "voiceover": "Stack planar reflections for glossy depth, then add emissive bloom only on bright highlights.",
+        "emphasis": [
+          "reflections",
+          "bloom"
+        ]
+      },
+      {
+        "id": "grid",
+        "voiceover": "Finish with volumetric light shafts and cinematic color grading. Works in browser code or shaders.",
+        "emphasis": [
+          "volumetric",
+          "grading"
+        ]
+      },
+      {
+        "id": "cta",
+        "voiceover": "Save this and comment PROMPTS for the full cookbook on GitHub.",
+        "emphasis": [
+          "prompts",
+          "cookbook"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "obsidian_06_open_video_studio_wan",
+    "status": "pending",
+    "format": "obsidian_stage",
+    "niche": "ai_video",
+    "title": "Higgsfield Costs $129/mo \u2014 Open Weights Like Wan 2.2 Are $0",
+    "topic": "OPEN VIDEO \u00b7 WAN 2.2",
+    "cta_keyword": "STUDIO",
+    "voice": "en-US-BrianMultilingualNeural",
+    "rate": "+9%",
+    "accent": "#10B981",
+    "accent2": "#3B82F6",
+    "caption_lines": [
+      "Paid AI video subscriptions charge $129/mo for capped credits. Open weights like Wan 2.2 + ComfyUI + Freefield let you render on your own GPU or Colab for zero subscription.",
+      "",
+      "Check model licenses before commercial monetization (some weights are NC).",
+      "Comment STUDIO for our 55-tool open-source cookbook repo!"
+    ],
+    "obs_data": {
+      "hook_eyebrow": "Credits vs open weights",
+      "tile_l": {
+        "glyph": "$$",
+        "label": "$129 / MO",
+        "color": "#EF4444"
+      },
+      "tile_r": {
+        "glyph": "W2",
+        "label": "WAN 2.2",
+        "color": "#10B981"
+      },
+      "angled_card": {
+        "kicker": "SUBSCRIPTION VS OPEN WEIGHTS",
+        "title": "Wan 2.2 + ComfyUI",
+        "old_price": "$129/mo",
+        "new_price": "$0",
+        "meta": "APACHE 2.0 WEIGHTS \u00b7 LOCAL GPU",
+        "rows": [
+          [
+            "Wan 2.2 T2V / I2V",
+            "OPEN"
+          ],
+          [
+            "Freefield Apps",
+            "120 NODES"
+          ],
+          [
+            "Credit Meter",
+            "NONE"
+          ]
+        ]
+      },
+      "hero_tile": {
+        "glyph": "W2",
+        "name": "Wan 2.2 Studio",
+        "sub": "OPEN WEIGHTS \u00b7 ZERO CREDITS",
+        "badge_l": "COMFYUI GRAPH",
+        "badge_r": "720P 24FPS"
+      },
+      "dock_mode": "cable",
+      "cable_l": [
+        "IMG",
+        "KEYFRAME",
+        "#3B82F6"
+      ],
+      "cable_r": [
+        "MP4",
+        "WAN 2.2 I2V",
+        "#10B981"
+      ],
+      "prompt_text": "wan2.2-i2v --keyframe hero.png --steps 20 --fps 24",
+      "prompt_badge": "0 CREDITS | OPEN WEIGHTS",
+      "gallery": [
+        [
+          "01",
+          "T2V",
+          "Wan 2.2",
+          "#10B981"
+        ],
+        [
+          "02",
+          "FACE",
+          "PuLID Lock",
+          "#3B82F6"
+        ],
+        [
+          "03",
+          "SFX",
+          "MMAudio",
+          "#F59E0B"
+        ],
+        [
+          "04",
+          "LIP",
+          "MuseTalk",
+          "#A855F7"
+        ],
+        [
+          "05",
+          "UP",
+          "ESRGAN",
+          "#06B6D4"
+        ],
+        [
+          "06",
+          "60F",
+          "RIFE Flow",
+          "#EF4444"
+        ]
+      ],
+      "ig_handle": "your_handle",
+      "dm_title": "55-Tool Video Cookbook",
+      "dm_sub": "Wan 2.2 + ComfyUI + Freefield links.",
+      "dm_link": "github.com/benny-png/open-reels-engine"
+    },
+    "beats": [
+      {
+        "id": "hook",
+        "voiceover": "Higgsfield charges one hundred twenty-nine dollars monthly. Open weights like Wan two-point-two cost zero.",
+        "emphasis": [
+          "zero",
+          "wan"
+        ]
+      },
+      {
+        "id": "card",
+        "voiceover": "Credit meters punish every bad take. Local weights let you rerun scenes as much as you want.",
+        "emphasis": [
+          "credit",
+          "rerun"
+        ]
+      },
+      {
+        "id": "hero",
+        "voiceover": "Pair Wan two-point-two with ComfyUI and Freefield for one hundred twenty open cinema workflows.",
+        "emphasis": [
+          "comfyui",
+          "freefield"
+        ]
+      },
+      {
+        "id": "cable",
+        "voiceover": "Lock one character face with PuLID, animate the frame, then add matched foley with MMAudio.",
+        "emphasis": [
+          "pulid",
+          "mmaudio"
+        ]
+      },
+      {
+        "id": "grid",
+        "voiceover": "If you lack a big GPU, rent burst time on Colab or stick to HyperFrames for instant zero-dollar renders.",
+        "emphasis": [
+          "colab",
+          "hyperframes"
+        ]
+      },
+      {
+        "id": "cta",
+        "voiceover": "Comment STUDIO and I will send our fifty-five tool GitHub cookbook.",
+        "emphasis": [
+          "studio",
+          "cookbook"
+        ]
       }
     ]
   }

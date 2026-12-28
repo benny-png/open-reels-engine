@@ -1,7 +1,7 @@
 # PS2 Cutscene AI Recipe (Companion Copy for `speedy-ai-reels`)
 
-Canonical playbook lives in [ps2-cutscene-ai-playbook.md](file:///home/ai-beast/context/ps2-cutscene-ai-playbook.md).
-Structured reusable prompts + 10 episode seeds live in [ps2_prompt_templates.json](file:///home/ai-beast/.gemini/antigravity/scratch/speedy-ai-reels/playbooks/ps2_prompt_templates.json).
+Canonical playbook: see `ps2_prompt_templates.json` in this directory.
+Structured reusable prompts + 10 episode seeds live in [ps2_prompt_templates.json](./ps2_prompt_templates.json).
 
 ## Quick Production Flow
 1. Lock 2–3 original low-poly PS2 characters once (`character_lock_sheet_prompt`) — or lock a single portrait via **PuLID Flux / Flux Kontext** inside ComfyUI.

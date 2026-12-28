@@ -23,7 +23,7 @@ from tts import synthesize_beat
 
 ROOT = Path(__file__).resolve().parent
 ASSETS = ROOT / "assets"
-NODE22_BIN = "/home/ai-beast/.nvm/versions/node/v22.18.0/bin"
+NODE22_BIN = os.environ.get("NODE22_BIN", "")
 HYPERFRAMES_VERSION = "0.8.127"
 BEAT_GAP = 0.22
 LEAD_IN = 0.14

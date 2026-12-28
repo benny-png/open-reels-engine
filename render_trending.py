@@ -9,6 +9,8 @@ sync, Kenney/Mixkit SFX, and two-pass -14 LUFS / -1.5 dBTP mastering:
   2. vox_editorial — Tilted newspaper clipping + itemized receipt + bars + flow + slam
   3. chat_drama    — Titanium .phone2 hardware mockup + lockscreen + DM thread + terminal
   4. versus_debate — Dark-arena VS split matchup + 3 stat-bar rounds + verdict slam
+  5. obsidian_stage — Ribbed obsidian spotlight stage + glossy floor reflections + top
+                      Figma-boxed word-timed captions + 6 luxury beats (@reelsuniai recipe)
 
 Works identically on local Node 22 (npx hyperframes@0.8.127) and inside Docker VPS
 (globally installed `hyperframes` binary).
@@ -19,6 +21,7 @@ from __future__ import annotations
 import argparse
 import html
 import json
+import math
 import os
 import re
 import shutil
@@ -30,7 +33,7 @@ from tts import synthesize_beat
 
 ROOT = Path(__file__).resolve().parent
 ASSETS = ROOT / "assets"
-NODE22_BIN = "/home/ai-beast/.nvm/versions/node/v22.18.0/bin"
+NODE22_BIN = os.environ.get("NODE22_BIN", "")
 HYPERFRAMES_VERSION = "0.8.127"
 LEAD_IN = 0.14
 BEAT_GAP = 0.20
@@ -1148,6 +1151,555 @@ window.__timelines["main"] = tl;
     return total_dur
 
 
+def build_obsidian_captions_block(
+    beats: list[dict[str, Any]],
+    beat_metas: list[dict[str, Any]],
+    beat_starts: list[float],
+) -> tuple[str, list[str]]:
+    """Top-mounted floating captions (zero pill box) with a Figma selection box on 1 emphasis word per chunk."""
+    html_parts: list[str] = []
+    js_lines: list[str] = []
+    for i, (beat, meta, st) in enumerate(zip(beats, beat_metas, beat_starts)):
+        emph = {norm_word(x) for x in beat.get("emphasis", [])}
+        chunks = group_chunks(meta["words"], max_words=4, max_chars=22)
+        for ci, chunk in enumerate(chunks):
+            c_start = st + chunk[0]["start"]
+            c_end = st + (chunks[ci + 1][0]["start"] if ci + 1 < len(chunks) else meta["duration"] + 0.14)
+            cid = f"ocap_{i}_{ci}"
+            picked_box = False
+            spans: list[str] = []
+            for wi, w in enumerate(chunk):
+                raw_txt = html.escape(w["text"])
+                is_emph = (not picked_box) and (norm_word(w["text"]) in emph)
+                if is_emph:
+                    picked_box = True
+                    spans.append(
+                        f'<span class="ocw figma-box" id="{cid}_w{wi}">'
+                        f'<i class="fh tl"></i><i class="fh tr"></i><i class="fh bl"></i><i class="fh br"></i>'
+                        f'<span class="ftxt">{raw_txt}</span></span>'
+                    )
+                else:
+                    spans.append(f'<span class="ocw" id="{cid}_w{wi}">{raw_txt}</span>')
+            html_parts.append(f'<div class="ocap-chunk" id="{cid}">{"".join(spans)}</div>')
+            js_lines.append(f'tl.set("#{cid}", {{opacity:0}}, 0);')
+            js_lines.append(
+                f'tl.fromTo("#{cid}", {{opacity:0, y:18, filter:"blur(6px)"}}, '
+                f'{{opacity:1, y:0, filter:"blur(0px)", duration:.16, ease:"power3.out", immediateRender:false}}, {c_start:.3f});'
+            )
+            for wi, w in enumerate(chunk):
+                wt = st + w["start"]
+                js_lines.append(
+                    f'tl.fromTo("#{cid}_w{wi}", {{opacity:.38, scale:.96}}, '
+                    f'{{opacity:1, scale:1, duration:.09, ease:"power2.out", immediateRender:false}}, {wt:.3f});'
+                )
+            js_lines.append(f'tl.set("#{cid}", {{opacity:0}}, {max(c_start + 0.18, c_end - 0.02):.3f});')
+    return "".join(html_parts), js_lines
+
+
+def build_obsidian_stage_html(spec: dict[str, Any], beat_metas: list[dict[str, Any]], comp_dir: Path) -> float:
+    copy_base_assets(comp_dir)
+    starts, ends, total_dur = compute_timings(beat_metas)
+    od = spec.get("obs_data") or {}
+    accent = spec.get("accent", "#3B82F6")
+    accent2 = spec.get("accent2", "#10B981")
+    cta_kw = spec.get("cta_keyword", "SKILLS").upper()
+
+    # Map any 4..6 beat script safely onto the 6 luxury visual scenes
+    nb = len(starts)
+    s0, e0 = starts[0], ends[0]
+    s1, e1 = (starts[1], ends[1]) if nb > 1 else (s0 + 3.5, s0 + 7.0)
+    s2, e2 = (starts[2], ends[2]) if nb > 2 else (s1 + 3.5, s1 + 7.0)
+    s3, e3 = (starts[3], ends[3]) if nb > 3 else (s2 + 3.5, s2 + 7.0)
+    s4, e4 = (starts[4], ends[4]) if nb > 4 else (s3 + 3.5, s3 + 7.0)
+    s5 = starts[-1] if nb >= 6 else (e4 + 0.05)
+
+    sfx: list[tuple[str, float, float]] = [
+        ("whoosh-impact.mp3", 0.04, 0.24),
+        ("whoosh-fast-transition.mp3", max(0.0, s1 - 0.08), 0.16),
+        ("light-pop-whoosh.mp3", s1 + 0.36, 0.18),
+        ("whoosh-fast-transition.mp3", max(0.0, s2 - 0.08), 0.16),
+        ("select_002.ogg", s2 + 0.25, 0.20),
+        ("whoosh-fast-transition.mp3", max(0.0, s3 - 0.08), 0.16),
+        ("tick_001.ogg", s3 + 0.24, 0.18),
+        ("tick_001.ogg", s3 + 0.62, 0.18),
+        ("tick_001.ogg", s3 + 1.00, 0.18),
+        ("whoosh-fast-transition.mp3", max(0.0, s4 - 0.08), 0.16),
+        ("click_002.ogg", s4 + 0.22, 0.18),
+        ("tick_001.ogg", s4 + 0.78, 0.16),
+        ("whoosh-impact.mp3", max(0.0, s5 - 0.04), 0.20),
+        ("click_002.ogg", s5 + 0.90, 0.22),
+        ("confirmation_001.ogg", s5 + 1.48, 0.24),
+    ]
+    build_audio_master(beat_metas, starts, sfx, total_dur, comp_dir / "mix.wav", dark_bed=True)
+    caps_html, js = build_obsidian_captions_block(spec["beats"], beat_metas, starts)
+
+    # Beat 0: Hook clash tiles
+    tl_l = od.get("tile_l") or {"glyph": "$$", "label": "PAID", "color": "#EF4444"}
+    tl_r = od.get("tile_r") or {"glyph": "OS", "label": "FREE", "color": accent2}
+    eyebrow = od.get("hook_eyebrow", "OPEN SOURCE REPLACEMENT")
+
+    # Beat 1: Angled 3D pricing / GitHub card
+    card = od.get("angled_card") or {}
+    card_k = card.get("kicker", "MONTHLY BILL VS GITHUB")
+    card_title = card.get("title", "Open Stack")
+    card_old = card.get("old_price", "$129/mo")
+    card_new = card.get("new_price", "$0")
+    card_meta = card.get("meta", "MIT · LOCAL · UNLIMITED")
+    card_rows = card.get("rows") or [["Templates", "FREE"], ["Watermark", "NONE"], ["License", "OPEN"]]
+
+    # Beat 2: Hero tile on glowing pedestal
+    hero = od.get("hero_tile") or {}
+    hero_glyph = hero.get("glyph", "FX")
+    hero_name = hero.get("name", spec.get("topic", "OPEN ENGINE"))
+    hero_sub = hero.get("sub", "FREE · LOCAL · 30 FPS")
+    hero_b1 = hero.get("badge_l", "ZERO API COST")
+    hero_b2 = hero.get("badge_r", "MIT / APACHE")
+
+    # Beat 3: Cable or 4-slot dock
+    dock_mode = od.get("dock_mode", "dock")
+    dock_items = od.get("dock_items") or [
+        ["01", "GSAP", "Real easing", "#22C55E"],
+        ["02", "MOTION", "56 templates", "#3B82F6"],
+        ["03", "HOOKS", "26 formulas", "#A855F7"],
+        ["04", "DESIGN", "Anti-slop", "#F59E0B"],
+    ]
+    cable_l = od.get("cable_l") or ["SRC", "RAW SCRIPT", "#3B82F6"]
+    cable_r = od.get("cable_r") or ["OUT", "1080P REEL", accent2]
+
+    # Beat 4: Prompt bar + 6-tile gallery
+    prompt_txt = od.get("prompt_text", "Build a 24s obsidian reel with GSAP physics...")
+    prompt_badge = od.get("prompt_badge", "0 CREDITS | UNLIMITED")
+    gallery = od.get("gallery") or [
+        ["01", "HOOK", "Clash", "#3B82F6"],
+        ["02", "CARD", "3D Tilt", "#EF4444"],
+        ["03", "HERO", "Pedestal", "#10B981"],
+        ["04", "DOCK", "4-Slot", "#A855F7"],
+        ["05", "GRID", "Outputs", "#F59E0B"],
+        ["06", "DM", "Auto-Reply", "#06B6D4"],
+    ]
+
+    # Beat 5: Dark IG Comment + DM CTA
+    ig_handle = od.get("ig_handle", "your_handle")
+    ig_dm_title = od.get("dm_title", "Sent to your DMs")
+    ig_dm_sub = od.get("dm_sub", "All GitHub links + ready setup guide.")
+    ig_dm_link = od.get("dm_link", "github.com/benny-png/open-reels-engine")
+
+    # GSAP choreography (Beat 0 visible immediately at t=0, no conflicting duplicate tl.set)
+    js += [
+        'tl.set("#obs1, #obs2, #obs3, #obs4, #obs5", {opacity:0}, 0);',
+        'tl.set("#flash", {opacity:0}, 0);',
+        'tl.fromTo("#clash-l", {x:-240, rotation:-18, opacity:1}, {x:0, rotation:-9, opacity:1, duration:.36, ease:"power4.out"}, 0);',
+        'tl.fromTo("#clash-r", {x:240, rotation:18, opacity:1}, {x:0, rotation:9, opacity:1, duration:.36, ease:"power4.out"}, 0);',
+        'tl.fromTo("#clash-bolt", {scale:0, opacity:0}, {scale:1.15, opacity:1, duration:.20, ease:"back.out(2.2)", immediateRender:false}, 0.28);',
+        'tl.to("#clash-bolt", {scale:1, duration:.18, ease:"power2.out"}, 0.48);',
+        'tl.fromTo("#obs-sparks", {scale:.2, opacity:0}, {scale:1.18, opacity:1, duration:.34, ease:"power3.out", immediateRender:false}, 0.28);',
+        'tl.to("#obs-sparks", {opacity:.25, duration:.50}, 0.62);',
+        f'tl.fromTo("#cam", {{x:-9, y:7}}, {{x:0, y:0, duration:.20, ease:"elastic.out(1.2,0.3)", immediateRender:false}}, 0.30);',
+        f'tl.to("#obs0", {{scale:1.08, opacity:0, filter:"blur(18px)", duration:.26, ease:"power3.in"}}, {max(0.45, e0 - 0.26):.3f});',
+    ]
+
+    # Beat 1: Angled 3D pricing/GitHub card
+    js += [
+        f'tl.fromTo("#obs1", {{opacity:0, y:70, filter:"blur(14px)"}}, {{opacity:1, y:0, filter:"blur(0px)", duration:.32, ease:"power3.out", immediateRender:false}}, {s1 - 0.08:.3f});',
+        f'tl.fromTo("#ac-wrap", {{rotationY:-24, rotationX:14, rotationZ:-4}}, {{rotationY:-9, rotationX:5, rotationZ:-1.5, duration:{max(0.8, e1 - s1):.2f}, ease:"power2.out", immediateRender:false}}, {s1:.3f});',
+        f'tl.fromTo("#old-bar", {{scaleX:0}}, {{scaleX:1, duration:.28, ease:"power3.out", immediateRender:false}}, {s1 + 0.42:.3f});',
+        f'tl.fromTo("#ac-new", {{scale:1.8, opacity:0}}, {{scale:1, opacity:1, duration:.30, ease:"back.out(2)", immediateRender:false}}, {s1 + 0.72:.3f});',
+        f'tl.to("#obs1", {{x:-920, opacity:0, filter:"blur(18px)", duration:.26, ease:"power3.in"}}, {max(s1 + 0.5, e1 - 0.26):.3f});',
+    ]
+
+    # Beat 2: Hero tile on glowing pedestal
+    js += [
+        f'tl.fromTo("#obs2", {{opacity:0, scale:.88, filter:"blur(14px)"}}, {{opacity:1, scale:1, filter:"blur(0px)", duration:.32, ease:"power3.out", immediateRender:false}}, {s2 - 0.08:.3f});',
+        f'tl.fromTo("#hero-cube", {{y:-44, scale:.86}}, {{y:0, scale:1, duration:.46, ease:"back.out(1.6)", immediateRender:false}}, {s2:.3f});',
+        f'tl.fromTo(".pring", {{scale:.75, opacity:0}}, {{scale:1.08, opacity:.85, duration:.65, stagger:.12, ease:"power2.out", immediateRender:false}}, {s2 + 0.14:.3f});',
+        f'tl.fromTo("#hb1", {{x:-40, opacity:0}}, {{x:0, opacity:1, duration:.28, ease:"power3.out", immediateRender:false}}, {s2 + 0.55:.3f});',
+        f'tl.fromTo("#hb2", {{x:40, opacity:0}}, {{x:0, opacity:1, duration:.28, ease:"power3.out", immediateRender:false}}, {s2 + 0.72:.3f});',
+        f'tl.to("#obs2", {{scale:1.08, opacity:0, filter:"blur(18px)", duration:.26, ease:"power3.in"}}, {max(s2 + 0.5, e2 - 0.26):.3f});',
+    ]
+
+    # Beat 3: Cable or 4-slot dock
+    js.append(
+        f'tl.fromTo("#obs3", {{opacity:0, x:780, filter:"blur(14px)"}}, {{opacity:1, x:0, filter:"blur(0px)", duration:.30, ease:"power3.out", immediateRender:false}}, {s3 - 0.08:.3f});'
+    )
+    if dock_mode == "cable":
+        js += [
+            f'tl.fromTo("#fiber-glow", {{strokeDashoffset:100}}, {{strokeDashoffset:0, duration:1.05, ease:"power2.inOut", immediateRender:false}}, {s3 + 0.26:.3f});',
+            f'tl.fromTo("#cab-r", {{scale:.85, boxShadow:"0 24px 60px rgba(0,0,0,.6)"}}, {{scale:1.04, boxShadow:"0 0 70px {accent2}66, 0 24px 60px rgba(0,0,0,.7)", duration:.38, ease:"back.out(1.8)", immediateRender:false}}, {s3 + 1.05:.3f});',
+        ]
+    else:
+        for di in range(4):
+            js.append(
+                f'tl.fromTo("#dslot{di}", {{y:34, opacity:0, scale:.92}}, {{y:0, opacity:1, scale:1, duration:.28, ease:"back.out(1.6)", immediateRender:false}}, {s3 + 0.16 + di * 0.28:.3f});'
+            )
+    js.append(
+        f'tl.to("#obs3", {{x:-900, opacity:0, filter:"blur(18px)", duration:.26, ease:"power3.in"}}, {max(s3 + 0.5, e3 - 0.26):.3f});'
+    )
+
+    # Beat 4: Prompt bar + 6-tile gallery
+    js += [
+        f'tl.fromTo("#obs4", {{opacity:0, y:56, filter:"blur(14px)"}}, {{opacity:1, y:0, filter:"blur(0px)", duration:.30, ease:"power3.out", immediateRender:false}}, {s4 - 0.08:.3f});',
+        f'tl.fromTo("#prompt-clip", {{scaleX:0}}, {{scaleX:1, duration:1.10, ease:"steps(26)", immediateRender:false}}, {s4 + 0.18:.3f});',
+        f'tl.fromTo("#p-badge", {{scale:.82, opacity:0}}, {{scale:1, opacity:1, duration:.26, ease:"back.out(1.8)", immediateRender:false}}, {s4 + 0.52:.3f});',
+    ]
+    for gi in range(min(6, len(gallery))):
+        js.append(
+            f'tl.fromTo("#gtile{gi}", {{y:28, opacity:0, scale:.90}}, {{y:0, opacity:1, scale:1, duration:.26, ease:"back.out(1.5)", immediateRender:false}}, {s4 + 0.42 + gi * 0.12:.3f});'
+        )
+    js.append(
+        f'tl.to("#obs4", {{scale:.92, opacity:0, filter:"blur(16px)", duration:.24, ease:"power3.in"}}, {max(s4 + 0.5, s5 - 0.28):.3f});'
+    )
+
+    # Beat 5: Dark IG Comment + DM Auto-Reply drawer + animated cursor clicking Following
+    js += [
+        f'tl.fromTo("#flash", {{opacity:.42}}, {{opacity:0, duration:.20, ease:"power2.out", immediateRender:false}}, {s5:.3f});',
+        f'tl.fromTo("#obs5", {{opacity:0, y:60, scale:.94}}, {{opacity:1, y:0, scale:1, duration:.32, ease:"power4.out", immediateRender:false}}, {s5 - 0.04:.3f});',
+        f'tl.fromTo("#ig-cursor", {{x:150, y:260, opacity:0}}, {{x:0, y:0, opacity:1, duration:.52, ease:"power3.inOut", immediateRender:false}}, {s5 + 0.34:.3f});',
+        f'tl.to("#ig-fbtn", {{scale:.88, duration:.08, ease:"power2.in"}}, {s5 + 0.88:.3f});',
+        f'tl.set("#btn-follow-on", {{opacity:0}}, {s5 + 0.94:.3f});',
+        f'tl.set("#btn-follow-off", {{opacity:1}}, {s5 + 0.94:.3f});',
+        f'tl.to("#ig-fbtn", {{scale:1, duration:.18, ease:"back.out(2.2)"}}, {s5 + 0.96:.3f});',
+        f'tl.fromTo("#ig-cmt", {{y:24, opacity:0}}, {{y:0, opacity:1, duration:.26, ease:"power3.out", immediateRender:false}}, {s5 + 1.06:.3f});',
+        f'tl.fromTo("#ig-dm", {{y:34, opacity:0, scale:.94}}, {{y:0, opacity:1, scale:1, duration:.34, ease:"back.out(1.7)", immediateRender:false}}, {s5 + 1.46:.3f});',
+        f'tl.fromTo("#obs-cta-pill", {{y:26, opacity:0, scale:.90}}, {{y:0, opacity:1, scale:1, duration:.34, ease:"back.out(1.9)", immediateRender:false}}, {s5 + 1.68:.3f});',
+    ]
+
+    n_grain = max(2, int(total_dur * 12))
+    js.append(f'tl.to("#grain", {{backgroundPosition:"260px 180px", duration:{total_dur:.3f}, ease:"steps({n_grain})"}}, 0);')
+    js.append(f'tl.to("#obs-prog", {{scaleX:1, duration:{total_dur:.3f}, ease:"none"}}, 0);')
+
+    spark_lines: list[str] = []
+    for i in range(12):
+        rad = 155 * (1.0 if i % 2 == 0 else 0.72)
+        ang = i * 0.5236
+        sx = 200 + int(rad * math.cos(ang))
+        sy = 200 + int(rad * math.sin(ang))
+        scol = accent if i % 2 == 0 else "#FFFFFF"
+        sw = 4 if i % 2 == 0 else 2.5
+        spark_lines.append(
+            f'<line x1="200" y1="200" x2="{sx}" y2="{sy}" stroke="{scol}" stroke-width="{sw}" stroke-linecap="round"/>'
+        )
+    sparks_svg = "".join(spark_lines)
+
+    card_rows_html = "".join(
+        f'<div class="ac-row"><span>{html.escape(str(r[0]))}</span><b style="color:{accent2};">{html.escape(str(r[1]))}</b></div>'
+        for r in card_rows[:3]
+    )
+
+    if dock_mode == "cable":
+        dock_inner = f"""
+        <div class="cable-stage">
+          <div class="cab-tile" style="border-color:{html.escape(str(cable_l[2]))};box-shadow:0 0 48px {html.escape(str(cable_l[2]))}40,0 26px 58px rgba(0,0,0,.68);">
+            <div class="cab-glyph" style="color:{html.escape(str(cable_l[2]))};">{html.escape(str(cable_l[0]))}</div>
+            <div class="cab-lbl">{html.escape(str(cable_l[1]))}</div>
+          </div>
+          <svg class="fiber-svg" viewBox="0 0 260 120" preserveAspectRatio="none">
+            <path d="M8,60 C86,12 174,108 252,60" stroke="rgba(255,255,255,.16)" stroke-width="10" fill="none" stroke-linecap="round"/>
+            <path id="fiber-glow" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100" d="M8,60 C86,12 174,108 252,60" stroke="{accent2}" stroke-width="7" fill="none" stroke-linecap="round" style="filter:drop-shadow(0 0 12px {accent2});"/>
+          </svg>
+          <div class="cab-tile" id="cab-r" style="border-color:{html.escape(str(cable_r[2]))};">
+            <div class="cab-glyph" style="color:{html.escape(str(cable_r[2]))};">{html.escape(str(cable_r[0]))}</div>
+            <div class="cab-lbl">{html.escape(str(cable_r[1]))}</div>
+          </div>
+        </div>
+        <div class="floor-refl-wide"></div>
+        """
+    else:
+        slots_html = "".join(
+            f'<div class="dslot" id="dslot{i}">'
+            f'<div class="ds-top"><span class="ds-num" style="color:{html.escape(str(d[3]))};">{html.escape(str(d[0]))}</span>'
+            f'<i class="ds-led" style="background:{html.escape(str(d[3]))};box-shadow:0 0 14px {html.escape(str(d[3]))};"></i></div>'
+            f'<div class="ds-name">{html.escape(str(d[1]))}</div>'
+            f'<div class="ds-sub">{html.escape(str(d[2]))}</div></div>'
+            for i, d in enumerate(dock_items[:4])
+        )
+        dock_inner = f'<div class="dock-tray"><div class="dock-hdr">MODULAR STACK · 01–04</div><div class="dock-grid">{slots_html}</div></div><div class="floor-refl-wide"></div>'
+
+    gallery_html = "".join(
+        f'<div class="gtile" id="gtile{i}" style="background:linear-gradient(155deg,{html.escape(str(g[3]))}32 0%, rgba(12,16,24,.94) 68%);border-color:{html.escape(str(g[3]))}55;">'
+        f'<span class="gt-k" style="color:{html.escape(str(g[3]))};">{html.escape(str(g[0]))} · {html.escape(str(g[1]))}</span>'
+        f'<b class="gt-t">{html.escape(str(g[2]))}</b></div>'
+        for i, g in enumerate(gallery[:6])
+    )
+
+    page = f"""<!doctype html>
+<html lang="en" data-resolution="portrait">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
+<title>{html.escape(spec["title"])}</title>
+<script src="a/gsap.min.js"></script>
+<style>
+@font-face {{ font-family: "Clash Display"; src: url("a/fonts/ClashDisplay-Variable.ttf") format("truetype"); font-weight: 200 700; }}
+@font-face {{ font-family: "Inter"; src: url("a/fonts/Inter-Variable.ttf") format("truetype"); font-weight: 300 900; }}
+@font-face {{ font-family: "Instrument Serif"; src: url("a/fonts/InstrumentSerif-Italic.ttf") format("truetype"); font-style: italic; font-weight: 400; }}
+@font-face {{ font-family: "JetBrains Mono"; src: url("a/fonts/JetBrainsMono-Variable.ttf") format("truetype"); font-weight: 300 800; }}
+* {{ margin:0; padding:0; box-sizing:border-box; }}
+html, body {{ width:1080px; height:1920px; overflow:hidden; background:#04060A; }}
+#root {{ position:relative; width:1080px; height:1920px; overflow:hidden; background:#04060A; color:#F8FAFC; font-family:"Inter", sans-serif; }}
+#cam {{ position:absolute; inset:0; }}
+
+/* Obsidian ribbed architectural wall + spotlight pool */
+.obs-wall {{ position:absolute; top:0; left:0; right:0; height:1330px; background:
+  radial-gradient(62% 46% at 50% 24%, {accent}26 0%, rgba(255,255,255,.085) 38%, transparent 74%),
+  radial-gradient(48% 36% at 50% 72%, {accent2}1E 0%, transparent 72%),
+  linear-gradient(180deg, #0B0F17 0%, #05070C 78%, #020305 100%); }}
+.obs-ribs {{ position:absolute; top:0; left:0; right:0; height:1330px; background-image:
+  repeating-linear-gradient(90deg, rgba(255,255,255,.042) 0px, rgba(255,255,255,.042) 1px, transparent 1px, transparent 18px, rgba(0,0,0,.44) 18px, rgba(0,0,0,.44) 24px, transparent 24px, transparent 36px);
+  -webkit-mask-image:radial-gradient(ellipse 88% 72% at 50% 42%, #000 18%, transparent 100%); }}
+.obs-horizon {{ position:absolute; top:1328px; left:0; right:0; height:2px; background:
+  linear-gradient(90deg, transparent 0%, rgba(255,255,255,.28) 50%, transparent 100%); box-shadow:0 0 36px {accent}40; }}
+.obs-floor {{ position:absolute; top:1330px; left:0; right:0; bottom:0; background:
+  radial-gradient(65% 58% at 50% 0%, {accent}1A 0%, rgba(255,255,255,.045) 32%, transparent 70%),
+  linear-gradient(180deg, #070A11 0%, #030407 100%); }}
+.grain {{ position:absolute; inset:-60px; opacity:.038; pointer-events:none; mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.90' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); }}
+
+.topbar {{ position:absolute; top:84px; left:64px; right:64px; display:flex; justify-content:space-between; align-items:center; z-index:20; }}
+.tb-l {{ display:flex; align-items:center; gap:10px; font:600 19px/1 "JetBrains Mono", monospace; letter-spacing:.10em; color:rgba(248,250,252,.72); }}
+.tb-dot {{ width:9px; height:9px; border-radius:50%; background:{accent2}; box-shadow:0 0 12px {accent2}; }}
+.tb-r {{ font:600 18px/1 "JetBrains Mono", monospace; letter-spacing:.10em; color:rgba(248,250,252,.48); }}
+
+/* Signature Top-Mounted Floating Word-Timed Captions (Zero Pill Box) */
+.ocap-zone {{ position:absolute; top:154px; left:54px; right:54px; height:228px; display:flex; align-items:center; justify-content:center; z-index:30; }}
+.ocap-chunk {{ position:absolute; max-width:972px; display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:10px 22px; text-align:center; }}
+.ocw {{ display:inline-block; font:600 58px/1.15 "Inter", sans-serif; letter-spacing:-.03em; color:#FFFFFF;
+  text-shadow:0 10px 30px rgba(0,0,0,.65); }}
+.figma-box {{ position:relative; padding:2px 18px 8px; border:2.5px solid #3B82F6; background:rgba(59,130,246,.16);
+  box-shadow:0 0 36px rgba(59,130,246,.32); border-radius:2px; }}
+.figma-box .ftxt {{ font:italic 400 72px/1.0 "Instrument Serif", serif; letter-spacing:-.01em; color:#FFFFFF; }}
+.fh {{ position:absolute; width:10px; height:10px; background:#FFFFFF; border:2px solid #3B82F6; }}
+.fh.tl {{ left:-6px; top:-6px; }} .fh.tr {{ right:-6px; top:-6px; }} .fh.bl {{ left:-6px; bottom:-6px; }} .fh.br {{ right:-6px; bottom:-6px; }}
+
+/* Stage Scenes */
+.obs-scene {{ position:absolute; left:52px; right:52px; top:398px; height:930px; display:flex; flex-direction:column; align-items:center; justify-content:center; z-index:15; }}
+#obs0 {{ opacity:1; }} #obs1, #obs2, #obs3, #obs4, #obs5 {{ opacity:0; }}
+
+/* Beat 0: Hook Clash */
+.hook-eyebrow {{ font:italic 400 44px/1.1 "Instrument Serif", serif; color:rgba(248,250,252,.78); letter-spacing:.01em; margin-bottom:46px; text-align:center; }}
+.clash-row {{ position:relative; width:900px; height:430px; display:flex; align-items:center; justify-content:center; gap:52px; }}
+.tile3d {{ position:relative; width:300px; height:300px; border-radius:64px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px;
+  border:2px solid rgba(255,255,255,.28); overflow:hidden; }}
+.tile3d::before {{ content:""; position:absolute; inset:0; background:linear-gradient(160deg, rgba(255,255,255,.24) 0%, transparent 45%, rgba(0,0,0,.30) 100%); pointer-events:none; }}
+.tile-l {{ background:linear-gradient(155deg, {tl_l["color"]}EE, #111622 92%); box-shadow:inset 0 2px 0 rgba(255,255,255,.35), 0 22px 0 rgba(0,0,0,.65), 0 42px 90px {tl_l["color"]}42; }}
+.tile-r {{ background:linear-gradient(155deg, {tl_r["color"]}EE, #0D171B 92%); box-shadow:inset 0 2px 0 rgba(255,255,255,.35), 0 22px 0 rgba(0,0,0,.65), 0 42px 90px {tl_r["color"]}42; }}
+.t-glyph {{ position:relative; font:700 104px/1 "Clash Display", sans-serif; color:#FFFFFF; letter-spacing:-.04em; text-shadow:0 8px 24px rgba(0,0,0,.45); }}
+.t-lbl {{ position:relative; font:700 22px/1 "JetBrains Mono", monospace; letter-spacing:.18em; color:rgba(255,255,255,.88); }}
+.clash-bolt {{ position:absolute; width:96px; height:96px; border-radius:50%; background:#FFFFFF; color:#04060A;
+  display:flex; align-items:center; justify-content:center; font:700 34px/1 "Clash Display", sans-serif; z-index:10;
+  box-shadow:0 0 60px rgba(255,255,255,.72), 0 0 110px {accent}88; opacity:0; }}
+.obs-sparks {{ position:absolute; width:400px; height:400px; pointer-events:none; opacity:0; }}
+.refl-row {{ position:absolute; bottom:-24px; display:flex; gap:52px; opacity:.26; transform:scaleY(-1); filter:blur(6px); pointer-events:none;
+  -webkit-mask-image:linear-gradient(to bottom, rgba(0,0,0,.85), transparent 68%); }}
+.refl-sq {{ width:300px; height:120px; border-radius:54px; }}
+
+/* Beat 1: Angled 3D Pricing / GitHub Card */
+.persp {{ perspective:1400px; display:flex; flex-direction:column; align-items:center; }}
+.acard {{ width:820px; padding:54px 56px; border-radius:36px; transform-style:preserve-3d;
+  background:linear-gradient(155deg, rgba(24,30,44,.94), rgba(10,13,20,.96));
+  border:2px solid rgba(255,255,255,.18); box-shadow:0 50px 110px rgba(0,0,0,.78), inset 0 1px 0 rgba(255,255,255,.22), 0 0 80px {accent}22; }}
+.ac-k {{ font:600 19px/1 "JetBrains Mono", monospace; letter-spacing:.18em; color:{accent}; }}
+.ac-t {{ margin-top:16px; font:700 56px/1.04 "Clash Display", sans-serif; color:#FFFFFF; }}
+.ac-price-box {{ margin-top:34px; display:flex; align-items:baseline; gap:28px; padding-bottom:28px; border-bottom:1.5px solid rgba(255,255,255,.12); }}
+.ac-old {{ position:relative; font:700 52px/1 "JetBrains Mono", monospace; color:#94A3B8; }}
+.old-bar {{ position:absolute; left:-8px; right:-8px; top:52%; height:7px; border-radius:4px; background:#EF4444; transform-origin:0 50%; transform:scaleX(0); box-shadow:0 0 20px rgba(239,68,68,.75); }}
+.ac-arr {{ font:700 44px/1 "Inter", sans-serif; color:rgba(255,255,255,.45); }}
+.ac-new {{ font:700 104px/1 "Clash Display", sans-serif; color:{accent2}; text-shadow:0 0 46px {accent2}66; opacity:0; }}
+.ac-rows {{ margin-top:26px; display:flex; flex-direction:column; gap:18px; }}
+.ac-row {{ display:flex; justify-content:space-between; font:600 26px/1.2 "Inter", sans-serif; color:#CBD5E1; }}
+.ac-row b {{ font-family:"JetBrains Mono", monospace; letter-spacing:.08em; }}
+.ac-meta {{ margin-top:28px; padding:12px 20px; display:inline-block; border-radius:999px; background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.14);
+  font:600 18px/1 "JetBrains Mono", monospace; letter-spacing:.12em; color:#94A3B8; }}
+.floor-refl-card {{ width:740px; height:96px; margin-top:16px; border-radius:26px;
+  background:linear-gradient(180deg, {accent}28 0%, transparent 90%); filter:blur(14px); opacity:.55; }}
+
+/* Beat 2: Hero Tile on Pedestal */
+.ped-stage {{ position:relative; width:900px; height:760px; display:flex; flex-direction:column; align-items:center; justify-content:center; }}
+.pring {{ position:absolute; top:385px; border-radius:50%; border:2px solid {accent}55; pointer-events:none; opacity:0; }}
+.pring.p1 {{ width:420px; height:118px; }} .pring.p2 {{ width:600px; height:166px; border-color:{accent2}44; }} .pring.p3 {{ width:780px; height:216px; border-color:rgba(255,255,255,.18); }}
+.hero-cube {{ position:relative; width:340px; height:340px; border-radius:74px; z-index:5;
+  background:linear-gradient(150deg, {accent}F0 0%, #10172A 62%, #070A12 100%);
+  border:2.5px solid rgba(255,255,255,.32); display:flex; flex-direction:column; align-items:center; justify-content:center;
+  box-shadow:inset 0 2px 0 rgba(255,255,255,.45), 0 28px 0 #0A0E17, 0 54px 120px {accent}58; }}
+.hero-glyph {{ font:700 124px/1 "Clash Display", sans-serif; color:#FFFFFF; letter-spacing:-.05em; text-shadow:0 12px 30px rgba(0,0,0,.5); }}
+.hero-title {{ margin-top:78px; font:700 62px/1.02 "Clash Display", sans-serif; text-align:center; color:#FFFFFF; z-index:6; }}
+.hero-sub {{ margin-top:14px; font:600 21px/1 "JetBrains Mono", monospace; letter-spacing:.16em; color:{accent2}; z-index:6; }}
+.hbadges {{ margin-top:34px; display:flex; gap:20px; z-index:6; }}
+.hbadge {{ padding:13px 24px; border-radius:999px; background:rgba(15,23,42,.9); border:1.5px solid rgba(255,255,255,.2);
+  font:600 18px/1 "JetBrains Mono", monospace; letter-spacing:.10em; color:#E2E8F0; opacity:0; }}
+
+/* Beat 3: Dock or Fiber Cable */
+.dock-tray {{ width:920px; padding:38px; border-radius:36px; background:linear-gradient(180deg, rgba(18,22,32,.95), rgba(8,10,16,.98));
+  border:2px solid rgba(255,255,255,.16); box-shadow:0 44px 100px rgba(0,0,0,.78), inset 0 1px 0 rgba(255,255,255,.18); }}
+.dock-hdr {{ font:600 19px/1 "JetBrains Mono", monospace; letter-spacing:.18em; color:#94A3B8; margin-bottom:28px; text-align:center; }}
+.dock-grid {{ display:grid; grid-template-columns:1fr 1fr; gap:22px; }}
+.dslot {{ padding:32px 28px; border-radius:24px; background:rgba(255,255,255,.04); border:1.5px solid rgba(255,255,255,.14); opacity:0; }}
+.ds-top {{ display:flex; justify-content:space-between; align-items:center; }}
+.ds-num {{ font:700 24px/1 "JetBrains Mono", monospace; letter-spacing:.10em; }}
+.ds-led {{ width:12px; height:12px; border-radius:50%; }}
+.ds-name {{ margin-top:22px; font:700 40px/1.02 "Clash Display", sans-serif; color:#FFFFFF; }}
+.ds-sub {{ margin-top:8px; font:500 22px/1.25 "Inter", sans-serif; color:#94A3B8; }}
+.cable-stage {{ width:940px; display:flex; align-items:center; justify-content:space-between; gap:10px; }}
+.cab-tile {{ width:310px; height:310px; border-radius:64px; background:linear-gradient(155deg,#192133,#090C14); border:2.5px solid;
+  display:flex; flex-direction:column; align-items:center; justify-content:center; gap:16px; }}
+.cab-glyph {{ font:700 84px/1 "Clash Display", sans-serif; }}
+.cab-lbl {{ font:700 20px/1 "JetBrains Mono", monospace; letter-spacing:.14em; color:#E2E8F0; }}
+.fiber-svg {{ width:270px; height:120px; overflow:visible; }}
+.floor-refl-wide {{ width:860px; height:84px; margin-top:20px; border-radius:999px; background:radial-gradient(50% 60% at 50% 0%, {accent2}2B, transparent 80%); filter:blur(12px); }}
+
+/* Beat 4: macOS Prompt Bar + 6-Tile Gallery */
+.pbar-wrap {{ width:920px; border-radius:26px; background:rgba(13,17,26,.96); border:2px solid rgba(255,255,255,.18);
+  padding:22px 26px 26px; box-shadow:0 36px 80px rgba(0,0,0,.72); }}
+.pbar-top {{ display:flex; justify-content:space-between; align-items:center; margin-bottom:18px; }}
+.dots {{ display:flex; gap:9px; }} .dots i {{ width:13px; height:13px; border-radius:50%; display:block; }}
+.p-badge {{ padding:8px 16px; border-radius:999px; background:{accent2}22; border:1.5px solid {accent2}88; color:{accent2};
+  font:700 16px/1 "JetBrains Mono", monospace; letter-spacing:.10em; opacity:0; }}
+.prompt-line {{ position:relative; padding:18px 20px; border-radius:16px; background:#06090F; border:1.5px solid rgba(255,255,255,.10); overflow:hidden; }}
+#prompt-clip {{ font:500 24px/1.3 "JetBrains Mono", monospace; color:#F8FAFC; white-space:nowrap; transform-origin:0 50%; overflow:hidden; }}
+.gal-grid {{ margin-top:28px; width:920px; display:grid; grid-template-columns:repeat(3, 1fr); gap:18px; }}
+.gtile {{ height:186px; border-radius:24px; border:1.5px solid; padding:24px; display:flex; flex-direction:column; justify-content:space-between; opacity:0;
+  box-shadow:0 22px 46px rgba(0,0,0,.52); }}
+.gt-k {{ font:700 16px/1 "JetBrains Mono", monospace; letter-spacing:.10em; }}
+.gt-t {{ font:700 32px/1.05 "Clash Display", sans-serif; color:#FFFFFF; }}
+
+/* Beat 5: Dark IG Comment + DM Auto-Reply Drawer */
+.ig-wrap {{ position:relative; width:860px; display:flex; flex-direction:column; align-items:center; gap:24px; }}
+.ig-card {{ position:relative; width:860px; border-radius:34px; background:#0D1017; border:2px solid rgba(255,255,255,.16);
+  padding:32px 34px; box-shadow:0 44px 100px rgba(0,0,0,.82), 0 0 80px {accent}22; }}
+.ig-hdr {{ display:flex; justify-content:space-between; align-items:center; padding-bottom:24px; border-bottom:1.5px solid rgba(255,255,255,.10); }}
+.ig-user {{ display:flex; align-items:center; gap:16px; }}
+.ig-av {{ width:64px; height:64px; border-radius:50%; background:linear-gradient(135deg, {accent}, {accent2}); display:flex; align-items:center; justify-content:center;
+  font:800 28px/1 "Clash Display", sans-serif; color:#04060A; border:2px solid #FFFFFF; }}
+.ig-user b {{ display:block; font:700 27px/1.1 "Inter", sans-serif; color:#FFFFFF; }}
+.ig-user span {{ display:block; margin-top:4px; font:500 18px/1 "Inter", sans-serif; color:#94A3B8; }}
+.ig-fbtn {{ position:relative; width:176px; height:58px; border-radius:14px; overflow:hidden; }}
+.fstate {{ position:absolute; inset:0; display:flex; align-items:center; justify-content:center; font:700 22px/1 "Inter", sans-serif; border-radius:14px; }}
+#btn-follow-on {{ background:#3B82F6; color:#FFFFFF; opacity:1; }}
+#btn-follow-off {{ background:#1F2937; color:#E2E8F0; border:1.5px solid rgba(255,255,255,.16); opacity:0; }}
+.ig-cursor {{ position:absolute; right:74px; top:56px; width:44px; height:44px; z-index:20; opacity:0; filter:drop-shadow(0 6px 14px rgba(0,0,0,.7)); }}
+.ig-cmt {{ margin-top:26px; display:flex; align-items:center; gap:16px; padding:18px 22px; border-radius:20px; background:rgba(255,255,255,.05); opacity:0; }}
+.ig-cmt-av {{ width:44px; height:44px; border-radius:50%; background:#334155; display:flex; align-items:center; justify-content:center; font:700 19px/1 "Inter", sans-serif; }}
+.ig-cmt-txt {{ font:600 25px/1.2 "Inter", sans-serif; color:#F8FAFC; }}
+.ig-cmt-txt b {{ color:{accent}; font-family:"JetBrains Mono", monospace; }}
+.ig-dm {{ margin-top:20px; padding:24px; border-radius:22px; background:linear-gradient(135deg, {accent}24, {accent2}1C); border:1.5px solid {accent2}77; opacity:0; }}
+.dm-top {{ display:flex; justify-content:space-between; align-items:center; font:700 17px/1 "JetBrains Mono", monospace; color:{accent2}; letter-spacing:.10em; }}
+.dm-b {{ margin-top:12px; font:700 28px/1.15 "Inter", sans-serif; color:#FFFFFF; }}
+.dm-link {{ margin-top:10px; font:600 20px/1.2 "JetBrains Mono", monospace; color:#93C5FD; }}
+.obs-cta-pill {{ padding:24px 52px; border-radius:999px; background:#FFFFFF; color:#04060A; opacity:0;
+  font:800 38px/1 "JetBrains Mono", monospace; letter-spacing:.08em; box-shadow:0 0 60px {accent}66, 0 18px 46px rgba(0,0,0,.6); }}
+
+.obs-prog-track {{ position:absolute; left:64px; right:64px; bottom:214px; height:5px; border-radius:999px; background:rgba(255,255,255,.12); overflow:hidden; z-index:20; }}
+#obs-prog {{ width:100%; height:100%; background:linear-gradient(90deg, {accent}, {accent2}); transform-origin:0 50%; transform:scaleX(0); }}
+.foot {{ position:absolute; bottom:152px; left:64px; right:64px; text-align:center; font:600 18px/1 "JetBrains Mono", monospace; letter-spacing:.14em; color:rgba(255,255,255,.32); z-index:20; }}
+.flash {{ position:absolute; inset:0; background:#FFFFFF; opacity:0; pointer-events:none; z-index:50; }}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="{total_dur:.3f}" data-width="1080" data-height="1920">
+  <div id="cam">
+    <div class="obs-wall"></div>
+    <div class="obs-ribs"></div>
+    <div class="obs-horizon"></div>
+    <div class="obs-floor"></div>
+
+    <div class="topbar">
+      <span class="tb-l"><i class="tb-dot"></i>{html.escape(spec["topic"])}</span>
+      <span class="tb-r">OBSIDIAN · 30 FPS</span>
+    </div>
+
+    <div class="ocap-zone">{caps_html}</div>
+
+    <div class="obs-scene" id="obs0">
+      <div class="hook-eyebrow">{html.escape(eyebrow)}</div>
+      <div class="clash-row">
+        <svg class="obs-sparks" id="obs-sparks" viewBox="0 0 400 400">{sparks_svg}</svg>
+        <div class="tile3d tile-l" id="clash-l"><span class="t-glyph">{html.escape(str(tl_l["glyph"]))}</span><span class="t-lbl">{html.escape(str(tl_l["label"]))}</span></div>
+        <div class="clash-bolt" id="clash-bolt">→</div>
+        <div class="tile3d tile-r" id="clash-r"><span class="t-glyph">{html.escape(str(tl_r["glyph"]))}</span><span class="t-lbl">{html.escape(str(tl_r["label"]))}</span></div>
+        <div class="refl-row"><div class="refl-sq" style="background:{tl_l["color"]}66;"></div><div class="refl-sq" style="background:{tl_r["color"]}66;"></div></div>
+      </div>
+    </div>
+
+    <div class="obs-scene" id="obs1">
+      <div class="persp">
+        <div class="acard" id="ac-wrap">
+          <div class="ac-k">{html.escape(str(card_k))}</div>
+          <div class="ac-t">{html.escape(str(card_title))}</div>
+          <div class="ac-price-box">
+            <span class="ac-old">{html.escape(str(card_old))}<i class="old-bar" id="old-bar"></i></span>
+            <span class="ac-arr">→</span>
+            <span class="ac-new" id="ac-new">{html.escape(str(card_new))}</span>
+          </div>
+          <div class="ac-rows">{card_rows_html}</div>
+          <div class="ac-meta">{html.escape(str(card_meta))}</div>
+        </div>
+        <div class="floor-refl-card"></div>
+      </div>
+    </div>
+
+    <div class="obs-scene" id="obs2">
+      <div class="ped-stage">
+        <div class="pring p1"></div><div class="pring p2"></div><div class="pring p3"></div>
+        <div class="hero-cube" id="hero-cube"><span class="hero-glyph">{html.escape(str(hero_glyph))}</span></div>
+        <div class="hero-title">{html.escape(str(hero_name))}</div>
+        <div class="hero-sub">{html.escape(str(hero_sub))}</div>
+        <div class="hbadges"><span class="hbadge" id="hb1">{html.escape(str(hero_b1))}</span><span class="hbadge" id="hb2">{html.escape(str(hero_b2))}</span></div>
+      </div>
+    </div>
+
+    <div class="obs-scene" id="obs3">{dock_inner}</div>
+
+    <div class="obs-scene" id="obs4">
+      <div class="pbar-wrap">
+        <div class="pbar-top">
+          <div class="dots"><i style="background:#EF4444;"></i><i style="background:#F59E0B;"></i><i style="background:#10B981;"></i></div>
+          <span class="p-badge" id="p-badge">{html.escape(str(prompt_badge))}</span>
+        </div>
+        <div class="prompt-line"><div id="prompt-clip">&gt; {html.escape(str(prompt_txt))}</div></div>
+      </div>
+      <div class="gal-grid">{gallery_html}</div>
+    </div>
+
+    <div class="obs-scene" id="obs5">
+      <div class="ig-wrap">
+        <div class="ig-card">
+          <div class="ig-hdr">
+            <div class="ig-user"><div class="ig-av">N</div><div><b>@{html.escape(str(ig_handle))}</b><span>Automated DM drop · Instant</span></div></div>
+            <div class="ig-fbtn" id="ig-fbtn"><span class="fstate" id="btn-follow-on">Follow</span><span class="fstate" id="btn-follow-off">Following</span></div>
+          </div>
+          <svg class="ig-cursor" id="ig-cursor" viewBox="0 0 36 36"><path d="M7 4 L30 16 L18 19 L14 31 Z" fill="#FFFFFF" stroke="#04060A" stroke-width="2.5" stroke-linejoin="round"/></svg>
+          <div class="ig-cmt" id="ig-cmt"><div class="ig-cmt-av">U</div><div class="ig-cmt-txt">Just commented <b>{html.escape(cta_kw)}</b>!</div></div>
+          <div class="ig-dm" id="ig-dm">
+            <div class="dm-top"><span>DM AUTO-REPLY</span><span>SENT · 0.4s</span></div>
+            <div class="dm-b">{html.escape(str(ig_dm_title))} — {html.escape(str(ig_dm_sub))}</div>
+            <div class="dm-link">{html.escape(str(ig_dm_link))}</div>
+          </div>
+        </div>
+        <div class="obs-cta-pill" id="obs-cta-pill">COMMENT “{html.escape(cta_kw)}”</div>
+      </div>
+    </div>
+
+    <div class="obs-prog-track"><div id="obs-prog"></div></div>
+    <div class="foot">OPEN-REELS-ENGINE · OBSIDIAN STAGE · $0 STACK</div>
+    <div class="grain" id="grain"></div>
+    <div class="flash" id="flash"></div>
+  </div>
+  <audio id="mix" src="mix.wav" data-start="0" data-duration="{total_dur:.3f}" data-volume="1"></audio>
+</div>
+<script>
+const tl = gsap.timeline({{ paused: true }});
+{chr(10).join(js)}
+window.__timelines = window.__timelines || {{}};
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>
+"""
+    (comp_dir / "index.html").write_text(page, encoding="utf-8")
+    (comp_dir / "hyperframes.json").write_text(
+        json.dumps({"name": spec["id"], "hyperframes": HYPERFRAMES_VERSION}, indent=2), encoding="utf-8"
+    )
+    return total_dur
+
+
 def make_qa_strip(mp4_path: Path, out_jpg: Path, duration: float) -> None:
     times = [duration * p for p in (0.08, 0.25, 0.44, 0.62, 0.80, 0.93)]
     tmp_dir = out_jpg.parent / "_qa_frames"
@@ -1174,7 +1726,7 @@ def resolve_hyperframes_cmd(final_mp4: Path) -> tuple[list[str], dict[str, str]]
     hf = shutil.which("hyperframes")
     if hf:
         return [hf, "render", "-q", "delivery", "-o", str(final_mp4)], env
-    if Path(NODE22_BIN).exists():
+    if NODE22_BIN and Path(NODE22_BIN).exists():
         env["PATH"] = f"{NODE22_BIN}:{env.get('PATH', '')}"
     return ["npx", "-y", f"hyperframes@{HYPERFRAMES_VERSION}", "render", "-q", "delivery", "-o", str(final_mp4)], env
 
@@ -1218,6 +1770,8 @@ def render_entry(
         total_dur = build_chat_html(spec, metas, comp_dir)
     elif fmt == "versus_debate":
         total_dur = build_versus_html(spec, metas, comp_dir)
+    elif fmt == "obsidian_stage":
+        total_dur = build_obsidian_stage_html(spec, metas, comp_dir)
     else:
         raise SystemExit(f"Unsupported format: {fmt}")
 

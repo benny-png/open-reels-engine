@@ -93,10 +93,10 @@
 | 51 | [`Fannovel16/ComfyUI-Frame-Interpolation`](https://github.com/Fannovel16/ComfyUI-Frame-Interpolation) | RIFE optical flow | Turn 24fps AI clips into silky 60fps or clean slow-mo |
 | 52 | [`neverbiasu/ComfyUI-SAM2`](https://github.com/neverbiasu/ComfyUI-SAM2) | Segment Anything 2 | Zero-shot temporal video rotoscoping, masking & object tracking |
 | 53 | [`kijai/ComfyUI-DepthAnythingV2`](https://github.com/kijai/ComfyUI-DepthAnythingV2) / [`yuvraj108c/ComfyUI-Video-Depth-Anything`](https://github.com/yuvraj108c/ComfyUI-Video-Depth-Anything) | Temporal depth maps | Drive ControlNet depth, parallax camera moves & 3D compositing |
-| 54 | [`gitroomhq/postiz-app`](https://github.com/gitroomhq/postiz-app) | Self-hosted Docker stack | Self-hosted 24/7 social scheduler + analytics + MCP server |
+| 54 | [`gitroomhq/postiz-app`](https://github.com/gitroomhq/postiz-app) | Self-hosted via Docker | Self-hosted 24/7 social scheduler + analytics + MCP server |
 | 55 | [`Jakeschincariol/youtube-agent-skill`](https://github.com/Jakeschincariol/youtube-agent-skill) + [`yt-dlp/yt-dlp`](https://github.com/yt-dlp/yt-dlp) | MIT · Installed locally | Hook/title scoring (`hookscore.py`, `title.py`) + zero-API-key outlier scouting |
 
-*(Companion comedy structure cookbook: [justmates-51-episode-cookbook.md](file:///home/ai-beast/context/justmates-51-episode-cookbook.md) — empirically extracted from 51 viral episodes.)*
+*(Companion comedy structure cookbook: [justmates-51-episode-cookbook.md](https://github.com/benny-png/open-reels-engine/blob/main/playbooks/justmates-51-episode-cookbook.md) — empirically extracted from 51 viral episodes.)*
 
 ---
 
@@ -113,8 +113,8 @@
 1. **Identity Lock Keyframe:** `FLUX.1` (`dev`/`schnell`) + **PS2/RenderWare LoRA** (`strength 0.7–1.0` from Civitai/Hugging Face) + **PuLID Flux** (or **Flux Kontext**) locking a single reference face with zero style pollution.
 2. **Animate:** Pass keyframe into `Kijai/ComfyUI-WanVideoWrapper` (**Wan 2.2** 14B/1.3B GGUF I2V) or `LTX-Video` with slow cutscene camera prompts.
 3. **Voice & Foley:** `Chatterbox` (MIT) / `Kokoro` deadpan voice + `MMAudio` ambient street SFX + `LivePortrait`/`MuseTalk` if extra lip-sync is needed.
-4. **Retro Finish:** Apply exact 9:16 FFmpeg filter preset from [ps2_prompt_templates.json](file:///home/ai-beast/.gemini/antigravity/scratch/speedy-ai-reels/playbooks/ps2_prompt_templates.json) (`270×480` → `1080×1920`, 16-level `lutrgb`, `geq` scanlines, temporal `noise`, composite `eq`).
-5. **Story Structure:** Use [ps2-cutscene-ai-playbook.md](file:///home/ai-beast/context/ps2-cutscene-ai-playbook.md) (deadpan literal compliance + debate question CTA).
+4. **Retro Finish:** Apply exact 9:16 FFmpeg filter preset from [ps2_prompt_templates.json](./ps2_prompt_templates.json) (`270×480` → `1080×1920`, 16-level `lutrgb`, `geq` scanlines, temporal `noise`, composite `eq`).
+5. **Story Structure:** Use [ps2-cutscene-ai-playbook.md](https://github.com/benny-png/open-reels-engine/blob/main/playbooks/ps2-cutscene-ai-playbook.md) (deadpan literal compliance + debate question CTA).
 
 ### Recipe 3 — True 3D Retro Glitch Series (`$0` Pure 3D, Real Meshes Only)
 1. **Real 3D Assets:** Generate textured `.glb` character/props via `TRELLIS.2` or `Hunyuan3D-2` (NOT hand-coded primitive cubes!).
@@ -152,3 +152,17 @@
 | **4** | **Viral Auto-Clipping + Native Captions** | `yt-dlp` outlier scout + `WhisperX` + `auto-editor` + `MediaPipe` 9:16 speaker pan + `AI-Youtube-Shorts-Generator` | IShowSpeed, podcast clips, trending IG/AI talks | Fastest path to daily volume and follower velocity at `$0` |
 
 *(Optional bonus for PS2/GTA-glitch & monkey/sci-fi meme vibes without 3D render cost: **2D parallax cutouts + CRT scanline/VHS/Bayer-dither FFmpeg shader + PS2 HUD overlay + pitched TTS** — instant `<30s` renders, zero Blender!)*
+
+---
+
+## Recipe 6 — `@reelsuniai` Obsidian Stage (Added 2026-12-28)
+
+Full teardown: [reelsuniai_playbook.md](./reelsuniai_playbook.md) — derived from top 20 Reels of `@reelsuniai` (38.6K followers, ~6M views/30d, top reel **1.8M views / 22.4s**).
+
+- **Engine:** `render_trending.py --format obsidian_stage` (Chromium + GSAP, `HyperFrames 0.8.127`, `1080×1920 @ 30fps`, `-14 LUFS`).
+- **Signature Craft:**
+  1. **22–28s tight runtime** (~60–80 words, zero intro, David-vs-Goliath `$129/mo → $0` hook).
+  2. **Top-mounted floating word-timed captions** (no pill box): dimmed lead words, white active word, **blue `#3B82F6` Figma selection bounding box with 4 white corner handles** around emphasis words.
+  3. **Obsidian ribbed spotlight stage + glossy floor reflection** (`scaleY(-1)` + gradient mask + blur) with `Instrument Serif Italic` + `Inter`/`Clash Display` + `JetBrains Mono`.
+  4. **6 signature beats:** `hook_clash` → `angled_card` → `hero_tile` → `cable_dock` (fiber-optic SVG cable or 4-slot `01–04` dock) → `prompt_grid` (`0 CREDITS | UNLIMITED`) → `ig_dm_cta` (dark IG Comment/DM auto-reply drawer + cursor clicking `Following`).
+- **Free Skill Packs Wired In:** `Jakeschincariol/instagram-agent-skill` (powers `score_scripts.py` hook & AI-slop gate), `greensock/gsap-skills`, `iart-ai/motion-skills` (56 skills), `pbakaus/impeccable`.
