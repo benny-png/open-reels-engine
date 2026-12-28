@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "postiz": {
+      "url": "https://postiz.yourdomain.com/api/mcp",
+      "headers": {
+        "Authorization": "Bearer REPLACE_WITH_POSTIZ_API_KEY"
+      }
+    }
+  }
+}

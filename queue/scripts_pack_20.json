@@ -1,0 +1,1448 @@
+[
+  {
+    "id": "trend_clip_01_speed_bolt",
+    "status": "pending",
+    "format": "clip_remix",
+    "niche": "streamer_viral",
+    "title": "IShowSpeed Actually Raced Usain Bolt — The Insane Breakdown",
+    "topic": "VIRAL CLIP · 15M VIEWS",
+    "cta_keyword": "SPEED",
+    "voice": "en-US-BrianMultilingualNeural",
+    "rate": "+7%",
+    "accent": "#FACC15",
+    "accent2": "#EF4444",
+    "source_ref": "https://www.youtube.com/watch?v=PHSsdHu2Er0",
+    "clip_source": {
+      "youtube_id": "PHSsdHu2Er0",
+      "start_sec": 35,
+      "duration_sec": 18,
+      "clip_file": "clips/speed_bolt.mp4",
+      "badge": "15M VIEWS · REAL FOOTAGE"
+    },
+    "caption_lines": [
+      "IShowSpeed actually lined up next to Usain Bolt and tried to outrun physics.",
+      "",
+      "Comment who you got in a 40m rematch: Speed or prime Bolt?",
+      "Source clip: IShowSpeed (15M+ views breakdown)",
+      "Follow for daily viral clips & sci-fi edits"
+    ],
+    "beats": [
+      {
+        "id": "hook",
+        "tag": "01 · 15M VIEWS",
+        "callout": "SPEED VS USAIN BOLT",
+        "voiceover": "IShowSpeed really looked the fastest man in history in the eye and asked for a race.",
+        "emphasis": ["speed", "fastest", "history", "race"]
+      },
+      {
+        "id": "burst",
+        "tag": "02 · FIRST 10 METERS",
+        "callout": "EXPLOSIVE START",
+        "voiceover": "Off the line his acceleration shocked everyone. Most creators would be five meters back already.",
+        "emphasis": ["acceleration", "shocked", "five"]
+      },
+      {
+        "id": "truth",
+        "tag": "03 · REALITY CHECK",
+        "callout": "BOLT WAS CRUISING",
+        "voiceover": "Then Bolt shifted one gear without even breathing hard. That is the difference between fast and Olympic legend.",
+        "emphasis": ["bolt", "gear", "olympic", "legend"]
+      },
+      {
+        "id": "cta",
+        "tag": "04 · YOUR PICK",
+        "callout": "40M REMATCH?",
+        "voiceover": "Comment SPEED if he deserves a rematch with spikes on. Follow for more wild viral breakdowns.",
+        "emphasis": ["speed", "rematch", "spikes"]
+      }
+    ]
+  },
+  {
+    "id": "trend_vs_01_rick_thanos_doom",
+    "status": "pending",
+    "format": "versus_debate",
+    "niche": "scifi_multiverse",
+    "title": "Rick Sanchez vs Thanos vs Doctor Doom — Who Rules the Multiverse?",
+    "topic": "MULTIVERSE DEBATE · 2026",
+    "cta_keyword": "DOOM",
+    "voice": "en-US-BrianMultilingualNeural",
+    "rate": "+7%",
+    "accent": "#22C55E",
+    "accent2": "#A855F7",
+    "caption_lines": [
+      "Give all three 48 hours of prep time. Who actually walks out alive?",
+      "",
+      "Rick Sanchez (portal gun + infinite Ricks) vs Doctor Doom (Avengers: Doomsday)",
+      "Drop your winner below — top comment gets the next matchup!",
+      "Follow for daily Marvel, DC & Rick and Morty debates"
+    ],
+    "vs_data": {
+      "left": {"name": "RICK SANCHEZ", "sub": "C-137 · Portal Tech", "color": "#22C55E", "badge": "R"},
+      "right": {"name": "DOCTOR DOOM", "sub": "God Emperor · Magic", "color": "#A855F7", "badge": "D"},
+      "rounds": [
+        {"label": "RAW PREP IQ", "l_val": 98, "r_val": 94, "l_txt": "98", "r_txt": "94", "win": "RICK"},
+        {"label": "MULTIVERSE POWER", "l_val": 86, "r_val": 99, "l_txt": "86", "r_txt": "99", "win": "DOOM"},
+        {"label": "PLOT CHAOS", "l_val": 100, "r_val": 82, "l_txt": "100", "r_txt": "82", "win": "RICK"}
+      ],
+      "verdict_kicker": "48 HOURS PREP VERDICT",
+      "verdict_big": "RICK BY CHAOS",
+      "verdict_sub": "Doom out-scales Thanos — Rick rewrites the rules."
+    },
+    "beats": [
+      {
+        "id": "hook",
+        "voiceover": "Forget Thanos. Put Rick Sanchez against Doctor Doom with forty-eight hours of prep time.",
+        "emphasis": ["thanos", "rick", "doom", "forty-eight"]
+      },
+      {
+        "id": "r1",
+        "voiceover": "Round one: raw IQ. Doom built a time machine in a castle. Rick built a multiverse battery for his car.",
+        "emphasis": ["iq", "doom", "rick", "battery"]
+      },
+      {
+        "id": "r2",
+        "voiceover": "Round two: raw power. Doom steals godhood in Avengers Doomsday. Magic plus armor crushes portals straight up.",
+        "emphasis": ["power", "godhood", "doomsday", "magic"]
+      },
+      {
+        "id": "r3",
+        "voiceover": "Round three: chaos. Rick freezes time just to win an argument and never fights fair.",
+        "emphasis": ["chaos", "freezes", "argument", "fair"]
+      },
+      {
+        "id": "cta",
+        "voiceover": "Verdict: Doom beats Thanos, Rick steals the ending. Comment DOOM if you disagree.",
+        "emphasis": ["verdict", "doom", "rick", "disagree"]
+      }
+    ]
+  },
+  {
+    "id": "trend_vox_01_y2k38_bug",
+    "status": "pending",
+    "format": "vox_editorial",
+    "niche": "ai_tech",
+    "title": "Computers Have 11 Years Left Before This Clock Breaks Everything",
+    "topic": "TECH ALERT · 2.5M TREND",
+    "cta_keyword": "2038",
+    "voice": "en-US-BrianMultilingualNeural",
+    "rate": "+7%",
+    "source_ref": "https://www.youtube.com/watch?v=I0wufgGa6VI",
+    "caption_lines": [
+      "Remember Y2K? The real time bomb is 11 years away — January 19, 2038.",
+      "",
+      "32-bit Unix clocks hit 2,147,483,647 seconds and flip straight to 1901.",
+      "Comment 2038 to check if your stack is affected",
+      "Follow for fast tech breakdowns without fluff"
+    ],
+    "vox_data": {
+      "masthead_l": "THE TECH DISPATCH",
+      "masthead_r": "2.5M VIEWS · DEC 2026",
+      "headline_lines": ["COMPUTERS HAVE", "11 YEARS LEFT", "TO COUNT"],
+      "hl_word_1": "11 YEARS",
+      "hl_word_2": "COUNT",
+      "news_sub": "On January 19, 2038, every unpatched 32-bit Unix clock overflows straight back to 1901.",
+      "stamp": "DEADLINE",
+      "receipt_k": "WHAT ACTUALLY BREAKS",
+      "receipt_t": "Legacy 32-Bit Systems",
+      "rows": [
+        ["ATMs & Card Terminals", "RISK"],
+        ["Car ECUs & Traffic Grids", "RISK"],
+        ["Embedded Routers & IoT", "RISK"],
+        ["Aviation & Satellites", "RISK"]
+      ],
+      "tot_lbl": "FLIP TIMESTAMP",
+      "tot_val": "03:14 UTC",
+      "rcpt_badge": "YEAR 2038 -> RESETS TO 1901",
+      "cmp_k": "SIGNED INTEGER LIMIT",
+      "cmp_t": "Why 32-Bit Runs Out",
+      "bar_l_tag": "32-BIT · 2038",
+      "bar_r_tag": "64-BIT · 292B YR",
+      "bar_l_lbl": "Legacy Unix",
+      "bar_l_sub": "Max 2.14B seconds",
+      "bar_r_lbl": "Modern 64-Bit",
+      "bar_r_sub": "Outlives the sun",
+      "flow_k": "3 STEPS TO FIX IT",
+      "nodes": [
+        ["01", "Audit Databases", "Replace 32-bit INT timestamps with BIGINT"],
+        ["02", "Upgrade Linux Kernel", "Modern 64-bit time_t ships in 5.6+"],
+        ["03", "Test Future Dates", "Run staging clocks past Jan 19, 2038"],
+        ["04", "Patch Embedded Fleet", "Firmware is the hardest tail to replace"]
+      ],
+      "old_price": "JAN 19, 2038",
+      "hero_big": "1901",
+      "cta_sub": "that's where 32-bit clocks jump back to"
+    },
+    "beats": [
+      {
+        "id": "hook",
+        "voiceover": "Computers literally have eleven years left before millions of clocks crash back to nineteen oh one.",
+        "emphasis": ["eleven", "years", "clocks", "crash"]
+      },
+      {
+        "id": "receipt",
+        "voiceover": "ATMs, older cars, routers, even satellites still run thirty-two bit Unix timestamps hidden deep inside.",
+        "emphasis": ["atms", "routers", "satellites", "thirty-two"]
+      },
+      {
+        "id": "bars",
+        "voiceover": "A thirty-two bit integer maxes out at two point one billion seconds. Sixty-four bit lasts two hundred ninety billion years.",
+        "emphasis": ["thirty-two", "billion", "sixty-four"]
+      },
+      {
+        "id": "flow",
+        "voiceover": "Web servers are mostly ready. The real nightmare is upgrading hardware that nobody has touched in fifteen years.",
+        "emphasis": ["nightmare", "hardware", "fifteen"]
+      },
+      {
+        "id": "cta",
+        "voiceover": "Y2K was a warm-up. Comment 2038 and tell me if we actually patch it in time.",
+        "emphasis": ["y2k", "2038", "patch"]
+      }
+    ]
+  },
+  {
+    "id": "trend_chat_01_rick_texts_batman",
+    "status": "pending",
+    "format": "chat_drama",
+    "niche": "scifi_multiverse",
+    "title": "POV: Rick Sanchez Texts Batman at 3:14 AM About Doomsday",
+    "topic": "MULTIVERSE DM · 3 AM",
+    "cta_keyword": "BATMAN",
+    "voice": "en-US-BrianMultilingualNeural",
+    "rate": "+7%",
+    "caption_lines": [
+      "What happens when Rick C-137 accidentally portals into Gotham right after Avengers: Doomsday?",
+      "",
+      "Spoiler: Bruce Wayne did NOT ask for this group chat.",
+      "Comment BATMAN for Part 2 with Spider-Man & Deadpool!",
+      "Follow for daily multiverse DM skits"
+    ],
+    "chat_data": {
+      "date_lbl": "Sunday, Dec 28",
+      "time_lbl": "03:14",
+      "notifs": [
+        ["R", "#22C55E", "Rick C-137", "3:14 AM · I parked the saucer in your cave"],
+        ["A", "#38BDF8", "Alfred", "3:14 AM · Sir, he drank the wine cellar"],
+        ["D", "#A855F7", "Doctor Doom", "3:15 AM · Who opened a portal in Latveria?"],
+        ["B", "#F59E0B", "Batcomputer", "3:15 AM · Threat level: MULTIVERSE"]
+      ],
+      "contact": "Rick C-137",
+      "contact_badge": "R",
+      "contact_sub": "Active in Batcave",
+      "chat_ts": "GOTHAM · 03:14 AM",
+      "messages": [
+        ["in", "Hey goth-billionaire, I borrowed your Batmobile fusion core."],
+        ["out", "You have 12 seconds to return it."],
+        ["in", "Relax, I upgraded it to kill Doctor Doom."],
+        ["out", "...Fine. Don't touch the Robin suit."]
+      ],
+      "term_hdr": "BATCOMPUTER // C-137 SCAN",
+      "term_tag": "LIVE",
+      "logs": [
+        ["03:14", "PORTAL", "Unregistered tear in Bay 3"],
+        ["03:14", "ALCOHOL", "94% detected in visitor"],
+        ["03:15", "IQ SCAN", "Error: exceeds Bruce baseline"],
+        ["03:15", "DOOM", "Incoming ping from Earth-616"],
+        ["STATUS:", "OK", "Protocol: Let them fight"]
+      ],
+      "card_title": "Multiverse Threat",
+      "card_sub": "GOTHAM ALERT LEVEL",
+      "cards": [
+        ["D", "#A855F7", "Doctor Doom", "Invasion ETA: 9m", "HIGH"],
+        ["R", "#22C55E", "Rick C-137", "Drunk & Armed", "MAX"],
+        ["B", "#3B82F6", "Batman", "Prep time active", "CALM"]
+      ],
+      "stats": [
+        ["12s", "TO RETURN"],
+        ["999", "IQ ROOM"],
+        ["0", "SLEEP"]
+      ],
+      "cl1": "PART 2:",
+      "cl2": "DEADPOOL."
+    },
+    "beats": [
+      {
+        "id": "lockscreen",
+        "banner": "01 · 3:14 AM IN GOTHAM",
+        "voiceover": "Batman gets four alerts at three AM. Rick Sanchez just parked a flying saucer in the Batcave.",
+        "emphasis": ["batman", "three", "rick", "batcave"]
+      },
+      {
+        "id": "chat",
+        "banner": "02 · LEAKED DM",
+        "voiceover": "Rick texts: borrowed your Batmobile core. Batman gives him twelve seconds. Rick says it stops Doctor Doom. Silence.",
+        "emphasis": ["batmobile", "twelve", "doom", "silence"]
+      },
+      {
+        "id": "ssh",
+        "banner": "03 · BATCOMPUTER SCAN",
+        "voiceover": "The Batcomputer scans Rick's blood alcohol and IQ. Both immediately crash the system.",
+        "emphasis": ["batcomputer", "alcohol", "iq", "crash"]
+      },
+      {
+        "id": "stats",
+        "banner": "04 · THREAT RANKING",
+        "voiceover": "Doctor Doom is high threat. Rick is maximum chaos. Batman is somehow still calm.",
+        "emphasis": ["doom", "rick", "chaos", "calm"]
+      },
+      {
+        "id": "cta",
+        "banner": "05 · PART TWO",
+        "voiceover": "Comment BATMAN if you want Deadpool added to this group chat next.",
+        "emphasis": ["batman", "deadpool", "chat"]
+      }
+    ]
+  },
+  {
+    "id": "trend_clip_02_speed_gta6",
+    "status": "pending",
+    "format": "clip_remix",
+    "niche": "streamer_viral",
+    "title": "IShowSpeed x GTA 6 Trailer Hit 4.6M Views — Why It Broke Feeds",
+    "topic": "GTA 6 TREND · 4.6M VIEWS",
+    "cta_keyword": "GTA6",
+    "voice": "en-US-BrianMultilingualNeural",
+    "rate": "+7%",
+    "accent": "#EC4899",
+    "accent2": "#38BDF8",
+    "source_ref": "https://www.youtube.com/watch?v=2BRL4ALMCyA",
+    "clip_source": {
+      "youtube_id": "2BRL4ALMCyA",
+      "start_sec": 12,
+      "duration_sec": 18,
+      "clip_file": "clips/speed_gta6.mp4",
+      "badge": "4.6M VIEWS · GTA 6 HYPE"
+    },
+    "caption_lines": [
+      "GTA 6 complaints are trending on Google AND Speed's trailer remix hit 4.6M views.",
+      "",
+      "Why do streamer-game crossovers explode 10x faster than official ads?",
+      "Comment GTA6 if you're playing day one",
+      "Follow for daily gaming & AI edits"
+    ],
+    "beats": [
+      {
+        "id": "hook",
+        "tag": "01 · 4.6M VIEWS",
+        "callout": "SPEED × GTA 6",
+        "voiceover": "IShowSpeed dropped a GTA 6 trailer edit and it instantly pulled four point six million views.",
+        "emphasis": ["speed", "gta", "four", "million"]
+      },
+      {
+        "id": "detail",
+        "tag": "02 · NOSTALGIA + CHAOS",
+        "callout": "PERFECT TIMING",
+        "voiceover": "Vice City nostalgia plus Speed's unhinged screaming is literally cheat code pacing for short-form.",
+        "emphasis": ["vice", "nostalgia", "cheat", "pacing"]
+      },
+      {
+        "id": "trend",
+        "tag": "03 · GOOGLE TRENDS",
+        "callout": "STILL #1 SEARCH",
+        "voiceover": "With GTA 6 player complaints surging in Google Trends today, anything tied to Vice City rides the wave.",
+        "emphasis": ["complaints", "google", "trends", "wave"]
+      },
+      {
+        "id": "cta",
+        "tag": "04 · DAY ONE?",
+        "callout": "COMMENT GTA6",
+        "voiceover": "Comment GTA6 if you're staying up at midnight for the next drop.",
+        "emphasis": ["gta6", "midnight", "drop"]
+      }
+    ]
+  },
+  {
+    "id": "trend_clip_03_rick_morty_holiday",
+    "status": "pending",
+    "format": "clip_remix",
+    "niche": "animation_scifi",
+    "title": "Why This Rick & Morty Clip Hit 2.5M Views in Days",
+    "topic": "ADULT SWIM · 2.5M VIEWS",
+    "cta_keyword": "RICK",
+    "voice": "en-US-BrianMultilingualNeural",
+    "rate": "+7%",
+    "accent": "#22C55E",
+    "accent2": "#06B6D4",
+    "source_ref": "https://www.youtube.com/watch?v=Vqn5j8Iw_KI",
+    "clip_source": {
+      "youtube_id": "Vqn5j8Iw_KI",
+      "start_sec": 20,
+      "duration_sec": 18,
+      "clip_file": "clips/rick_morty.mp4",
+      "badge": "2.5M VIEWS · ADULT SWIM"
+    },
+    "caption_lines": [
+      "Adult Swim knows the exact formula for chaotic 3-second retention.",
+      "",
+      "Every frame switches stakes before your thumb can even swipe.",
+      "Comment RICK for the sci-fi editing breakdown",
+      "Follow for Rick & Morty + Marvel clips"
+    ],
+    "beats": [
+      {
+        "id": "hook",
+        "tag": "01 · 2.5M VIEWS",
+        "callout": "PURE MULTIVERSE CHAOS",
+        "voiceover": "Watch how Rick and Morty traps your brain in less than three seconds.",
+        "emphasis": ["rick", "morty", "traps", "three"]
+      },
+      {
+        "id": "pacing",
+        "tag": "02 · VISUAL WHIPLASH",
+        "callout": "ZERO DEAD FRAMES",
+        "voiceover": "No slow intro. Instant absurd escalation, neon green contrast, and punchline cuts every two seconds.",
+        "emphasis": ["instant", "neon", "contrast", "two"]
+      },
+      {
+        "id": "loop",
+        "tag": "03 · REWATCH HOOK",
+        "callout": "120% RETENTION",
+        "voiceover": "Viewers miss half the background gags on watch one, so the algorithm rewards the instant replay.",
+        "emphasis": ["background", "gags", "algorithm", "replay"]
+      },
+      {
+        "id": "cta",
+        "tag": "04 · NEXT EDIT",
+        "callout": "COMMENT RICK",
+        "voiceover": "Comment RICK if you want the exact clip pacing template we copy for sci-fi Reels.",
+        "emphasis": ["rick", "pacing", "template"]
+      }
+    ]
+  },
+  {
+    "id": "trend_clip_04_avengers_doomsday",
+    "status": "pending",
+    "format": "clip_remix",
+    "niche": "scifi_marvel",
+    "title": "Avengers: Doomsday Is #1 Worldwide — The Detail Fans Missed",
+    "topic": "MARVEL #1 · DEC 2026",
+    "cta_keyword": "MARVEL",
+    "voice": "en-US-BrianMultilingualNeural",
+    "rate": "+7%",
+    "accent": "#EF4444",
+    "accent2": "#22C55E",
+    "source_ref": "https://www.youtube.com/watch?v=MZGapaVVriE",
+    "clip_source": {
+      "youtube_id": "MZGapaVVriE",
+      "start_sec": 2,
+      "duration_sec": 15,
+      "clip_file": "clips/avengers_doomsday.mp4",
+      "badge": "#1 WORLDWIDE · 2 WEEKS"
+    },
+    "caption_lines": [
+      "Avengers: Doomsday is #1 worldwide 2 weeks straight — and breakdown videos just topped 3.3M views.",
+      "",
+      "Doom vs Endgame: did Marvel actually stick the landing?",
+      "Comment MARVEL with your rating out of 10",
+      "Follow for daily movie breakdowns"
+    ],
+    "beats": [
+      {
+        "id": "hook",
+        "tag": "01 · BOX OFFICE #1",
+        "callout": "AVENGERS: DOOMSDAY",
+        "voiceover": "Avengers Doomsday just hit number one worldwide two weeks straight, and the internet is split in half.",
+        "emphasis": ["doomsday", "number", "one", "split"]
+      },
+      {
+        "id": "buzz",
+        "tag": "02 · 3.3M+ BREAKDOWNS",
+        "callout": "GOD EMPEROR DOOM",
+        "voiceover": "Tony Stark variant theories pulled over three million views while spoiler reviews went viral overnight.",
+        "emphasis": ["stark", "variant", "three", "million"]
+      },
+      {
+        "id": "debate",
+        "tag": "03 · FAN VERDICT",
+        "callout": "BETTER THAN ENDGAME?",
+        "voiceover": "Half the fanbase calls it peak Marvel. The other half says Doom deserved an entire trilogy.",
+        "emphasis": ["peak", "marvel", "trilogy"]
+      },
+      {
+        "id": "cta",
+        "tag": "04 · RATE IT",
+        "callout": "COMMENT 1–10",
+        "voiceover": "Comment MARVEL and your score out of ten. Let's settle this in the replies.",
+        "emphasis": ["marvel", "score", "ten"]
+      }
+    ]
+  },
+  {
+    "id": "trend_clip_05_fantastic_four",
+    "status": "pending",
+    "format": "clip_remix",
+    "niche": "scifi_marvel",
+    "title": "Franklin Richards Reviving Sue Changed the Entire MCU",
+    "topic": "FANTASTIC FOUR · MCU",
+    "cta_keyword": "FRANKLIN",
+    "voice": "en-US-BrianMultilingualNeural",
+    "rate": "+7%",
+    "accent": "#38BDF8",
+    "accent2": "#FACC15",
+    "source_ref": "https://www.youtube.com/watch?v=Xp0jO3NJPhU",
+    "clip_source": {
+      "youtube_id": "Xp0jO3NJPhU",
+      "start_sec": 3,
+      "duration_sec": 16,
+      "clip_file": "clips/ff_franklin.mp4",
+      "badge": "MARVEL SHORTS · OMEGA LEVEL"
+    },
+    "caption_lines": [
+      "The moment Marvel quietly introduced the strongest kid in the entire universe.",
+      "",
+      "Pocket universes. Reality warping. Franklin Richards makes Thanos look street-level.",
+      "Comment FRANKLIN — can Doctor Doom even stop him?",
+      "Follow for daily Marvel & DC lore"
+    ],
+    "beats": [
+      {
+        "id": "hook",
+        "tag": "01 · OMEGA ALERT",
+        "callout": "STRONGER THAN THANOS",
+        "voiceover": "This one Fantastic Four scene quietly introduced the most terrifying power in Marvel.",
+        "emphasis": ["fantastic", "four", "terrifying", "power"]
+      },
+      {
+        "id": "power",
+        "tag": "02 · REALITY WARPER",
+        "callout": "FRANKLIN RICHARDS",
+        "voiceover": "When Franklin revives Sue, Marvel stops pretending the Infinity Stones were the ceiling.",
+        "emphasis": ["franklin", "sue", "infinity", "ceiling"]
+      },
+      {
+        "id": "stakes",
+        "tag": "03 · DOOMSDAY LINK",
+        "callout": "WHO CONTROLS HIM?",
+        "voiceover": "Whoever wins Franklin controls entire timelines. No wonder Doom wants the Richards family first.",
+        "emphasis": ["timelines", "doom", "richards"]
+      },
+      {
+        "id": "cta",
+        "tag": "04 · DEBATE",
+        "callout": "COMMENT FRANKLIN",
+        "voiceover": "Comment FRANKLIN if he solos the entire Avengers roster in five seconds.",
+        "emphasis": ["franklin", "solos", "five"]
+      }
+    ]
+  },
+  {
+    "id": "trend_clip_06_dc_damian",
+    "status": "pending",
+    "format": "clip_remix",
+    "niche": "scifi_dc",
+    "title": "Why Damian Wayne Is Still DC's Most Savage Robin",
+    "topic": "DC ANIMATION · ROBIN",
+    "cta_keyword": "ROBIN",
+    "voice": "en-US-BrianMultilingualNeural",
+    "rate": "+7%",
+    "accent": "#EF4444",
+    "accent2": "#FACC15",
+    "source_ref": "https://www.youtube.com/watch?v=VocYdwbzjEQ",
+    "clip_source": {
+      "youtube_id": "VocYdwbzjEQ",
+      "start_sec": 2,
+      "duration_sec": 16,
+      "clip_file": "clips/dc_damian.mp4",
+      "badge": "DC OFFICIAL · SON OF BATMAN"
+    },
+    "caption_lines": [
+      "Trained by assassins before middle school and talks back straight to Batman.",
+      "",
+      "Who's the real #1 Robin: Dick Grayson, Jason Todd, or Damian Wayne?",
+      "Comment ROBIN with your top pick",
+      "Follow for DC & sci-fi shorts"
+    ],
+    "beats": [
+      {
+        "id": "hook",
+        "tag": "01 · SON OF BATMAN",
+        "callout": "ZERO CHILL ROBIN",
+        "voiceover": "Name another ten-year-old who threatens villains and argues straight with Batman.",
+        "emphasis": ["ten-year-old", "villains", "batman"]
+      },
+      {
+        "id": "lore",
+        "tag": "02 · LEAGUE TRAINED",
+        "callout": "RA'S AL GHUL HEIR",
+        "voiceover": "Damian was raised by the League of Assassins before he even stepped inside Wayne Manor.",
+        "emphasis": ["damian", "assassins", "wayne"]
+      },
+      {
+        "id": "debate",
+        "tag": "03 · ROBIN WARS",
+        "callout": "NIGHTWING VS DAMIAN",
+        "voiceover": "Nightwing has heart. Red Hood has rage. Damian thinks the cowl is already his birthright.",
+        "emphasis": ["nightwing", "hood", "damian", "birthright"]
+      },
+      {
+        "id": "cta",
+        "tag": "04 · CROWN ONE",
+        "callout": "COMMENT ROBIN",
+        "voiceover": "Comment ROBIN and settle who actually inherits Gotham.",
+        "emphasis": ["robin", "gotham"]
+      }
+    ]
+  },
+  {
+    "id": "trend_clip_07_smiling_friends",
+    "status": "pending",
+    "format": "clip_remix",
+    "niche": "animation_scifi",
+    "title": "Why Smiling Friends Pulled 2M Views With Zero Budget Rules",
+    "topic": "ADULT SWIM · 2M VIEWS",
+    "cta_keyword": "CHAOS",
+    "voice": "en-US-BrianMultilingualNeural",
+    "rate": "+7%",
+    "accent": "#FACC15",
+    "accent2": "#A855F7",
+    "source_ref": "https://www.youtube.com/watch?v=7TwGKheGpbc",
+    "clip_source": {
+      "youtube_id": "7TwGKheGpbc",
+      "start_sec": 15,
+      "duration_sec": 18,
+      "clip_file": "clips/smiling_friends.mp4",
+      "badge": "2.0M VIEWS · ADULT SWIM"
+    },
+    "caption_lines": [
+      "Smiling Friends mixes 2D cartoons, live-action, and claymation in the same 5 seconds.",
+      "",
+      "That exact mixed-media chaos destroys boring AI-slop templates on TikTok.",
+      "Comment CHAOS if you want mixed-media edit recipes",
+      "Follow for animation & viral hook breakdowns"
+    ],
+    "beats": [
+      {
+        "id": "hook",
+        "tag": "01 · 2M VIEWS",
+        "callout": "MIXED-MEDIA GENIUS",
+        "voiceover": "Smiling Friends just hit two million views by breaking every single rule of polished animation.",
+        "emphasis": ["smiling", "two", "million", "breaking"]
+      },
+      {
+        "id": "trick",
+        "tag": "02 · PATTERN BREAK",
+        "callout": "2D + 3D + REAL",
+        "voiceover": "They slam cheap doodles next to hyper-real faces. Your eyes physically cannot predict the next cut.",
+        "emphasis": ["doodles", "hyper-real", "predict"]
+      },
+      {
+        "id": "lesson",
+        "tag": "03 · CREATOR SECRET",
+        "callout": "IMPERFECT WINS",
+        "voiceover": "While everyone copies sterile AI templates, chaotic human timing owns the 2026 feed.",
+        "emphasis": ["sterile", "chaotic", "2026"]
+      },
+      {
+        "id": "cta",
+        "tag": "04 · TRY IT",
+        "callout": "COMMENT CHAOS",
+        "voiceover": "Comment CHAOS and steal the mixed-media retention formula for your next clip.",
+        "emphasis": ["chaos", "mixed-media", "retention"]
+      }
+    ]
+  },
+  {
+    "id": "trend_vox_02_ai_monkey_formula",
+    "status": "pending",
+    "format": "vox_editorial",
+    "niche": "ai_brainrot",
+    "title": "Why AI Monkey Vlogs Pull 10M+ Views While Normal AI Fails",
+    "topic": "VIRAL ANATOMY · 2026",
+    "cta_keyword": "MONKEY",
+    "voice": "en-US-BrianMultilingualNeural",
+    "rate": "+7%",
+    "caption_lines": [
+      "Why does a monkey in a hoodie holding a selfie stick beat $50K corporate AI ads?",
+      "",
+      "The 4-part brainrot hook formula driving 10M+ views on TikTok & Reels.",
+      "Comment MONKEY for the prompt + editing checklist",
+      "Follow for daily viral format teardowns"
+    ],
+    "vox_data": {
+      "masthead_l": "VIRAL LAB REPORT",
+      "masthead_r": "BRAINROT · 2026",
+      "headline_lines": ["WHY AI MONKEYS", "BEAT $50,000", "AI AD AGENCIES"],
+      "hl_word_1": "AI MONKEYS",
+      "hl_word_2": "$50,000",
+      "news_sub": "Selfie-cam primates with deadpan voices hijack the scroll reflex in under 1.2 seconds.",
+      "stamp": "10M+ VIEWS",
+      "receipt_k": "STOP-SCROLL ANATOMY",
+      "receipt_t": "The 4 Brainrot Triggers",
+      "rows": [
+        ["Impossible Visual Subject", "+48%"],
+        ["Handheld Selfie-Cam Shake", "+31%"],
+        ["Deadpan Serious Narration", "+27%"],
+        ["Seamless Loop Ending", "+40%"]
+      ],
+      "tot_lbl": "AVG HOOK HOLD",
+      "tot_val": "78% @ 3s",
+      "rcpt_badge": "ABSURD + RELATABLE = SHARES",
+      "cmp_k": "3-SECOND RETENTION",
+      "cmp_t": "Polished AI vs Chaos AI",
+      "bar_l_tag": "CORPORATE · 22%",
+      "bar_r_tag": "MONKEY POV · 78%",
+      "bar_l_lbl": "Stock AI Explainer",
+      "bar_l_sub": "Looks like an ad",
+      "bar_r_lbl": "Surreal Animal POV",
+      "bar_r_sub": "Triggers instant send",
+      "flow_k": "4-STEP MONKEY RECIPE",
+      "nodes": [
+        ["01", "Relatable Complaint", "Monkey ranting about rent, Wi-Fi, or Mondays"],
+        ["02", "Selfie Lens Prompt", "Wide-angle iPhone vlog, harsh daylight, grainy"],
+        ["03", "Fast Caption Pops", "3 words max per pill, color-coded punchlines"],
+        ["04", "Loop Last Sentence", "End right back into frame one seamlessly"]
+      ],
+      "old_price": "200 VIEWS",
+      "hero_big": "10M+",
+      "cta_sub": "when you trade polish for pattern-break"
+    },
+    "beats": [
+      {
+        "id": "hook",
+        "voiceover": "An AI monkey holding a selfie stick gets ten million views while fifty-thousand dollar ads die at two hundred.",
+        "emphasis": ["monkey", "ten", "million", "two"]
+      },
+      {
+        "id": "receipt",
+        "voiceover": "It works because your brain sees four signals at once: impossible subject, shaky phone cam, deadpan voice, and instant loop.",
+        "emphasis": ["four", "impossible", "shaky", "loop"]
+      },
+      {
+        "id": "bars",
+        "voiceover": "Polished stock AI smells like an ad and gets swiped in half a second. Absurd animal POV holds seventy-eight percent.",
+        "emphasis": ["swiped", "absurd", "seventy-eight"]
+      },
+      {
+        "id": "flow",
+        "voiceover": "Give the monkey a boring human problem like Monday rent. Shoot it like a real phone vlog. Loop the final word.",
+        "emphasis": ["human", "problem", "vlog", "loop"]
+      },
+      {
+        "id": "cta",
+        "voiceover": "Comment MONKEY and I'll drop the exact prompt blueprint.",
+        "emphasis": ["monkey", "prompt", "blueprint"]
+      }
+    ]
+  },
+  {
+    "id": "trend_vox_03_ai_model_war",
+    "status": "pending",
+    "format": "vox_editorial",
+    "niche": "ai_tech",
+    "title": "OpenAI vs Anthropic vs Gemini — The $1T War Just Escalated",
+    "topic": "AI WAR · 2.7M TREND",
+    "cta_keyword": "MODELS",
+    "voice": "en-US-BrianMultilingualNeural",
+    "rate": "+7%",
+    "source_ref": "https://www.youtube.com/watch?v=aPqG5OIbiJo",
+    "caption_lines": [
+      "Fireship's last two videos on Anthropic vs OpenAI vs Gemini pulled 5.3M combined views.",
+      "",
+      "Who actually wins daily coding & video automation heading into 2027?",
+      "Comment MODELS with your daily driver",
+      "Follow for fast AI & automation breakdowns"
+    ],
+    "vox_data": {
+      "masthead_l": "AI FRONTIER BRIEF",
+      "masthead_r": "5.3M VIEWS · DEC 2026",
+      "headline_lines": ["THE TRILLION", "DOLLAR AI WAR", "JUST BROKE OUT"],
+      "hl_word_1": "TRILLION",
+      "hl_word_2": "BROKE OUT",
+      "news_sub": "Three frontier labs are shipping weekly releases aimed straight at autonomous agents.",
+      "stamp": "2027 RACE",
+      "receipt_k": "HOW THEY SPLIT THE CROWN",
+      "receipt_t": "Who Wins What Right Now",
+      "rows": [
+        ["Autonomous Coding", "CLAUDE / ASTRA"],
+        ["Multimodal + Video", "GEMINI 4"],
+        ["Consumer Reach", "OPENAI"],
+        ["Open-Weight Cost", "OPEN MODELS"]
+      ],
+      "tot_lbl": "PRICE DIRECTION",
+      "tot_val": "-> $0",
+      "rcpt_badge": "INTELLIGENCE IS COMMODITIZING",
+      "cmp_k": "YOUTUBE INTEREST SPIKE",
+      "cmp_t": "Why Creators Care Now",
+      "bar_l_tag": "2024 CHAT · 1×",
+      "bar_r_tag": "2026 AGENTS · 5×",
+      "bar_l_lbl": "Prompt Chatbots",
+      "bar_l_sub": "Copy-paste answers",
+      "bar_r_lbl": "Autonomous Loops",
+      "bar_r_sub": "Ships apps & Reels 24/7",
+      "flow_k": "SMART BUILDER STACK",
+      "nodes": [
+        ["01", "Plan With Strongest", "Pick the top reasoning model for architecture"],
+        ["02", "Execute Fast/Cheap", "Route repetitive edits to smaller fast tiers"],
+        ["03", "Automate via Cron", "Run headless agents without babysitting"],
+        ["04", "Own Your Outputs", "Keep scripts & queues in plain Git repos"]
+      ],
+      "old_price": "1 MODEL",
+      "hero_big": "ROUTER",
+      "cta_sub": "builders who stay model-agnostic win 2027"
+    },
+    "beats": [
+      {
+        "id": "hook",
+        "voiceover": "OpenAI, Anthropic, and Google just triggered a trillion-dollar model war — and creators are the biggest winners.",
+        "emphasis": ["openai", "anthropic", "google", "trillion-dollar"]
+      },
+      {
+        "id": "receipt",
+        "voiceover": "Every lab owns a lane: coding agents, native multimodal video, massive consumer reach, or dirt-cheap open weights.",
+        "emphasis": ["coding", "multimodal", "reach", "open"]
+      },
+      {
+        "id": "bars",
+        "voiceover": "Nobody cares about chat boxes anymore. Twenty-twenty-six belongs to agents that run loops while you sleep.",
+        "emphasis": ["chat", "agents", "loops", "sleep"]
+      },
+      {
+        "id": "flow",
+        "voiceover": "Stop marrying one subscription. Keep your scripts in Git, route hard thinking high, and cheap tasks low.",
+        "emphasis": ["subscription", "git", "route", "cheap"]
+      },
+      {
+        "id": "cta",
+        "voiceover": "Comment MODELS with the single AI you refuse to cancel.",
+        "emphasis": ["models", "refuse", "cancel"]
+      }
+    ]
+  },
+  {
+    "id": "trend_chat_02_speed_avengers_chat",
+    "status": "pending",
+    "format": "chat_drama",
+    "niche": "streamer_viral",
+    "title": "POV: IShowSpeed Gets Added to the Avengers Group Chat",
+    "topic": "AVENGERS GC · 02:11 AM",
+    "cta_keyword": "AVENGERS",
+    "voice": "en-US-BrianMultilingualNeural",
+    "rate": "+7%",
+    "caption_lines": [
+      "Tony added the wrong Stark to the Avengers Doomsday emergency chat.",
+      "",
+      "Speed barking at Thor would honestly solve half of Phase 6.",
+      "Comment AVENGERS if we should drop Part 2 with Rick Sanchez!",
+      "Follow for daily multiverse DMs"
+    ],
+    "chat_data": {
+      "date_lbl": "Monday, Dec 28",
+      "time_lbl": "02:11",
+      "notifs": [
+        ["S", "#EF4444", "IShowSpeed", "02:11 AM · BRO WHERE IS RONALDO?!"],
+        ["T", "#F59E0B", "Iron Man", "02:11 AM · Wrong number. Kicking now."],
+        ["H", "#22C55E", "Thor", "02:12 AM · Let the tiny loud warrior stay"],
+        ["D", "#A855F7", "Doctor Doom", "02:12 AM · Why is he barking at me"]
+      ],
+      "contact": "Earth's Mightiest GC",
+      "contact_badge": "A",
+      "contact_sub": "6 online · 1 chaos",
+      "chat_ts": "DOOMSDAY · 02:11 AM",
+      "messages": [
+        ["in", "SEWEY! Why am I in a group with purple armor dude?"],
+        ["out", "Doom is invading Earth. Silence."],
+        ["in", "Bet. Tell Doom race me 40m right now."],
+        ["out", "Wait... why did Doom leave the chat?"]
+      ],
+      "term_hdr": "JARVIS // CHAT MODERATION",
+      "term_tag": "CHAOS",
+      "logs": [
+        ["02:11", "JOIN", "IShowSpeed added by Peter"],
+        ["02:11", "AUDIO", "Peak volume: 142 dB detected"],
+        ["02:12", "BACKFLIP", "Dodge rate vs laser: 98%"],
+        ["02:12", "DOOM", "Status changed: Confused"],
+        ["RESULT:", "OK", "Doomsday delayed 48h"]
+      ],
+      "card_title": "Doomsday Squad",
+      "card_sub": "REVISED POWER RANKING",
+      "cards": [
+        ["S", "#EF4444", "IShowSpeed", "Backflip + Bark", "MVP"],
+        ["T", "#38BDF8", "Thor", "Thunder buff", "ALLY"],
+        ["D", "#A855F7", "Doctor Doom", "Left the chat", "L"]
+      ],
+      "stats": [
+        ["142dB", "LOUDNESS"],
+        ["98%", "BACKFLIP"],
+        ["1", "RAGEQUIT"]
+      ],
+      "cl1": "HE WINS",
+      "cl2": "BY BARK."
+    },
+    "beats": [
+      {
+        "id": "lockscreen",
+        "banner": "01 · 02:11 AM LEAK",
+        "voiceover": "Spider-Man accidentally added IShowSpeed into the Avengers Doomsday emergency group chat.",
+        "emphasis": ["spider-man", "speed", "doomsday", "chat"]
+      },
+      {
+        "id": "chat",
+        "banner": "02 · REAL CHAOS",
+        "voiceover": "Speed instantly asks where Ronaldo is, challenges Doctor Doom to a sprint, and somehow makes Doom leave the chat.",
+        "emphasis": ["ronaldo", "doom", "sprint", "leave"]
+      },
+      {
+        "id": "ssh",
+        "banner": "03 · JARVIS REPORT",
+        "voiceover": "Jarvis logs one hundred forty-two decibels, a ninety-eight percent backflip dodge rate, and invasion delayed forty-eight hours.",
+        "emphasis": ["jarvis", "decibels", "backflip", "delayed"]
+      },
+      {
+        "id": "stats",
+        "banner": "04 · NEW AVENGER",
+        "voiceover": "Earth's mightiest lineup just changed forever.",
+        "emphasis": ["mightiest", "lineup", "forever"]
+      },
+      {
+        "id": "cta",
+        "banner": "05 · NEXT EPISODE",
+        "voiceover": "Comment AVENGERS if Rick Sanchez joins the chat in part two.",
+        "emphasis": ["avengers", "rick", "part"]
+      }
+    ]
+  },
+  {
+    "id": "trend_vox_04_why_ai_channels_die",
+    "status": "pending",
+    "format": "vox_editorial",
+    "niche": "ai_creator",
+    "title": "Why 90% of AI Faceless Channels Die at 200 Views",
+    "topic": "CREATOR REALITY · 2026",
+    "cta_keyword": "VIEWS",
+    "voice": "en-US-BrianMultilingualNeural",
+    "rate": "+7%",
+    "caption_lines": [
+      "Posting generic motivational quotes with stock clouds won't hit 50K in 2026.",
+      "",
+      "Here's the exact difference between dead 200-view AI slop and viral channels.",
+      "Comment VIEWS to get our 20-script trend engine",
+      "Follow for honest growth data (no fake gurus)"
+    ],
+    "vox_data": {
+      "masthead_l": "GROWTH AUTOPSY",
+      "masthead_r": "50K ROADMAP",
+      "headline_lines": ["WHY 90% OF AI", "CHANNELS DIE AT", "200 VIEWS"],
+      "hl_word_1": "90% OF AI",
+      "hl_word_2": "200 VIEWS",
+      "news_sub": "Algorithms don't punish AI tools — they punish boring topics nobody searched for today.",
+      "stamp": "TRUTH",
+      "receipt_k": "WHY YOUR REEL STALLED",
+      "receipt_t": "The 4 Silent Killers",
+      "rows": [
+        ["Evergreen Generic Topic", "DEAD"],
+        ["Slow 3-Second Intro", "DEAD"],
+        ["Static Slideshow Visual", "DEAD"],
+        ["No Debate or CTA Loop", "DEAD"]
+      ],
+      "tot_lbl": "TYPICAL REACH",
+      "tot_val": "204 views",
+      "rcpt_badge": "TREND + FRICTION = DISTRIBUTION",
+      "cmp_k": "AVERAGE FIRST-HOUR PUSH",
+      "cmp_t": "Generic vs Trend-Jack",
+      "bar_l_tag": "GENERIC · 200",
+      "bar_r_tag": "TREND · 50K+",
+      "bar_l_lbl": "Random AI Tips",
+      "bar_l_sub": "Zero search demand",
+      "bar_r_lbl": "Live Trend + Clip",
+      "bar_r_sub": "Built-in fandom push",
+      "flow_k": "THE 2026 FIX",
+      "nodes": [
+        ["01", "Scout Live Outliers", "Only script topics already spiking 2x+"],
+        ["02", "Borrow Massive Fandoms", "Marvel, DC, GTA 6, AI wars, big streamers"],
+        ["03", "Hook Under 1.5 Seconds", "State the conflict in frame one"],
+        ["04", "Ship 2–3 Tests Daily", "Kill losers, double down on winners"]
+      ],
+      "old_price": "200 VIEWS",
+      "hero_big": "50K+",
+      "cta_sub": "starts with picking trending battles first"
+    },
+    "beats": [
+      {
+        "id": "hook",
+        "voiceover": "Ninety percent of AI channels die at two hundred views — not because of AI, but because nobody cares about their topic.",
+        "emphasis": ["ninety", "two", "hundred", "topic"]
+      },
+      {
+        "id": "receipt",
+        "voiceover": "Generic quotes, slow intros, static slides, and zero conflict tell the algorithm to bury your video immediately.",
+        "emphasis": ["generic", "slow", "static", "bury"]
+      },
+      {
+        "id": "bars",
+        "voiceover": "Random tips fight uphill for two hundred views. Riding a live trend with a massive fandom starts with built-in velocity.",
+        "emphasis": ["random", "live", "trend", "velocity"]
+      },
+      {
+        "id": "flow",
+        "voiceover": "Scout real outliers every morning, borrow hot franchises, start with conflict, and ship two tests a day.",
+        "emphasis": ["outliers", "franchises", "conflict", "daily"]
+      },
+      {
+        "id": "cta",
+        "voiceover": "Comment VIEWS if you want our open-source trend scout repo.",
+        "emphasis": ["views", "open-source", "scout"]
+      }
+    ]
+  },
+  {
+    "id": "trend_vs_02_batman_vs_ironman",
+    "status": "pending",
+    "format": "versus_debate",
+    "niche": "scifi_dc",
+    "title": "Batman vs Iron Man — Zero Suits, Zero Money, Pure IQ",
+    "topic": "DC VS MARVEL · CLASSIC",
+    "cta_keyword": "IQ",
+    "voice": "en-US-BrianMultilingualNeural",
+    "rate": "+7%",
+    "accent": "#38BDF8",
+    "accent2": "#EF4444",
+    "caption_lines": [
+      "Strip the armor. Strip the Batmobile. Lock both in an empty warehouse.",
+      "",
+      "Who builds a win first — Bruce Wayne or Tony Stark?",
+      "Comment IQ with your winner!",
+      "Follow for daily Marvel vs DC battles"
+    ],
+    "vs_data": {
+      "left": {"name": "BATMAN", "sub": "Bruce Wayne · DC", "color": "#38BDF8", "badge": "B"},
+      "right": {"name": "IRON MAN", "sub": "Tony Stark · Marvel", "color": "#EF4444", "badge": "I"},
+      "rounds": [
+        {"label": "HAND TO HAND", "l_val": 99, "r_val": 52, "l_txt": "99", "r_txt": "52", "win": "BATMAN"},
+        {"label": "CAVE ENGINEERING", "l_val": 82, "r_val": 99, "l_txt": "82", "r_txt": "99", "win": "IRON MAN"},
+        {"label": "STRATEGY / TRAP", "l_val": 97, "r_val": 88, "l_txt": "97", "r_txt": "88", "win": "BATMAN"}
+      ],
+      "verdict_kicker": "NO-SUIT VERDICT",
+      "verdict_big": "BRUCE IN 90s",
+      "verdict_sub": "Tony wins with scrap metal. Bruce never lets him reach it."
+    },
+    "beats": [
+      {
+        "id": "hook",
+        "voiceover": "No armor. No Batcave. No billions. Batman versus Iron Man locked in an empty warehouse.",
+        "emphasis": ["armor", "batman", "iron", "warehouse"]
+      },
+      {
+        "id": "r1",
+        "voiceover": "Round one: pure combat. Bruce mastered one hundred twenty-seven martial arts. Tony barely survives without Friday.",
+        "emphasis": ["combat", "bruce", "martial", "tony"]
+      },
+      {
+        "id": "r2",
+        "voiceover": "Round two: inventing under pressure. Tony built an arc reactor in a cave with scraps. Engineering goes to Stark.",
+        "emphasis": ["reactor", "cave", "scraps", "stark"]
+      },
+      {
+        "id": "r3",
+        "voiceover": "Round three: tactics. Bruce predicts Tony's ego before the fight even starts.",
+        "emphasis": ["tactics", "predicts", "ego", "starts"]
+      },
+      {
+        "id": "cta",
+        "voiceover": "Bruce takes it in ninety seconds. Comment IQ if Tony still finds a way.",
+        "emphasis": ["bruce", "ninety", "iq", "tony"]
+      }
+    ]
+  },
+  {
+    "id": "trend_vox_05_gta6_complaints",
+    "status": "pending",
+    "format": "vox_editorial",
+    "niche": "gaming_trend",
+    "title": "Why GTA 6 Player Complaints Are Trending Right Now",
+    "topic": "GOOGLE TRENDS · GAMING",
+    "cta_keyword": "VICE",
+    "voice": "en-US-BrianMultilingualNeural",
+    "rate": "+7%",
+    "caption_lines": [
+      "\"GTA 6 player complaints fix\" just spiked on US Google Trends today.",
+      "",
+      "Why the biggest game launch in history still can't dodge community pushback.",
+      "Comment VICE — overhyped or greatest game ever?",
+      "Follow for daily trending breakdowns"
+    ],
+    "vox_data": {
+      "masthead_l": "TREND RADAR",
+      "masthead_r": "GOOGLE US · LIVE",
+      "headline_lines": ["GTA 6 PLAYERS", "JUST DEMANDED", "A MASSIVE FIX"],
+      "hl_word_1": "DEMANDED",
+      "hl_word_2": "MASSIVE FIX",
+      "news_sub": "Search spikes show every mega-launch gets judged on day-one bugs, pacing, and pricing.",
+      "stamp": "TRENDING",
+      "receipt_k": "TOP PLAYER COMPLAINTS",
+      "receipt_t": "What Gamers Hate Most",
+      "rows": [
+        ["Heavy Install & Storage", "#1"],
+        ["Online Economy Grind", "#2"],
+        ["Slow Menu Friction", "#3"],
+        ["Launch Patch Delays", "#4"]
+      ],
+      "tot_lbl": "HYPE STANDARD",
+      "tot_val": "10+ YEARS",
+      "rcpt_badge": "HIGH HYPE = ZERO MERCY",
+      "cmp_k": "LAUNCH EXPECTATION GAP",
+      "cmp_t": "Normal Game vs GTA 6",
+      "bar_l_tag": "NORMAL · 1×",
+      "bar_r_tag": "GTA 6 · 10×",
+      "bar_l_lbl": "Typical AAA Title",
+      "bar_l_sub": "Minor launch buzz",
+      "bar_r_lbl": "Rockstar Launch",
+      "bar_r_sub": "Every flaw hits headlines",
+      "flow_k": "WHY THIS GOES VIRAL",
+      "nodes": [
+        ["01", "Search Spike First", "Catch Google Trends queries while fresh"],
+        ["02", "Name The Friction", "Complaints outperform praise 3 to 1"],
+        ["03", "Ask A Binary Vote", "Overhyped vs GOAT sparks instant comments"],
+        ["04", "Drop Follow-Up Patch", "Part 2 when Rockstar replies"]
+      ],
+      "old_price": "SILENCE",
+      "hero_big": "PATCH",
+      "cta_sub": "every player complaint turns into viral debate"
+    },
+    "beats": [
+      {
+        "id": "hook",
+        "voiceover": "GTA 6 player complaints just spiked on Google Trends — and honestly, ten years of hype leaves zero mercy.",
+        "emphasis": ["gta", "complaints", "trends", "mercy"]
+      },
+      {
+        "id": "receipt",
+        "voiceover": "When fans wait a decade, every slow menu, massive download, or greedy online grind becomes front-page news.",
+        "emphasis": ["decade", "download", "grind", "news"]
+      },
+      {
+        "id": "bars",
+        "voiceover": "Normal games get a quiet launch week. Rockstar gets ten times the microscope on every single frame.",
+        "emphasis": ["rockstar", "ten", "times", "microscope"]
+      },
+      {
+        "id": "flow",
+        "voiceover": "Watch the debate explode faster than any review: half scream masterpiece, half scream fix it now.",
+        "emphasis": ["debate", "masterpiece", "fix"]
+      },
+      {
+        "id": "cta",
+        "voiceover": "Comment VICE: greatest game ever or massively overhyped?",
+        "emphasis": ["vice", "greatest", "overhyped"]
+      }
+    ]
+  },
+  {
+    "id": "trend_vox_06_did_ai_kill_rust",
+    "status": "pending",
+    "format": "vox_editorial",
+    "niche": "ai_tech",
+    "title": "Did AI Actually Kill Rust? The 2M-View Debate Explained",
+    "topic": "FIRESHIP · 2M VIEWS",
+    "cta_keyword": "RUST",
+    "voice": "en-US-BrianMultilingualNeural",
+    "rate": "+7%",
+    "source_ref": "https://www.youtube.com/watch?v=04MpTEsSTHE",
+    "caption_lines": [
+      "Fireship asked if Anthropic just killed Rust — 2,000,000 devs lost their minds.",
+      "",
+      "Does AI writing C/Zig erase memory-safety hype, or make Rust even stronger?",
+      "Comment RUST with your honest take",
+      "Follow for fast dev & AI debates"
+    ],
+    "vox_data": {
+      "masthead_l": "DEV WAR ROOM",
+      "masthead_r": "2M VIEWS · HOT TAKE",
+      "headline_lines": ["DID AI JUST", "KILL RUST", "FOREVER?"],
+      "hl_word_1": "KILL RUST",
+      "hl_word_2": "FOREVER",
+      "news_sub": "AI agents can now rewrite low-level systems code in minutes — changing why devs pick languages.",
+      "stamp": "DEBATED",
+      "receipt_k": "BOTH SIDES OF THE ARGUMENT",
+      "receipt_t": "Rust in the Agent Era",
+      "rows": [
+        ["Strict Compiler Checks", "AI LOVES"],
+        ["Slow Learning Curve", "AI HIDES"],
+        ["Legacy C Rewrites", "FAST"],
+        ["Tiny Runtime Bloat", "ZIG WINS"]
+      ],
+      "tot_lbl": "REAL WINNER",
+      "tot_val": "COMPILERS",
+      "rcpt_badge": "AI WRITES FAST · RUST CATCHES BUGS",
+      "cmp_k": "COMPILER FEEDBACK LOOP",
+      "cmp_t": "Why Types Beat Vibes",
+      "bar_l_tag": "UNTYPED · RISKY",
+      "bar_r_tag": "RUST · GUARDRAIL",
+      "bar_l_lbl": "Loose Scripts",
+      "bar_l_sub": "Silent prod crashes",
+      "bar_r_lbl": "Strict Borrow Check",
+      "bar_r_sub": "Self-healing agent loop",
+      "flow_k": "WHAT ACTUALLY HAPPENS",
+      "nodes": [
+        ["01", "AI Hates Ambiguity", "Strict types cut hallucinated bugs sharply"],
+        ["02", "Boilerplate Dies", "Nobody hand-types lifetime annotations now"],
+        ["03", "Python Still Glues", "Orchestration & AI stay dynamic"],
+        ["04", "Rust Gets Bigger", "Safer sandboxes for autonomous agents"]
+      ],
+      "old_price": "RUST DEAD",
+      "hero_big": "STRONGER",
+      "cta_sub": "strict compilers make AI agents actually reliable"
+    },
+    "beats": [
+      {
+        "id": "hook",
+        "voiceover": "Two million developers just argued over one wild question: did AI finally kill Rust?",
+        "emphasis": ["two", "million", "ai", "rust"]
+      },
+      {
+        "id": "receipt",
+        "voiceover": "People assume fast AI agents make memory safety boring. Actually, strict compilers are the exact guardrail agents need.",
+        "emphasis": ["safety", "strict", "compilers", "guardrail"]
+      },
+      {
+        "id": "bars",
+        "voiceover": "Give an AI loose untyped code and it ships silent crashes. Give it Rust and the compiler forces it to self-heal.",
+        "emphasis": ["untyped", "crashes", "rust", "self-heal"]
+      },
+      {
+        "id": "flow",
+        "voiceover": "Python keeps gluing workflows together, while Rust quietly becomes the safest cage for fast AI backends.",
+        "emphasis": ["python", "rust", "safest", "cage"]
+      },
+      {
+        "id": "cta",
+        "voiceover": "Hot take: AI didn't kill Rust — it killed excuses. Comment RUST if you agree.",
+        "emphasis": ["rust", "excuses", "agree"]
+      }
+    ]
+  },
+  {
+    "id": "trend_chat_03_ai_monkey_newsroom",
+    "status": "pending",
+    "format": "chat_drama",
+    "niche": "ai_brainrot",
+    "title": "POV: Your AI Monkey Producer Texts You at 4 AM",
+    "topic": "AGENT NEWSROOM · 04:00",
+    "cta_keyword": "PRODUCER",
+    "voice": "en-US-BrianMultilingualNeural",
+    "rate": "+7%",
+    "caption_lines": [
+      "What happens when you let an AI agent pick your viral niches while you sleep.",
+      "",
+      "Spoiler: it didn't pick another boring productivity quote.",
+      "Comment PRODUCER for our open-source factory repo!",
+      "Follow for 24/7 AI content automation"
+    ],
+    "chat_data": {
+      "date_lbl": "Tuesday, Dec 29",
+      "time_lbl": "04:00",
+      "notifs": [
+        ["A", "#10B981", "Reels Factory", "04:00 AM · Rendered 3 trending clips"],
+        ["Y", "#EF4444", "Trend Scout", "04:00 AM · Avengers Doomsday #1 (3.3M)"],
+        ["M", "#F59E0B", "Monkey Bot", "04:01 AM · Rejected your boring quote idea"],
+        ["P", "#38BDF8", "Postiz Queue", "04:02 AM · Next 6 slots locked in"]
+      ],
+      "contact": "AI Producer Bot",
+      "contact_badge": "P",
+      "contact_sub": "Running on VPS 24/7",
+      "chat_ts": "SERVER · 04:00 AM",
+      "messages": [
+        ["in", "Bro I deleted your productivity quote draft."],
+        ["out", "WHY?! It took me 2 hours!"],
+        ["in", "Zero views energy. I queued Doomsday + Speed + Rick instead."],
+        ["out", "...Fine. Keep cooking."]
+      ],
+      "term_hdr": "FACTORY // AUTO-QUEUE",
+      "term_tag": "24/7",
+      "logs": [
+        ["04:00", "SCOUT", "YT + Google Trends refreshed"],
+        ["04:00", "FILTER", "Dropped low-demand topics"],
+        ["04:01", "RENDER", "HyperFrames 1080x1920 @ 30fps"],
+        ["04:02", "QUEUE", "YT + IG + TikTok scheduled"],
+        ["STATUS:", "OK", "Quota safe · auto-resumes"]
+      ],
+      "card_title": "Tonight's Queue",
+      "card_sub": "TREND-FIRST PIPELINE",
+      "cards": [
+        ["M", "#EF4444", "Avengers: Doomsday", "#1 worldwide hook", "READY"],
+        ["S", "#FACC15", "IShowSpeed × Bolt", "15M view source", "READY"],
+        ["R", "#22C55E", "Rick vs Doom", "Debate bait", "READY"]
+      ],
+      "stats": [
+        ["20", "SCRIPTS"],
+        ["$0", "SAAS FEE"],
+        ["24/7", "SERVER"]
+      ],
+      "cl1": "KILL SLOP.",
+      "cl2": "SHIP TRENDS."
+    },
+    "beats": [
+      {
+        "id": "lockscreen",
+        "banner": "01 · 04:00 AM ALERT",
+        "voiceover": "Your AI producer just texted at four AM. It deleted your boring motivational Reel.",
+        "emphasis": ["producer", "four", "deleted", "boring"]
+      },
+      {
+        "id": "chat",
+        "banner": "02 · BRUTAL HONESTY",
+        "voiceover": "You ask why. It replies: zero views energy. I queued Avengers Doomsday, IShowSpeed, and Rick Sanchez instead.",
+        "emphasis": ["zero", "avengers", "speed", "rick"]
+      },
+      {
+        "id": "ssh",
+        "banner": "03 · AUTO FACTORY",
+        "voiceover": "Every morning it scans live outliers, renders at thirty FPS inside Docker, and schedules three channels automatically.",
+        "emphasis": ["outliers", "thirty", "docker", "three"]
+      },
+      {
+        "id": "stats",
+        "banner": "04 · FULL QUEUE",
+        "voiceover": "Twenty trending scripts lined up, zero monthly SaaS fees, running twenty-four seven on one VPS.",
+        "emphasis": ["twenty", "zero", "vps"]
+      },
+      {
+        "id": "cta",
+        "banner": "05 · OPEN SOURCE",
+        "voiceover": "Comment PRODUCER to get the GitHub repo and run your own 24/7 factory.",
+        "emphasis": ["producer", "github", "factory"]
+      }
+    ]
+  },
+  {
+    "id": "trend_vs_03_speed_vs_mrbeast",
+    "status": "pending",
+    "format": "versus_debate",
+    "niche": "streamer_viral",
+    "title": "IShowSpeed vs MrBeast — Who Wins 2026 Attention?",
+    "topic": "CREATOR CLASH · 2026",
+    "cta_keyword": "BEAST",
+    "voice": "en-US-BrianMultilingualNeural",
+    "rate": "+7%",
+    "accent": "#FACC15",
+    "accent2": "#38BDF8",
+    "caption_lines": [
+      "Billion-dollar studio stunts vs one phone camera and pure chaos.",
+      "",
+      "Who actually owns the 2026 short-form feed: MrBeast or IShowSpeed?",
+      "Comment BEAST or SPEED below!",
+      "Follow for creator growth breakdowns"
+    ],
+    "vs_data": {
+      "left": {"name": "ISHOWSPEED", "sub": "Raw Chaos · Live", "color": "#FACC15", "badge": "S"},
+      "right": {"name": "MRBEAST", "sub": "Studio Budget · Scale", "color": "#38BDF8", "badge": "M"},
+      "rounds": [
+        {"label": "CLIP VIRALITY", "l_val": 98, "r_val": 86, "l_txt": "98", "r_txt": "86", "win": "SPEED"},
+        {"label": "MAIN CHANNEL SCALE", "l_val": 74, "r_val": 100, "l_txt": "74", "r_txt": "100", "win": "MRBEAST"},
+        {"label": "RAW AUTHENTICITY", "l_val": 96, "r_val": 62, "l_txt": "96", "r_txt": "62", "win": "SPEED"}
+      ],
+      "verdict_kicker": "SHORT-FORM WINNER",
+      "verdict_big": "SPEED ON REELS",
+      "verdict_sub": "MrBeast owns TV-scale YouTube. Speed owns chaotic clips."
+    },
+    "beats": [
+      {
+        "id": "hook",
+        "voiceover": "Multi-million dollar MrBeast stunts versus IShowSpeed with a backpack camera and zero filter.",
+        "emphasis": ["mrbeast", "speed", "backpack", "zero"]
+      },
+      {
+        "id": "r1",
+        "voiceover": "Round one: short-form clips. Speed creates fifty memeable moments in one livestream. Fans clip him for free.",
+        "emphasis": ["clips", "fifty", "memeable", "free"]
+      },
+      {
+        "id": "r2",
+        "voiceover": "Round two: sheer scale. Nobody touches MrBeast's budget, retention science, or global dubbing engine.",
+        "emphasis": ["scale", "budget", "retention", "dubbing"]
+      },
+      {
+        "id": "r3",
+        "voiceover": "Round three: raw vibe. In 2026, viewers crave unscripted chaos over glossy studio polish.",
+        "emphasis": ["raw", "unscripted", "chaos", "polish"]
+      },
+      {
+        "id": "cta",
+        "voiceover": "MrBeast owns long-form. Speed owns the Reels feed. Comment BEAST if you disagree.",
+        "emphasis": ["mrbeast", "speed", "beast", "disagree"]
+      }
+    ]
+  },
+  {
+    "id": "trend_vox_07_open_repo_drop",
+    "status": "pending",
+    "format": "vox_editorial",
+    "niche": "ai_creator",
+    "title": "I Open-Sourced My Entire 24/7 Reels Factory for $0",
+    "topic": "OPEN SOURCE · MIT REPO",
+    "cta_keyword": "REPO",
+    "voice": "en-US-BrianMultilingualNeural",
+    "rate": "+7%",
+    "caption_lines": [
+      "Full open-source recipe on GitHub — zero SaaS subscriptions required.",
+      "",
+      "Includes: Trend Scout, 4 HyperFrames 30fps formats, 20-script pack & Postiz daemon.",
+      "Comment REPO to get the GitHub link automatically!",
+      "Follow for autonomous AI engineering"
+    ],
+    "vox_data": {
+      "masthead_l": "GITHUB RELEASE",
+      "masthead_r": "MIT LICENSE · $0",
+      "headline_lines": ["WE OPEN-SOURCED", "THE ENTIRE", "REELS FACTORY"],
+      "hl_word_1": "OPEN-SOURCED",
+      "hl_word_2": "REELS FACTORY",
+      "news_sub": "One Docker worker scouts trends, renders 30fps HTML+GSAP videos, and auto-schedules 3 apps.",
+      "stamp": "FREE MIT",
+      "receipt_k": "WHAT'S INSIDE THE REPO",
+      "receipt_t": "4 Production Engines",
+      "rows": [
+        ["Multi-Source Trend Scout", "$0"],
+        ["Clip Remix + 3 2D Engines", "$0"],
+        ["20-Script Viral Pack JSON", "$0"],
+        ["24/7 Factory + Postiz Bot", "$0"]
+      ],
+      "tot_lbl": "TOTAL LICENSE",
+      "tot_val": "MIT · $0",
+      "rcpt_badge": "FORK IT · RUN IT ON ANY VPS",
+      "cmp_k": "MONTHLY COST",
+      "cmp_t": "SaaS Stack vs Open Repo",
+      "bar_l_tag": "SAAS · $300+/mo",
+      "bar_r_tag": "REPO · $0/mo",
+      "bar_l_lbl": "5 Paid AI Apps",
+      "bar_l_sub": "Watermarks & caps",
+      "bar_r_lbl": "open-reels-engine",
+      "bar_r_sub": "Unlimited 1080×1920",
+      "flow_k": "3-COMMAND DEPLOY",
+      "nodes": [
+        ["01", "git clone Repo", "Pull scripts, fonts, SFX & 20-script queue"],
+        ["02", "Run Trend Scout", "Fetch YT outliers + Google Trends RSS"],
+        ["03", "Start Docker Factory", "Renders 1 video per cycle & checks ffprobe"],
+        ["04", "Auto-Post + Alert", "Queues YT/IG/TikTok + emails summary"]
+      ],
+      "old_price": "$300 / mo",
+      "hero_big": "FORK",
+      "cta_sub": "comment REPO for the direct GitHub link"
+    },
+    "beats": [
+      {
+        "id": "hook",
+        "voiceover": "Instead of gatekeeping it, we just open-sourced our entire twenty-four seven Reels factory on GitHub.",
+        "emphasis": ["open-sourced", "twenty-four", "factory", "github"]
+      },
+      {
+        "id": "receipt",
+        "voiceover": "You get the trend scout, clip remix renderer, Vox editorial engine, phone chat drama, and twenty ready scripts.",
+        "emphasis": ["scout", "remix", "vox", "twenty"]
+      },
+      {
+        "id": "bars",
+        "voiceover": "Paid video SaaS stacks charge three hundred bucks a month. This runs unlimited ten-eighty P inside Docker for zero.",
+        "emphasis": ["three", "hundred", "docker", "zero"]
+      },
+      {
+        "id": "flow",
+        "voiceover": "Clone the repo, drop in your Postiz keys, flip on the cron timer, and let your server build while you sleep.",
+        "emphasis": ["clone", "postiz", "cron", "sleep"]
+      },
+      {
+        "id": "cta",
+        "voiceover": "Comment REPO and our bot will reply with the public GitHub link automatically.",
+        "emphasis": ["repo", "bot", "github", "link"]
+      }
+    ]
+  }
+]

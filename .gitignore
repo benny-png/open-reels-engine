@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+out/
+clips/
+logs/
+memory/*.json
+memory/*.tsv
+!queue/scripts_pack_20.json
+*.mp4
+*.wav
+*.tmp
+.DS_Store

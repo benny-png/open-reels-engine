@@ -1,0 +1,12 @@
+[Unit]
+Description=Speedy AI Reels — Weekly Analytics Feedback Loop
+After=network-online.target docker.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/open-reels-engine
+EnvironmentFile=/opt/open-reels-engine/.env
+ExecStart=/opt/open-reels-engine/.venv/bin/python /opt/open-reels-engine/weekly_loop.py
+StandardOutput=journal
+StandardError=journal

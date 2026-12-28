@@ -1,0 +1,114 @@
+{
+  "genre": "PS2 Cutscene AI / Retro Early-2000s GTA NPC Aesthetic",
+  "source_reference": "@3ddamien.off (312K followers, 744 posts, median 26.7K across 15 recent Reels, top 95.6K)",
+  "caption_template": "{one_line_premise_with_emoji}\n{debate_or_cliffhanger_question} 👇\n🎬 Full episodes on YouTube {channel_name}\n#ps2 #aivideo #3danimation #{main_character} #{theme}",
+  "prompts": {
+    "character_lock_sheet": "Early-2000s PlayStation 2 video game character turnaround reference sheet (front, three-quarter, side view) on neutral gray studio background. 100% original character: {character_description}. Low-poly 3D mesh (~3,000 triangles), slightly faceted jawline and shoulders, low-resolution compressed diffuse textures with zero raytracing, matte plastic skin sheen, deadpan unblinking expression, PS2 era open-world crime game cutscene aesthetic. Zero text, zero logos, zero watermarks.",
+    "environment_plate": "Vertical 9:16 early-2000s PlayStation 2 open-world city cutscene background plate: {location_description}. Low-poly buildings, flat pixelated asphalt textures, harsh warm sunset skybox gradient (orange-amber horizon fading to purple-blue), minimal soft baked shadows, retro 2004 console lighting, slightly hazy draw-distance fog. Zero text, zero HUD, zero watermarks.",
+    "cutscene_action": "Vertical 9:16 raw PlayStation 2 era 3D game cutscene, handheld slightly stiff virtual camera. Keep exact character identity, face, and outfit from the reference images. {scene_action}. Stiff NPC idle sway, deadpan minimal blinking, slightly clunky lip-sync, low-poly 2004 console rendering with flat diffuse textures and hazy sunset lighting. Pure game-engine cutscene footage only, zero HUD, zero subtitles, zero logos, zero watermarks.",
+    "deadpan_dialogue_turn": "Continue the exact same PlayStation 2 3D cutscene camera angle and character voices seamlessly. {speaker} stares blankly for half a beat, then says in a flat deadpan early-2000s voice-acted tone: \"{line}\" Subtle stiff head tilt, tiny shoulder shrug, awkward silence for 0.6s after the line. Ambient low-bitrate city hum only, no music, zero text, zero watermarks.",
+    "glitch_physics_gag": "Early-2000s open-world PS2 game physics glitch comedy shot, vertical 9:16. Keep exact character identity from reference images. {character_name} calmly delivers the dialogue while {glitch_behavior} (e.g., legs frozen mid-stride sliding smoothly across the sidewalk / gently rotating 360 degrees in a rigid T-pose / car door opening while floating 1 foot in midair). Every other NPC in the background continues walking totally unbothered. Zero text, zero watermarks."
+  },
+  "cast_template": {
+    "lead": "Stoic deadpan guy in an oversized boxy charcoal suit, crimson tie, angular low-poly haircut (original face, not Damien)",
+    "foil": "Hyper-dramatic co-worker/rival in sunglasses and retro track jacket who overreacts to everything",
+    "wildcard": "Silent background fixer/tech nerd carrying a glowing green CRT briefcase"
+  },
+  "episode_ideas": [
+    {
+      "hook": "His boss said 'don't touch the server.' So he unplugged the whole building.",
+      "cta": "Would you have told IT?",
+      "lane": "literal_compliance"
+    },
+    {
+      "hook": "He lied on every line of his CV and got hired as Chief AI Officer.",
+      "cta": "How long before they notice?",
+      "lane": "deadpan_heist"
+    },
+    {
+      "hook": "The AI intern locked the CEO out of his own elevator. Eight floors.",
+      "cta": "Would you unplug it or pay the ransom?",
+      "lane": "sci_fi_comedy"
+    },
+    {
+      "hook": "She said no talking during the heist. So he didn't mention it was the wrong getaway van.",
+      "cta": "Would you have spoken up?",
+      "lane": "literal_compliance"
+    },
+    {
+      "hook": "Every time he says 'quick sync', his character clips two inches into the floor.",
+      "cta": "Which coworker glitches like this?",
+      "lane": "glitch_physics"
+    },
+    {
+      "hook": "Three agents followed him to the rooftop. Then they saw what was inside the briefcase.",
+      "cta": "What's in the briefcase?",
+      "lane": "mystery_cliffhanger"
+    },
+    {
+      "hook": "His Wi-Fi dropped mid-argument and the NPC froze in a T-pose for 14 seconds.",
+      "cta": "Would you leave him there?",
+      "lane": "glitch_physics"
+    },
+    {
+      "hook": "'Did you push to main on Friday?' The most dangerous question in the office.",
+      "cta": "What's your excuse?",
+      "lane": "relatable_trap"
+    },
+    {
+      "hook": "He drove 250 in the slow lane just to catch the last Uber Eats.",
+      "cta": "Valid or insane?",
+      "lane": "deadpan_absurd"
+    },
+    {
+      "hook": "Two hackers broke into his smart fridge. They left it smarter than him.",
+      "cta": "Would you reset it?",
+      "lane": "sci_fi_comedy"
+    }
+  ],
+  "blender_ps2_checklist": {
+    "target_polycount": "1500-5000 triangles (Decimate modifier)",
+    "texture_interpolation": "Closest (unfiltered retro pixel look)",
+    "render_engine": "Eevee 1080x1920 30fps",
+    "rigging": "Mixamo free auto-rig + stiff walk/idle/T-pose FBX",
+    "glitch_tricks": [
+      "Freeze leg bones while translating root horizontally",
+      "Noise modifier on head/wrist rotation every 2 frames",
+      "Duplicate offset semi-transparent limb ghost on punchline"
+    ],
+    "audio_master": "-14.0 LUFS / -1.5 dBTP via FFmpeg two-pass loudnorm"
+  },
+  "open_source_standards": {
+    "comfyui_ai_video_stack": {
+      "repos": [
+        "https://github.com/Comfy-Org/ComfyUI",
+        "https://github.com/Kijai/ComfyUI-WanVideoWrapper"
+      ],
+      "keyframe_model": "FLUX.1 (dev/schnell) or SDXL + PS2/GTA San Andreas/RenderWare LoRA (strength 0.7-1.0)",
+      "character_consistency": "PuLID Flux / PuLID Flux II + Flux Kontext (preserves reference face without polluting PS2 style)",
+      "video_model": "Wan 2.1 / Wan 2.2 (14B or 1.3B, GGUF quantized for lower VRAM) via ComfyUI-WanVideoWrapper I2V -> VHS_VideoCombine",
+      "lora_sources": [
+        "Civitai (search: GTA San Andreas style LoRA, PS2 Graphics, RenderWare Style)",
+        "Hugging Face"
+      ]
+    },
+    "blender_gta_addons": {
+      "repos": [
+        "https://github.com/DreliasJackCarter/PSXifyBlender2.8",
+        "https://github.com/scurest/blender-ps1-shader",
+        "https://github.com/INU-ez/INU_Tools-GTA-Blender",
+        "https://github.com/Dryxio/gta-scout"
+      ],
+      "techniques": [
+        "Camera-relative Geometry Nodes screen-space vertex snapping/jitter",
+        "Dense mesh subdivision for linear affine UV texture warping",
+        "15-bit color quantization + Bayer matrix dithering in compositor"
+      ]
+    }
+  },
+  "ffmpeg_retro_ps2_preset": {
+    "description": "Native FFmpeg 9:16 vertical PS2/CRT/480p retro post-processing chain (use flags=neighbor for chunky pixels or flags=lanczos on upscale for softer CRT)",
+    "filter_complex": "[0:v]scale=270:480:flags=neighbor,setsar=1[v_base];[v_base]scale=1080:1920:flags=neighbor[v_scaled];[v_scaled]lutrgb='r=floor(val*16)/16:g=floor(val*16)/16:b=floor(val*16)/16',format=yuv420p[v_quantized];[v_quantized]geq=lum='p(X,Y)*if(mod(Y,2),0.85,1)':cb=u:cr=v[v_scanlines];[v_scanlines]noise=c0s=8:c0f=t+u[v_noise];[v_noise]eq=contrast=1.1:brightness=-0.05:saturation=1.2[v_final]",
+    "command_example": "ffmpeg -i input_9x16.mp4 -filter_complex \"[0:v]scale=270:480:flags=neighbor,setsar=1[v_base];[v_base]scale=1080:1920:flags=neighbor[v_scaled];[v_scaled]lutrgb='r=floor(val*16)/16:g=floor(val*16)/16:b=floor(val*16)/16',format=yuv420p[v_quantized];[v_quantized]geq=lum='p(X,Y)*if(mod(Y,2),0.85,1)':cb=u:cr=v[v_scanlines];[v_scanlines]noise=c0s=8:c0f=t+u[v_noise];[v_noise]eq=contrast=1.1:brightness=-0.05:saturation=1.2[v_final]\" -map \"[v_final]\" -map 0:a? -c:v libx264 -crf 20 -c:a copy output_ps2_9x16.mp4"
+  }
+}

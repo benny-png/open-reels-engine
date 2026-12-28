@@ -1,0 +1,93 @@
+{
+  "topic": "Free 24/7 AI Content Pipeline",
+  "title": "An AI agent just replaced a $50/mo content tool",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+6%",
+  "caption_meta": {
+    "hook_question": "Can an open-source AI agent run your entire Reels page for $0?",
+    "keyword": "PIPELINE",
+    "follow_line": "Follow for more AI builds"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "scene_type": "terminal",
+      "voiceover": "Someone charged forty-eight dollars a month to automate Instagram Reels.",
+      "emphasis_words": ["forty-eight", "automate", "Reels"],
+      "box_word": "automate",
+      "terminal": {
+        "title": "content-agent — zsh",
+        "command": "agent --audit @yourpage --schedule daily",
+        "lines": [
+          { "type": "dim", "text": "checking paid SaaS connectors..." },
+          { "type": "err", "text": "✕ Ootto Connector: $48/mo paywall" },
+          { "type": "err", "text": "✕ Closed templates: zero control" },
+          { "type": "ok", "text": "✓ Switching to $0 self-hosted stack" }
+        ]
+      }
+    },
+    {
+      "id": "repo",
+      "scene_type": "github_card",
+      "voiceover": "So we replaced the entire connector with one free open-source tool running on our own server.",
+      "emphasis_words": ["entire", "free", "open-source", "server"],
+      "box_word": "open-source",
+      "github": {
+        "org": "gitroomhq",
+        "repo": "postiz-app",
+        "description": "Self-hosted AI social scheduler with built-in MCP server, Instagram Reels & analytics.",
+        "lang": "TypeScript",
+        "lang_color": "#3178C6",
+        "stars": 26400,
+        "badge": "AGPL-3.0 · $0/mo",
+        "tags": ["mcp-server", "instagram-reels", "docker", "analytics"]
+      }
+    },
+    {
+      "id": "stack",
+      "scene_type": "iso_stack",
+      "voiceover": "Every single layer runs automatically from viral research to rendering, publishing, and retention feedback.",
+      "emphasis_words": ["Every", "automatically", "rendering", "retention"],
+      "box_word": "retention",
+      "layers": [
+        { "label": "RESEARCH", "sub": "trends · hooks · viral scripts", "color": "#3B82F6", "side": "left" },
+        { "label": "RENDER", "sub": "HyperFrames · GSAP · Edge-TTS", "color": "#8B5CF6", "side": "right" },
+        { "label": "POSTIZ MCP", "sub": "Docker · Temporal · Graph API", "color": "#10B981", "side": "left" },
+        { "label": "INSTAGRAM", "sub": "Reels · watch time · skip rate", "color": "#F59E0B", "side": "right" },
+        { "label": "MEMORY", "sub": "winners.json -> next script", "color": "#EF4444", "side": "left" }
+      ]
+    },
+    {
+      "id": "growth",
+      "scene_type": "chart",
+      "voiceover": "Every week it reads which Reels people actually watched to the end and doubles down automatically.",
+      "emphasis_words": ["reads", "watched", "end", "doubles"],
+      "box_word": "doubles",
+      "chart": {
+        "eyebrow": "AVG WATCH TIME · EXAMPLE",
+        "headline": "Retention Feedback Loop",
+        "delta": "+3.4x",
+        "sub": "Learns from real Reel metrics",
+        "bars": [
+          { "label": "WK 1", "value": 28, "highlight": false },
+          { "label": "WK 2", "value": 41, "highlight": false },
+          { "label": "WK 3", "value": 58, "highlight": false },
+          { "label": "WK 4", "value": 74, "highlight": true }
+        ]
+      }
+    },
+    {
+      "id": "cta",
+      "scene_type": "callout",
+      "voiceover": "The whole pipeline costs zero dollars a month. Comment pipeline and I will drop the setup.",
+      "emphasis_words": ["zero", "dollars", "pipeline", "setup"],
+      "box_word": "pipeline",
+      "callout": {
+        "badge": "OPEN SOURCE STACK",
+        "hero": "$0/mo",
+        "sub": "Self-hosted on Docker + Antigravity",
+        "comment_prompt": "Comment PIPELINE"
+      }
+    }
+  ]
+}
