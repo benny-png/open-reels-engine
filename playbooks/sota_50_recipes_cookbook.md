@@ -155,14 +155,13 @@
 
 ---
 
-## Recipe 6 — `@reelsuniai` Obsidian Stage (Added 2026-12-28)
+## Recipe 6 — `@reelsuniai` 49/49 Master Insights: `obsidian_stage` & `paper_roundup` (Updated 2026-12-28)
 
-Full teardown: [reelsuniai_playbook.md](./reelsuniai_playbook.md) — derived from top 20 Reels of `@reelsuniai` (38.6K followers, ~6M views/30d, top reel **1.8M views / 22.4s**).
+Full **49/49** teardown (588 inspected frames, local Whisper transcripts, 194 extracted recipes): [reelsuniai_playbook.md](./reelsuniai_playbook.md) + [reelsuniai_all49_matrix.json](./reelsuniai_all49_matrix.json).
 
-- **Engine:** `render_trending.py --format obsidian_stage` (Chromium + GSAP, `HyperFrames 0.8.127`, `1080×1920 @ 30fps`, `-14 LUFS`).
-- **Signature Craft:**
-  1. **22–28s tight runtime** (~60–80 words, zero intro, David-vs-Goliath `$129/mo → $0` hook).
-  2. **Top-mounted floating word-timed captions** (no pill box): dimmed lead words, white active word, **blue `#3B82F6` Figma selection bounding box with 4 white corner handles** around emphasis words.
-  3. **Obsidian ribbed spotlight stage + glossy floor reflection** (`scaleY(-1)` + gradient mask + blur) with `Instrument Serif Italic` + `Inter`/`Clash Display` + `JetBrains Mono`.
-  4. **6 signature beats:** `hook_clash` → `angled_card` → `hero_tile` → `cable_dock` (fiber-optic SVG cable or 4-slot `01–04` dock) → `prompt_grid` (`0 CREDITS | UNLIMITED`) → `ig_dm_cta` (dark IG Comment/DM auto-reply drawer + cursor clicking `Following`).
-- **Free Skill Packs Wired In:** `Jakeschincariol/instagram-agent-skill` (powers `score_scripts.py` hook & AI-slop gate), `greensock/gsap-skills`, `iart-ai/motion-skills` (56 skills), `pbakaus/impeccable`.
+- **Era 4 — `obsidian_stage` (`#01–#21`, 80.1% of all views = `5.16M / 6.44M`, `113K` median):** Ribbed obsidian spotlight stage + glossy floor reflections + top floating word-timed captions (`Instrument Serif Italic` inside `#3B82F6` Figma selection box + 4 white handles) + 6 beats (`hook_clash` → `angled_card` → `hero_tile` → `cable_dock` → `prompt_grid` → `ig_dm_cta`).
+- **Era 2 — `paper_roundup` (`#38–#45`, **`66.9K` median in `17.2s`**, `161K` max — `2.8×` better than Era 3 Blueprint Grid!):** Warm cream textured paper + `// 01 · section` monospace breadcrumbs + live `STARS` / `STEP X/4` counter + 4 stacked Paid-to-OSS cards stamped `PAID` with animated cursor clicking `CANCEL` → revealing free GitHub repo & verified star count.
+- **8 Free MIT/Apache Skill Packs Installed Locally (`vendor_skills/`):**
+  `Jakeschincariol/instagram-agent-skill` (14.7K★), `greensock/gsap-skills` (20.6K★), `iart-ai/motion-skills` (3.9K★), `pbakaus/impeccable` (132K★), `Jakeschincariol/youtube-agent-skill` (12.3K★), `pedrambuilds/youtube-agent-skill`, **`Moh4696/cinematic-skill`** (2.4K★, MIT documentary camera-move skill), **`mromidev/claude-animated-shorts`** (8.0K★, MIT 2D-in-3D shorts skill).
+- **Additional Verified Open-Source Repos Added From Posts #01–#49:**
+  `debpalash/VoiceStudio` (137K★, AGPL-3.0, local cloning + 646-lang dubbing + MCP), `harry0703/MoneyPrinterTurbo` (151K★, MIT), `anomalyco/opencode` (237K★, MIT), `thedotmack/claude-mem` (124K★, Apache-2.0), `calesthio/OpenMontage` (91.6K★, AGPL-3.0), `tashfeenahmed/freellmapi` (70.1K★, MIT, Docker free LLM aggregator), `Crosstalk-Solutions/project-nomad` (46.3K★, Apache-2.0), `h4ckf0r0day/obscura` (45.9K★, Apache-2.0, Rust/V8 MCP browser), `Anil-matcha/Open-Generative-AI` (40.5K★, MIT), `google/elephant-goldfish-model` (28.6K★, Apache-2.0), `magnitudedev/magnitude` (25.9K★, Apache-2.0), `ersinkoc/phonebox` (20.6K★, MIT), `mutonby/openshorts` (10.9K★, MIT), `codeWithNitish01/OpenUltron` (5.9K★, Apache-2.0), `FujiwaraChoki/supoclip` (4.7K★), `Gamer92000/echo-dot-assist` (4.4K★, MIT), `neuregex/freefield` (2.5K★, MIT).

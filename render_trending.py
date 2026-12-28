@@ -10,7 +10,9 @@ sync, Kenney/Mixkit SFX, and two-pass -14 LUFS / -1.5 dBTP mastering:
   3. chat_drama    — Titanium .phone2 hardware mockup + lockscreen + DM thread + terminal
   4. versus_debate — Dark-arena VS split matchup + 3 stat-bar rounds + verdict slam
   5. obsidian_stage — Ribbed obsidian spotlight stage + glossy floor reflections + top
-                      Figma-boxed word-timed captions + 6 luxury beats (@reelsuniai recipe)
+                      Figma-boxed word-timed captions + 6 luxury beats (@reelsuniai Era 4)
+  6. paper_roundup  — Warm cream paper + // 01 monospace breadcrumbs + live STARS/STEP
+                      counter + 4 Paid-to-OSS cards with cursor clicking CANCEL (@reelsuniai Era 2)
 
 Works identically on local Node 22 (npx hyperframes@0.8.127) and inside Docker VPS
 (globally installed `hyperframes` binary).
@@ -1700,6 +1702,241 @@ window.__timelines["main"] = tl;
     return total_dur
 
 
+def build_paper_roundup_html(spec: dict[str, Any], beat_metas: list[dict[str, Any]], comp_dir: Path) -> float:
+    """@reelsuniai Era 2 (#38-#45): ultra-fast cream paper Paid-to-OSS stack roundup with cursor CANCEL stamps."""
+    copy_base_assets(comp_dir)
+    starts, ends, total_dur = compute_timings(beat_metas)
+    rd = spec.get("roundup_data") or {}
+    cta_kw = spec.get("cta_keyword", "REPO").upper()
+    cards = rd.get("cards") or [
+        {"paid": "Higgsfield", "price": "$129/mo", "free": "Freefield", "repo": "neuregex/freefield", "stars": "2.5k", "sub": "120 open ComfyUI apps", "color": "#10B981"},
+        {"paid": "ElevenLabs", "price": "$99/mo", "free": "VoiceStudio", "repo": "debpalash/VoiceStudio", "stars": "137k", "sub": "Local cloning + 646 langs", "color": "#3B82F6"},
+        {"paid": "InVideo", "price": "$60/mo", "free": "MoneyPrinterTurbo", "repo": "harry0703/MoneyPrinterTurbo", "stars": "151k", "sub": "1 keyword -> full Short", "color": "#A855F7"},
+        {"paid": "Opus Clip", "price": "$29/mo", "free": "SupoClip", "repo": "FujiwaraChoki/supoclip", "stars": "4.7k", "sub": "Long video -> viral Shorts", "color": "#F59E0B"},
+    ]
+    headline = rd.get("headline", "Stop Paying For These 4")
+    subhead = rd.get("subhead", "All 4 replaced by free open-source GitHub repos.")
+    total_stars = rd.get("total_stars", "295K+ ★")
+
+    nb = len(starts)
+    s_hook = starts[0]
+    e_hook = ends[0]
+    # Map middle beats to 4 cards cleanly (supports 5 or 6 beats!)
+    c_starts = [starts[min(i + 1, nb - 2)] for i in range(4)]
+    s_cta = starts[-1]
+
+    sfx: list[tuple[str, float, float]] = [
+        ("whoosh-impact.mp3", 0.04, 0.22),
+        ("whoosh-fast-transition.mp3", max(0.0, c_starts[0] - 0.08), 0.16),
+    ]
+    for cs in c_starts:
+        sfx.append(("click_002.ogg", cs + 0.56, 0.22))
+        sfx.append(("select_002.ogg", cs + 0.72, 0.18))
+    sfx += [
+        ("whoosh-impact.mp3", max(0.0, s_cta - 0.05), 0.22),
+        ("confirmation_001.ogg", s_cta + 0.42, 0.22),
+    ]
+    build_audio_master(beat_metas, starts, sfx, total_dur, comp_dir / "mix.wav", dark_bed=False)
+    caps_html, js = build_captions_block(spec["beats"], beat_metas, starts, emph_class="emph-r")
+
+    # Initial states (hook & #bc0 & #step-n0 visible at t=0 via CSS — zero conflicting duplicate tl.set!)
+    js += [
+        'tl.set("#pr-stack, #pr-cta, #flash", {opacity:0}, 0);',
+        'tl.fromTo("#pr-tape", {y:-34, rotation:-3, opacity:1}, {y:0, rotation:-1.2, opacity:1, duration:.34, ease:"power4.out"}, 0);',
+        'tl.fromTo("#pr-hl", {y:24, opacity:1}, {y:0, opacity:1, duration:.30, ease:"power3.out"}, 0.04);',
+        'tl.fromTo("#pr-ghosts", {y:40, opacity:0}, {y:0, opacity:1, duration:.38, stagger:.08, ease:"back.out(1.5)", immediateRender:false}, 0.22);',
+        f'tl.to("#pr-hook", {{y:-80, opacity:0, filter:"blur(14px)", duration:.24, ease:"power3.in"}}, {max(0.45, e_hook - 0.24):.3f});',
+        f'tl.set("#bc0", {{opacity:0}}, {max(0.45, c_starts[0] - 0.08):.3f});',
+        f'tl.set("#pr-stack", {{opacity:1}}, {max(0.45, c_starts[0] - 0.06):.3f});',
+    ]
+
+    # Animate all 4 Paid -> CANCEL -> Free OSS cards inside the stack
+    cards_html: list[str] = []
+    bc_html: list[str] = [f'<span class="pr-bc" id="bc0">// 00 · stop paying for these</span>']
+    for i, c in enumerate(cards[:4]):
+        cs = c_starts[i]
+        bc_html.append(f'<span class="pr-bc" id="bc{i+1}">// 0{i+1} · {html.escape(c["paid"].lower())} → {html.escape(c["free"].lower())}</span>')
+        if i > 0:
+            js.append(f'tl.set("#bc{i}", {{opacity:0}}, {cs - 0.05:.3f});')
+        js.append(f'tl.set("#bc{i+1}", {{opacity:1}}, {cs - 0.04:.3f});')
+        cards_html.append(
+            f'<div class="pr-card" id="prc{i}">'
+            f'  <div class="prc-paid" id="prp{i}">'
+            f'    <div class="prc-l"><span class="paid-stamp" id="pst{i}">PAID</span><b>{html.escape(c["paid"])}</b></div>'
+            f'    <span class="prc-price">{html.escape(c["price"])}</span>'
+            f'    <div class="cancel-btn" id="cbtn{i}">CANCEL</div>'
+            f'  </div>'
+            f'  <div class="prc-free" id="prf{i}" style="border-left-color:{html.escape(c["color"])};">'
+            f'    <div class="prc-fl"><span class="free-badge" style="background:{html.escape(c["color"])};">FREE · OSS</span>'
+            f'    <b>{html.escape(c["free"])}</b><small>{html.escape(c["repo"])}</small></div>'
+            f'    <div class="prc-fr"><span class="star-pill">★ {html.escape(c["stars"])}</span><small>{html.escape(c["sub"])}</small></div>'
+            f'  </div>'
+            f'</div>'
+        )
+        y_off = i * 246
+        js += [
+            f'tl.fromTo("#prc{i}", {{x:-60, opacity:0, scale:.96}}, {{x:0, opacity:1, scale:1, duration:.26, ease:"power3.out", immediateRender:false}}, {cs - 0.04:.3f});',
+            f'tl.fromTo("#pst{i}", {{scale:2.1, opacity:0, rotation:-18}}, {{scale:1, opacity:1, rotation:-8, duration:.18, ease:"power4.out", immediateRender:false}}, {cs + 0.14:.3f});',
+            f'tl.fromTo("#pr-cursor", {{x:600, y:{y_off + 30}, opacity:0}}, {{x:812, y:{y_off + 108}, opacity:1, duration:.30, ease:"power2.out", immediateRender:false}}, {cs + 0.24:.3f});',
+            f'tl.to("#cbtn{i}", {{scale:.86, duration:.08, ease:"power2.in"}}, {cs + 0.54:.3f});',
+            f'tl.to("#prp{i}", {{opacity:0, y:-20, duration:.18, ease:"power2.in"}}, {cs + 0.62:.3f});',
+            f'tl.to("#pr-cursor", {{opacity:0, duration:.16}}, {cs + 0.68:.3f});',
+            f'tl.fromTo("#prf{i}", {{opacity:0, y:26, scale:.96}}, {{opacity:1, y:0, scale:1, duration:.28, ease:"back.out(1.7)", immediateRender:false}}, {cs + 0.66:.3f});',
+            f'tl.set("#step-n{i}", {{opacity:0}}, {cs + 0.65:.3f});',
+            f'tl.set("#step-n{i+1}", {{opacity:1}}, {cs + 0.66:.3f});',
+        ]
+
+    bc_html.append('<span class="pr-bc" id="bc5">// 05 · get all 4 links</span>')
+    js += [
+        f'tl.set("#bc4", {{opacity:0}}, {s_cta - 0.05:.3f});',
+        f'tl.set("#bc5", {{opacity:1}}, {s_cta - 0.04:.3f});',
+        f'tl.to("#pr-stack", {{scale:.92, opacity:0, filter:"blur(14px)", duration:.24, ease:"power3.in"}}, {s_cta - 0.24:.3f});',
+        f'tl.set("#pr-cta", {{opacity:1}}, {s_cta - 0.04:.3f});',
+        f'tl.fromTo("#flash", {{opacity:.42}}, {{opacity:0, duration:.20, ease:"power2.out", immediateRender:false}}, {s_cta:.3f});',
+        f'tl.fromTo("#pr-big", {{scale:1.9, opacity:0}}, {{scale:1, opacity:1, duration:.28, ease:"power4.out", immediateRender:false}}, {s_cta + 0.08:.3f});',
+        f'tl.fromTo("#pr-cta-btn", {{y:34, opacity:0, scale:.9}}, {{y:0, opacity:1, scale:1, duration:.34, ease:"back.out(1.9)", immediateRender:false}}, {s_cta + 0.36:.3f});',
+        f'tl.to("#pr-prog", {{scaleX:1, duration:{total_dur:.3f}, ease:"none"}}, 0);',
+    ]
+    n_grain = max(2, int(total_dur * 12))
+    js.append(f'tl.to("#grain", {{backgroundPosition:"240px 180px", duration:{total_dur:.3f}, ease:"steps({n_grain})"}}, 0);')
+
+    ghosts_html = "".join(
+        f'<div class="gh-chip"><b>{html.escape(c["paid"])}</b><span>{html.escape(c["price"])}</span></div>'
+        for c in cards[:4]
+    )
+
+    page = f"""<!doctype html>
+<html lang="en" data-resolution="portrait">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
+<title>{html.escape(spec["title"])}</title>
+<script src="a/gsap.min.js"></script>
+<style>
+@font-face {{ font-family: "Clash Display"; src: url("a/fonts/ClashDisplay-Variable.ttf") format("truetype"); font-weight: 200 700; }}
+@font-face {{ font-family: "Inter"; src: url("a/fonts/Inter-Variable.ttf") format("truetype"); font-weight: 300 900; }}
+@font-face {{ font-family: "JetBrains Mono"; src: url("a/fonts/JetBrainsMono-Variable.ttf") format("truetype"); font-weight: 300 800; }}
+@font-face {{ font-family: "Instrument Serif"; src: url("a/fonts/InstrumentSerif-Italic.ttf") format("truetype"); font-style: italic; font-weight: 400; }}
+* {{ margin:0; padding:0; box-sizing:border-box; }}
+html, body {{ width:1080px; height:1920px; overflow:hidden; background:#F3EDE2; }}
+#root {{ position:relative; width:1080px; height:1920px; overflow:hidden; background:#F3EDE2; color:#111318; font-family:"Inter", sans-serif; }}
+.pr-bg {{ position:absolute; inset:0; background:
+  radial-gradient(60% 40% at 15% 12%, rgba(245,158,11,.14), transparent 65%),
+  radial-gradient(55% 45% at 88% 82%, rgba(16,185,129,.12), transparent 68%),
+  linear-gradient(180deg, #F8F3EA 0%, #ECE4D6 100%); }}
+.pr-grid {{ position:absolute; inset:0; background-image:
+  linear-gradient(rgba(17,19,24,.055) 1px, transparent 1px),
+  linear-gradient(90deg, rgba(17,19,24,.055) 1px, transparent 1px);
+  background-size:48px 48px; }}
+.grain {{ position:absolute; inset:-60px; opacity:.055; pointer-events:none; mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); }}
+
+.pr-hdr {{ position:absolute; top:86px; left:60px; right:60px; display:flex; justify-content:space-between; align-items:center;
+  padding-bottom:16px; border-bottom:2.5px solid #111318; font:700 20px/1 "JetBrains Mono", monospace; }}
+.bc-wrap {{ position:relative; height:24px; width:640px; }}
+.pr-bc {{ position:absolute; left:0; top:0; color:#374151; letter-spacing:.04em; white-space:nowrap; opacity:0; }}
+#bc0 {{ opacity:1; }}
+.hdr-right {{ display:flex; align-items:center; gap:14px; }}
+.step-box {{ position:relative; width:108px; height:28px; text-align:right; color:#111318; }}
+.st-n {{ position:absolute; right:0; top:0; opacity:0; }}
+#step-n0 {{ opacity:1; }}
+.stars-pill {{ padding:7px 14px; border-radius:6px; background:#111318; color:#FFE14D; font:700 17px/1 "JetBrains Mono", monospace; }}
+
+.pr-hook {{ position:absolute; left:60px; right:60px; top:220px; bottom:470px; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; gap:34px; }}
+.pr-tape {{ padding:14px 34px; background:#E6D8B8; border:3px solid #111318; box-shadow:8px 8px 0 #111318;
+  font:800 26px/1 "JetBrains Mono", monospace; letter-spacing:.14em; color:#111318; }}
+.pr-hl {{ font:700 90px/1.00 "Clash Display", sans-serif; letter-spacing:-.02em; word-spacing:.06em; color:#111318; max-width:920px; }}
+.pr-sub {{ font:italic 400 44px/1.15 "Instrument Serif", serif; color:#374151; max-width:820px; }}
+.pr-ghosts {{ margin-top:16px; width:900px; display:grid; grid-template-columns:1fr 1fr; gap:20px; }}
+.gh-chip {{ padding:24px 28px; background:#FFFDF9; border:3px solid #111318; border-radius:16px; box-shadow:8px 8px 0 #111318;
+  display:flex; justify-content:space-between; align-items:center; }}
+.gh-chip b {{ font:700 32px/1 "Clash Display", sans-serif; }}
+.gh-chip span {{ font:700 22px/1 "JetBrains Mono", monospace; color:#DC2626; }}
+
+.pr-stack {{ position:absolute; left:60px; right:60px; top:200px; height:1020px; }}
+.pr-card {{ position:relative; width:960px; height:216px; margin-bottom:30px; opacity:0; }}
+.prc-paid, .prc-free {{ position:absolute; inset:0; border-radius:20px; border:3.5px solid #111318; background:#FFFDF9;
+  box-shadow:10px 10px 0 #111318; padding:28px 34px; display:flex; align-items:center; justify-content:space-between; }}
+.prc-l {{ display:flex; align-items:center; gap:22px; }}
+.paid-stamp {{ padding:9px 16px; border:4px solid #DC2626; color:#DC2626; font:800 22px/1 "JetBrains Mono", monospace; border-radius:6px; opacity:0; }}
+.prc-l b {{ font:700 46px/1 "Clash Display", sans-serif; color:#111318; }}
+.prc-price {{ font:700 30px/1 "JetBrains Mono", monospace; color:#DC2626; text-decoration:line-through; }}
+.cancel-btn {{ padding:14px 26px; border-radius:12px; background:#DC2626; color:#FFFFFF; border:3px solid #111318;
+  font:800 22px/1 "JetBrains Mono", monospace; letter-spacing:.08em; }}
+.prc-free {{ opacity:0; border-left-width:14px; background:#FFFFFF; }}
+.prc-fl b {{ display:block; font:700 42px/1.05 "Clash Display", sans-serif; color:#111318; margin-top:8px; }}
+.prc-fl small {{ display:block; font:600 18px/1.2 "JetBrains Mono", monospace; color:#4B5563; margin-top:6px; }}
+.free-badge {{ display:inline-block; padding:6px 14px; border-radius:6px; color:#FFFFFF; font:800 16px/1 "JetBrains Mono", monospace; letter-spacing:.10em; }}
+.prc-fr {{ text-align:right; }}
+.star-pill {{ display:inline-block; padding:10px 18px; border-radius:999px; background:#111318; color:#FFE14D; font:800 24px/1 "JetBrains Mono", monospace; }}
+.prc-fr small {{ display:block; margin-top:10px; font:600 20px/1.2 "Inter", sans-serif; color:#374151; max-width:290px; }}
+#pr-cursor {{ position:absolute; left:0; top:0; width:46px; height:46px; z-index:30; opacity:0; pointer-events:none; filter:drop-shadow(0 6px 10px rgba(0,0,0,.35)); }}
+
+.pr-cta {{ position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; padding-bottom:140px; text-align:center; gap:26px; opacity:0; }}
+.pr-old {{ font:700 42px/1 "JetBrains Mono", monospace; color:#DC2626; text-decoration:line-through; }}
+.pr-big {{ font:700 148px/0.92 "Clash Display", sans-serif; color:#111318; text-shadow:10px 10px 0 #FFE14D; }}
+.pr-cta-sub {{ font:600 32px/1.25 "Inter", sans-serif; color:#374151; max-width:820px; }}
+.pr-cta-btn {{ margin-top:16px; padding:26px 54px; border-radius:999px; background:#111318; color:#FFE14D; border:4px solid #111318;
+  font:800 40px/1 "JetBrains Mono", monospace; letter-spacing:.08em; box-shadow:0 14px 0 #10B981; }}
+
+.pr-prog-track {{ position:absolute; left:60px; right:60px; bottom:438px; height:6px; border-radius:999px; background:rgba(17,19,24,.14); overflow:hidden; }}
+#pr-prog {{ width:100%; height:100%; background:#111318; transform-origin:0 50%; transform:scaleX(0); }}
+.cap-zone {{ position:absolute; left:54px; right:54px; bottom:240px; height:172px; display:flex; align-items:center; justify-content:center; }}
+.cap-pill {{ position:absolute; max-width:960px; padding:18px 34px; border-radius:18px; background:#111318; border:3px solid #111318;
+  text-align:center; font:700 42px/1.22 "Inter", sans-serif; color:#E5E7EB; box-shadow:8px 8px 0 rgba(16,185,129,.85); }}
+.cw {{ display:inline-block; margin:0 6px; }} .cw.emph-r {{ color:#FFE14D; font-weight:800; }}
+.foot {{ position:absolute; bottom:158px; left:60px; right:60px; text-align:center; font:700 18px/1 "JetBrains Mono", monospace; letter-spacing:.14em; color:#6B7280; }}
+.flash {{ position:absolute; inset:0; background:#FFFFFF; opacity:0; pointer-events:none; z-index:40; }}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="{total_dur:.3f}" data-width="1080" data-height="1920">
+  <div class="pr-bg"></div><div class="pr-grid"></div>
+  <div class="pr-hdr">
+    <div class="bc-wrap">{"".join(bc_html)}</div>
+    <div class="hdr-right">
+      <div class="step-box"><span class="st-n" id="step-n0">0/4</span><span class="st-n" id="step-n1">1/4</span><span class="st-n" id="step-n2">2/4</span><span class="st-n" id="step-n3">3/4</span><span class="st-n" id="step-n4">4/4</span></div>
+      <span class="stars-pill">{html.escape(total_stars)}</span>
+    </div>
+  </div>
+  <div class="pr-hook" id="pr-hook">
+    <div class="pr-tape" id="pr-tape">STOP PAYING FOR THESE</div>
+    <div class="pr-hl" id="pr-hl">{html.escape(headline)}</div>
+    <div class="pr-sub">{html.escape(subhead)}</div>
+    <div class="pr-ghosts" id="pr-ghosts">{ghosts_html}</div>
+  </div>
+  <div class="pr-stack" id="pr-stack">
+    {"".join(cards_html)}
+    <svg id="pr-cursor" viewBox="0 0 36 36"><path d="M7 4 L30 16 L18 19 L14 31 Z" fill="#111318" stroke="#FFFFFF" stroke-width="2.5" stroke-linejoin="round"/></svg>
+  </div>
+  <div class="pr-cta" id="pr-cta">
+    <div class="pr-old">{html.escape(rd.get("old_total", "$317 / MONTH"))}</div>
+    <div class="pr-big" id="pr-big">$0 OSS</div>
+    <div class="pr-cta-sub">{html.escape(rd.get("cta_sub", "All 4 open-source GitHub links in one reply."))}</div>
+    <div class="pr-cta-btn" id="pr-cta-btn">COMMENT “{html.escape(cta_kw)}”</div>
+  </div>
+  <div class="pr-prog-track"><div id="pr-prog"></div></div>
+  <div class="cap-zone">{caps_html}</div>
+  <div class="foot">OPEN-REELS-ENGINE · PAPER ROUNDUP · 30 FPS</div>
+  <div class="grain" id="grain"></div>
+  <div class="flash" id="flash"></div>
+  <audio id="mix" src="mix.wav" data-start="0" data-duration="{total_dur:.3f}" data-volume="1"></audio>
+</div>
+<script>
+const tl = gsap.timeline({{ paused: true }});
+{chr(10).join(js)}
+window.__timelines = window.__timelines || {{}};
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>
+"""
+    (comp_dir / "index.html").write_text(page, encoding="utf-8")
+    (comp_dir / "hyperframes.json").write_text(
+        json.dumps({"name": spec["id"], "hyperframes": HYPERFRAMES_VERSION}, indent=2), encoding="utf-8"
+    )
+    return total_dur
+
+
 def make_qa_strip(mp4_path: Path, out_jpg: Path, duration: float) -> None:
     times = [duration * p for p in (0.08, 0.25, 0.44, 0.62, 0.80, 0.93)]
     tmp_dir = out_jpg.parent / "_qa_frames"
@@ -1772,6 +2009,8 @@ def render_entry(
         total_dur = build_versus_html(spec, metas, comp_dir)
     elif fmt == "obsidian_stage":
         total_dur = build_obsidian_stage_html(spec, metas, comp_dir)
+    elif fmt == "paper_roundup":
+        total_dur = build_paper_roundup_html(spec, metas, comp_dir)
     else:
         raise SystemExit(f"Unsupported format: {fmt}")
 

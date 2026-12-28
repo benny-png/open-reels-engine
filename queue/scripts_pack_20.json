@@ -3481,5 +3481,746 @@
         ]
       }
     ]
+  },
+  {
+    "id": "roundup_01_4_paid_saas_killed",
+    "status": "pending",
+    "format": "paper_roundup",
+    "niche": "ai_tools",
+    "title": "Cancel These 4 Paid AI Video Apps \u2014 All Free on GitHub",
+    "topic": "PAID -> FREE OSS",
+    "cta_keyword": "STACK4",
+    "voice": "en-US-BrianMultilingualNeural",
+    "rate": "+12%",
+    "caption_lines": [
+      "Stop paying $317/mo for AI video & voice SaaS. Cancel these 4 and switch to free open-source GitHub repos:",
+      "1. Higgsfield -> neuregex/freefield (MIT, 2.5K\u2605)",
+      "2. ElevenLabs -> debpalash/VoiceStudio (AGPL-3.0, 137K\u2605)",
+      "3. InVideo -> harry0703/MoneyPrinterTurbo (MIT, 151K\u2605)",
+      "4. Opus Clip -> FujiwaraChoki/supoclip (4.7K\u2605)",
+      "",
+      "Comment STACK4 for all 4 links + our open-reels-engine repo!"
+    ],
+    "roundup_data": {
+      "headline": "Cancel These 4 Paid Apps",
+      "subhead": "295K+ combined GitHub stars replacing $317/mo.",
+      "total_stars": "295K+ \u2605",
+      "old_total": "$317 / MONTH",
+      "cta_sub": "All 4 GitHub links + setup notes in one reply.",
+      "cards": [
+        {
+          "paid": "Higgsfield",
+          "price": "$129/mo",
+          "free": "Freefield",
+          "repo": "neuregex/freefield",
+          "stars": "2.5k",
+          "sub": "120 ComfyUI apps",
+          "color": "#10B981"
+        },
+        {
+          "paid": "ElevenLabs",
+          "price": "$99/mo",
+          "free": "VoiceStudio",
+          "repo": "debpalash/VoiceStudio",
+          "stars": "137k",
+          "sub": "646-lang local dubbing",
+          "color": "#3B82F6"
+        },
+        {
+          "paid": "InVideo",
+          "price": "$60/mo",
+          "free": "MoneyPrinterTurbo",
+          "repo": "harry0703/MoneyPrinterTurbo",
+          "stars": "151k",
+          "sub": "1 keyword -> Short",
+          "color": "#A855F7"
+        },
+        {
+          "paid": "Opus Clip",
+          "price": "$29/mo",
+          "free": "SupoClip",
+          "repo": "FujiwaraChoki/supoclip",
+          "stars": "4.7k",
+          "sub": "Long VOD -> Shorts",
+          "color": "#F59E0B"
+        }
+      ]
+    },
+    "beats": [
+      {
+        "id": "hook",
+        "voiceover": "Stop paying three hundred seventeen dollars monthly for four apps GitHub replaced free.",
+        "emphasis": [
+          "stop",
+          "free",
+          "four"
+        ]
+      },
+      {
+        "id": "c1",
+        "voiceover": "Cancel Higgsfield. Freefield gives you one hundred twenty open ComfyUI apps.",
+        "emphasis": [
+          "higgsfield",
+          "freefield"
+        ]
+      },
+      {
+        "id": "c2",
+        "voiceover": "Cancel ElevenLabs. VoiceStudio clones voices locally across six hundred languages.",
+        "emphasis": [
+          "elevenlabs",
+          "voicestudio"
+        ]
+      },
+      {
+        "id": "c3",
+        "voiceover": "Cancel InVideo. MoneyPrinterTurbo turns one topic into a finished Short.",
+        "emphasis": [
+          "invideo",
+          "moneyprinterturbo"
+        ]
+      },
+      {
+        "id": "c4",
+        "voiceover": "Cancel Opus Clip. SupoClip cuts long videos into Shorts with zero watermark.",
+        "emphasis": [
+          "supoclip",
+          "zero"
+        ]
+      },
+      {
+        "id": "cta",
+        "voiceover": "Comment STACK4 and grab all four GitHub repos.",
+        "emphasis": [
+          "stack4",
+          "github"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "roundup_02_4_free_dev_superpowers",
+    "status": "pending",
+    "format": "paper_roundup",
+    "niche": "ai_coding",
+    "title": "Cancel $200/mo Dev Subscriptions With These 4 GitHub Repos",
+    "topic": "DEV OSS \u00b7 $0 STACK",
+    "cta_keyword": "DEVKIT",
+    "voice": "en-US-BrianMultilingualNeural",
+    "rate": "+12%",
+    "caption_lines": [
+      "4 verified open-source repos replacing paid coding, API, browser, and Stream Deck tools:",
+      "1. OpenCode (anomalyco/opencode, MIT, 237K\u2605)",
+      "2. FreeLLMAPI (tashfeenahmed/freellmapi, MIT, 70K\u2605)",
+      "3. Obscura (h4ckf0r0day/obscura, Apache-2.0, 46K\u2605)",
+      "4. PhoneBox (ersinkoc/phonebox, MIT, 20.6K\u2605)",
+      "",
+      "Comment DEVKIT for the full GitHub list!"
+    ],
+    "roundup_data": {
+      "headline": "4 Free Dev Superpowers",
+      "subhead": "373K+ GitHub stars replacing paid coding & desk gear.",
+      "total_stars": "373K+ \u2605",
+      "old_total": "$240 / MONTH",
+      "cta_sub": "OpenCode + FreeLLMAPI + Obscura + PhoneBox.",
+      "cards": [
+        {
+          "paid": "Claude Pro",
+          "price": "$20/mo",
+          "free": "OpenCode",
+          "repo": "anomalyco/opencode",
+          "stars": "237k",
+          "sub": "200+ model CLI agent",
+          "color": "#10B981"
+        },
+        {
+          "paid": "API Bills",
+          "price": "$80/mo",
+          "free": "FreeLLMAPI",
+          "repo": "tashfeenahmed/freellmapi",
+          "stars": "70k",
+          "sub": "87 free tiers, 1 key",
+          "color": "#3B82F6"
+        },
+        {
+          "paid": "Headless Chrome",
+          "price": "500ms",
+          "free": "Obscura",
+          "repo": "h4ckf0r0day/obscura",
+          "stars": "46k",
+          "sub": "51ms Rust/V8 MCP browser",
+          "color": "#A855F7"
+        },
+        {
+          "paid": "Stream Deck",
+          "price": "$150",
+          "free": "PhoneBox",
+          "repo": "ersinkoc/phonebox",
+          "stars": "20.6k",
+          "sub": "Old Android -> macro deck",
+          "color": "#F59E0B"
+        }
+      ]
+    },
+    "beats": [
+      {
+        "id": "hook",
+        "voiceover": "Stop buying paid dev subscriptions before checking these four free GitHub tools.",
+        "emphasis": [
+          "stop",
+          "four",
+          "free"
+        ]
+      },
+      {
+        "id": "c1",
+        "voiceover": "Swap paid coding CLIs for OpenCode. Two hundred model providers inside one terminal.",
+        "emphasis": [
+          "opencode",
+          "two"
+        ]
+      },
+      {
+        "id": "c2",
+        "voiceover": "Cut API bills with FreeLLMAPI. Eighty-seven free tiers behind one Docker key.",
+        "emphasis": [
+          "freellmapi",
+          "one"
+        ]
+      },
+      {
+        "id": "c3",
+        "voiceover": "Replace heavy Chrome with Obscura. Loads agent pages in fifty-one milliseconds.",
+        "emphasis": [
+          "obscura",
+          "fifty-one"
+        ]
+      },
+      {
+        "id": "c4",
+        "voiceover": "Skip Stream Deck. PhoneBox turns an old Android into your coding approval deck.",
+        "emphasis": [
+          "phonebox",
+          "android"
+        ]
+      },
+      {
+        "id": "cta",
+        "voiceover": "Comment DEVKIT and I will reply with all four repos.",
+        "emphasis": [
+          "devkit",
+          "repos"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "obsidian_07_cinematic_skill_docs",
+    "status": "pending",
+    "format": "obsidian_stage",
+    "niche": "ai_video",
+    "title": "Build Faceless Documentary Shorts Free With Cinematic Skill",
+    "topic": "CINEMATIC SKILL \u00b7 MIT",
+    "cta_keyword": "FILM",
+    "voice": "en-US-BrianMultilingualNeural",
+    "rate": "+12%",
+    "accent": "#3B82F6",
+    "accent2": "#F59E0B",
+    "caption_lines": [
+      "One free MIT skill builds full archival documentary Shorts \u2014 script, Wikimedia Commons photos, maps, stamps & single smooth camera move.",
+      "",
+      "Repo: Moh4696/cinematic-skill (2.4K\u2605, MIT).",
+      "Comment FILM for the repo + our open-reels-engine link!"
+    ],
+    "obs_data": {
+      "hook_eyebrow": "Hours of keyframes vs one skill",
+      "tile_l": {
+        "glyph": "NLE",
+        "label": "8 HOURS",
+        "color": "#EF4444"
+      },
+      "tile_r": {
+        "glyph": "DOC",
+        "label": "1 SKILL",
+        "color": "#3B82F6"
+      },
+      "angled_card": {
+        "kicker": "DOCUMENTARY EDITOR VS MIT SKILL",
+        "title": "Moh4696/cinematic-skill",
+        "old_price": "$400/vid",
+        "new_price": "$0",
+        "meta": "MIT \u00b7 2.4K STARS \u00b7 PUBLIC DOMAIN PHOTOS",
+        "rows": [
+          [
+            "Archive Photos",
+            "WIKIMEDIA"
+          ],
+          [
+            "Beat Timing",
+            "MAKE_BEATS.PY"
+          ],
+          [
+            "Camera Move",
+            "SINGLE PAN"
+          ]
+        ]
+      },
+      "hero_tile": {
+        "glyph": "DOC",
+        "name": "Cinematic Skill",
+        "sub": "SCRIPT -> ARCHIVE -> FILM",
+        "badge_l": "FREE MEDIA",
+        "badge_r": "MIT LICENSE"
+      },
+      "dock_mode": "cable",
+      "cable_l": [
+        "TXT",
+        "1 TOPIC",
+        "#3B82F6"
+      ],
+      "cable_r": [
+        "MP4",
+        "DOCUMENTARY",
+        "#F59E0B"
+      ],
+      "prompt_text": "Make a 60s documentary with archive photos and maps",
+      "prompt_badge": "0 CREDITS | ARCHIVAL",
+      "gallery": [
+        [
+          "01",
+          "FACTS",
+          "Script JSON",
+          "#3B82F6"
+        ],
+        [
+          "02",
+          "ARCH",
+          "Public Domain",
+          "#F59E0B"
+        ],
+        [
+          "03",
+          "VO",
+          "Beat Audio",
+          "#10B981"
+        ],
+        [
+          "04",
+          "MAP",
+          "Pin Drop",
+          "#A855F7"
+        ],
+        [
+          "05",
+          "CAM",
+          "One Move",
+          "#06B6D4"
+        ],
+        [
+          "06",
+          "OUT",
+          "1080p MP4",
+          "#EF4444"
+        ]
+      ],
+      "ig_handle": "your_handle",
+      "dm_title": "Cinematic Skill Repo",
+      "dm_sub": "Free MIT documentary pipeline.",
+      "dm_link": "github.com/benny-png/open-reels-engine"
+    },
+    "beats": [
+      {
+        "id": "hook",
+        "voiceover": "Stop editing documentary videos by hand when one free MIT skill builds them.",
+        "emphasis": [
+          "stop",
+          "free"
+        ]
+      },
+      {
+        "id": "card",
+        "voiceover": "Freelance Vox-style shorts cost four hundred bucks each. This runs locally free.",
+        "emphasis": [
+          "four",
+          "free"
+        ]
+      },
+      {
+        "id": "hero",
+        "voiceover": "It writes your beat sheet, then pulls free archive photos from Wikimedia Commons.",
+        "emphasis": [
+          "wikimedia",
+          "beat"
+        ]
+      },
+      {
+        "id": "cable",
+        "voiceover": "Syncs maps, stamps, and numbers straight to one smooth camera pan.",
+        "emphasis": [
+          "maps",
+          "camera"
+        ]
+      },
+      {
+        "id": "grid",
+        "voiceover": "Add music and captions, export cleanly for YouTube Shorts or Reels.",
+        "emphasis": [
+          "export",
+          "shorts"
+        ]
+      },
+      {
+        "id": "cta",
+        "voiceover": "Comment FILM for the GitHub repo right now.",
+        "emphasis": [
+          "film",
+          "github"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "obsidian_08_voicestudio_free_11labs",
+    "status": "pending",
+    "format": "obsidian_stage",
+    "niche": "ai_tools",
+    "title": "VoiceStudio (137K Stars) Kills ElevenLabs \u2014 Free Local Dubbing",
+    "topic": "VOICESTUDIO \u00b7 137K \u2605",
+    "cta_keyword": "VOICE",
+    "voice": "en-US-BrianMultilingualNeural",
+    "rate": "+12%",
+    "accent": "#10B981",
+    "accent2": "#3B82F6",
+    "caption_lines": [
+      "ElevenLabs charges per character. debpalash/VoiceStudio (137K\u2605, AGPL-3.0) runs local voice cloning, 646-language dubbing, and includes an MCP connector.",
+      "",
+      "Comment VOICE for the repo link + our free Shorts stack!"
+    ],
+    "obs_data": {
+      "hook_eyebrow": "Paid credits vs 137K-star repo",
+      "tile_l": {
+        "glyph": "11L",
+        "label": "$99 / MO",
+        "color": "#EF4444"
+      },
+      "tile_r": {
+        "glyph": "VS",
+        "label": "LOCAL",
+        "color": "#10B981"
+      },
+      "angled_card": {
+        "kicker": "ELEVENLABS VS OPEN SOURCE",
+        "title": "debpalash/VoiceStudio",
+        "old_price": "$99/mo",
+        "new_price": "$0",
+        "meta": "AGPL-3.0 \u00b7 137K STARS \u00b7 MCP READY",
+        "rows": [
+          [
+            "Voice Cloning",
+            "LOCAL"
+          ],
+          [
+            "Video Dubbing",
+            "646 LANGS"
+          ],
+          [
+            "Credit Meter",
+            "NONE"
+          ]
+        ]
+      },
+      "hero_tile": {
+        "glyph": "VS",
+        "name": "VoiceStudio",
+        "sub": "CLONE \u00b7 DUB \u00b7 646 LANGUAGES",
+        "badge_l": "MCP SERVER",
+        "badge_r": "ZERO CLOUD"
+      },
+      "dock_mode": "dock",
+      "dock_items": [
+        [
+          "01",
+          "CLONE",
+          "Few-second ref",
+          "#10B981"
+        ],
+        [
+          "02",
+          "DUB",
+          "646 languages",
+          "#3B82F6"
+        ],
+        [
+          "03",
+          "DESIGN",
+          "Text to voice",
+          "#A855F7"
+        ],
+        [
+          "04",
+          "MCP",
+          "Agent plugin",
+          "#F59E0B"
+        ]
+      ],
+      "prompt_text": "voicestudio dub reel.mp4 --lang sw,es,fr --local",
+      "prompt_badge": "0 CREDITS | LOCAL",
+      "gallery": [
+        [
+          "01",
+          "REF",
+          "5s Sample",
+          "#10B981"
+        ],
+        [
+          "02",
+          "DUB",
+          "646 Langs",
+          "#3B82F6"
+        ],
+        [
+          "03",
+          "TONE",
+          "Emotion",
+          "#A855F7"
+        ],
+        [
+          "04",
+          "PRIV",
+          "Offline",
+          "#F59E0B"
+        ],
+        [
+          "05",
+          "MCP",
+          "Auto Tool",
+          "#06B6D4"
+        ],
+        [
+          "06",
+          "BILL",
+          "$0 Local",
+          "#EF4444"
+        ]
+      ],
+      "ig_handle": "your_handle",
+      "dm_title": "VoiceStudio (137K\u2605)",
+      "dm_sub": "Free cloning + dubbing + MCP link.",
+      "dm_link": "github.com/benny-png/open-reels-engine"
+    },
+    "beats": [
+      {
+        "id": "hook",
+        "voiceover": "ElevenLabs charges ninety-nine dollars monthly. VoiceStudio hit one hundred thirty-seven thousand stars free.",
+        "emphasis": [
+          "voicestudio",
+          "free"
+        ]
+      },
+      {
+        "id": "card",
+        "voiceover": "Zero character caps, zero cloud bills. It runs straight on your machine.",
+        "emphasis": [
+          "zero",
+          "machine"
+        ]
+      },
+      {
+        "id": "hero",
+        "voiceover": "Clone a voice from seconds of audio and design custom speakers from text.",
+        "emphasis": [
+          "clone",
+          "text"
+        ]
+      },
+      {
+        "id": "dock",
+        "voiceover": "Dub videos across six hundred forty-six languages and wire it over MCP.",
+        "emphasis": [
+          "mcp",
+          "languages"
+        ]
+      },
+      {
+        "id": "grid",
+        "voiceover": "Pair it with Edge-TTS or Kokoro when you just need fast CPU narration.",
+        "emphasis": [
+          "kokoro",
+          "fast"
+        ]
+      },
+      {
+        "id": "cta",
+        "voiceover": "Comment VOICE and I will drop the GitHub link.",
+        "emphasis": [
+          "voice",
+          "github"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "obsidian_09_freellmapi_10b_tokens",
+    "status": "pending",
+    "format": "obsidian_stage",
+    "niche": "ai_coding",
+    "title": "87 Free AI API Tiers Behind 1 Key \u2014 FreeLLMAPI (70K Stars)",
+    "topic": "FREELLMAPI \u00b7 70K \u2605",
+    "cta_keyword": "FREEAPI",
+    "voice": "en-US-BrianMultilingualNeural",
+    "rate": "+12%",
+    "accent": "#06B6D4",
+    "accent2": "#10B981",
+    "caption_lines": [
+      "Stop juggling 10 API bills and rate limits. tashfeenahmed/freellmapi (MIT, 70K\u2605) runs in Docker and pools free tiers across 87 providers with auto-failover.",
+      "",
+      "Comment FREEAPI for the repo + setup guide!"
+    ],
+    "obs_data": {
+      "hook_eyebrow": "Rate limits vs 1 Docker gateway",
+      "tile_l": {
+        "glyph": "429",
+        "label": "QUOTA HIT",
+        "color": "#EF4444"
+      },
+      "tile_r": {
+        "glyph": "87",
+        "label": "FREE APIs",
+        "color": "#06B6D4"
+      },
+      "angled_card": {
+        "kicker": "87 FREE TIERS -> ONE KEY",
+        "title": "tashfeenahmed/freellmapi",
+        "old_price": "$120/mo",
+        "new_price": "$0",
+        "meta": "MIT \u00b7 70K STARS \u00b7 DOCKER COMPOSE",
+        "rows": [
+          [
+            "Providers Pooled",
+            "87 FREE TIERS"
+          ],
+          [
+            "Auto-Failover",
+            "BUILT-IN"
+          ],
+          [
+            "Monthly Headroom",
+            "OPEN POOL"
+          ]
+        ]
+      },
+      "hero_tile": {
+        "glyph": "87",
+        "name": "FreeLLMAPI",
+        "sub": "ONE KEY \u00b7 AUTO FAILOVER",
+        "badge_l": "DOCKER READY",
+        "badge_r": "MIT LICENSE"
+      },
+      "dock_mode": "cable",
+      "cable_l": [
+        "KEY",
+        "1 ENDPOINT",
+        "#06B6D4"
+      ],
+      "cable_r": [
+        "87",
+        "FREE TIERS",
+        "#10B981"
+      ],
+      "prompt_text": "docker compose up -d # pools 87 free API tiers",
+      "prompt_badge": "AUTO FAILOVER | MIT",
+      "gallery": [
+        [
+          "01",
+          "KEY",
+          "1 Endpoint",
+          "#06B6D4"
+        ],
+        [
+          "02",
+          "POOL",
+          "87 Tiers",
+          "#10B981"
+        ],
+        [
+          "03",
+          "SWAP",
+          "Failover",
+          "#3B82F6"
+        ],
+        [
+          "04",
+          "GEM",
+          "Gemini Free",
+          "#F59E0B"
+        ],
+        [
+          "05",
+          "GRQ",
+          "Groq Fast",
+          "#A855F7"
+        ],
+        [
+          "06",
+          "OSS",
+          "MIT License",
+          "#EF4444"
+        ]
+      ],
+      "ig_handle": "your_handle",
+      "dm_title": "FreeLLMAPI (70K\u2605)",
+      "dm_sub": "Docker gateway + free tier list.",
+      "dm_link": "github.com/benny-png/open-reels-engine"
+    },
+    "beats": [
+      {
+        "id": "hook",
+        "voiceover": "Stop hitting rate limits when FreeLLMAPI pools eighty-seven free tiers behind one key.",
+        "emphasis": [
+          "stop",
+          "eighty-seven"
+        ]
+      },
+      {
+        "id": "card",
+        "voiceover": "Seventy thousand GitHub stars, MIT licensed, and runs inside Docker Compose free.",
+        "emphasis": [
+          "seventy",
+          "free"
+        ]
+      },
+      {
+        "id": "hero",
+        "voiceover": "Mix Gemini, Groq, Mistral, Hugging Face, and Nvidia behind a single endpoint.",
+        "emphasis": [
+          "gemini",
+          "groq"
+        ]
+      },
+      {
+        "id": "cable",
+        "voiceover": "When one free quota drains, it flips automatically to the next healthy provider.",
+        "emphasis": [
+          "automatically",
+          "healthy"
+        ]
+      },
+      {
+        "id": "grid",
+        "voiceover": "Ideal for background bots, scrapers, and script generators that run twenty-four seven.",
+        "emphasis": [
+          "bots",
+          "twenty-four"
+        ]
+      },
+      {
+        "id": "cta",
+        "voiceover": "Comment FREEAPI and get the GitHub link.",
+        "emphasis": [
+          "freeapi",
+          "github"
+        ]
+      }
+    ]
   }
 ]
