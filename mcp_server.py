@@ -194,13 +194,13 @@ TOOLS: list[dict[str, Any]] = [
     },
     {
         "name": "add_script",
-        "description": "Append a new pending Reels script to queue/scripts_pack_20.json (vox_editorial, chat_drama, versus_debate, obsidian_stage, paper_roundup, or story_explainer). The 24/7 factory will render and schedule it automatically.",
+        "description": "Append a new pending Reels script to queue/scripts_pack_20.json (vox_editorial, chat_drama, versus_debate, obsidian_stage, paper_roundup, story_explainer, animal_3d_build, or ps2_cutscene_3d). The 24/7 factory will render and schedule it automatically.",
         "inputSchema": {
             "type": "object",
             "required": ["id", "format", "title", "topic", "cta_keyword", "beats", "caption_lines"],
             "properties": {
                 "id": {"type": "string", "description": "Unique slug ID, e.g. trend_mobile_01_topic"},
-                "format": {"type": "string", "enum": ["vox_editorial", "chat_drama", "versus_debate", "obsidian_stage", "paper_roundup", "story_explainer"]},
+                "format": {"type": "string", "enum": ["vox_editorial", "chat_drama", "versus_debate", "obsidian_stage", "paper_roundup", "story_explainer", "animal_3d_build", "ps2_cutscene_3d"]},
                 "niche": {"type": "string", "default": "trending"},
                 "title": {"type": "string", "maxLength": 90},
                 "topic": {"type": "string"},
@@ -374,8 +374,8 @@ def tool_add_script(args: dict[str, Any]) -> dict[str, Any]:
     title = str(args.get("title", "")).strip()
     if not sid or not all(c.isalnum() or c in "_-" for c in sid):
         raise ValueError("id must be non-empty alphanumeric/underscore/hyphen.")
-    if fmt not in ("vox_editorial", "chat_drama", "versus_debate", "obsidian_stage", "paper_roundup", "story_explainer"):
-        raise ValueError("format must be vox_editorial, chat_drama, versus_debate, obsidian_stage, paper_roundup, or story_explainer.")
+    if fmt not in ("vox_editorial", "chat_drama", "versus_debate", "obsidian_stage", "paper_roundup", "story_explainer", "animal_3d_build", "ps2_cutscene_3d"):
+        raise ValueError("format must be vox_editorial, chat_drama, versus_debate, obsidian_stage, paper_roundup, story_explainer, animal_3d_build, or ps2_cutscene_3d.")
     if not title or len(title) > 90:
         raise ValueError("title must be 1..90 chars.")
     beats = args.get("beats") or []
@@ -399,7 +399,11 @@ def tool_add_script(args: dict[str, Any]) -> dict[str, Any]:
             "title": title,
             "topic": str(args.get("topic") or "TRENDING · 2026"),
             "cta_keyword": str(args.get("cta_keyword") or "MORE").upper(),
-            "voice": "storyteller" if fmt == "story_explainer" else "en-US-BrianMultilingualNeural",
+            "voice": (
+                "am_puck" if fmt == "ps2_cutscene_3d"
+                else "am_michael" if fmt in ("animal_3d_build", "story_explainer")
+                else "en-US-BrianMultilingualNeural"
+            ),
             "rate": "+8%",
             "tts_engine": str(args.get("tts_engine") or "auto"),
             "caption_lines": list(args.get("caption_lines") or [title]),

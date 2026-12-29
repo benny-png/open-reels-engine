@@ -2,9 +2,14 @@
 
 An open-source, **$0/month** autonomous short-form video engine for **YouTube Shorts, Instagram Reels, and TikTok**.
 
-Built with **Headless Chromium + GSAP** (via [HyperFrames](https://hyperframes.dev) `0.8.127`), **Edge-TTS** word-boundary captions, **FFmpeg** two-pass `-14 LUFS` audio mastering, multi-source trend scouting (**`yt-dlp` + Google Trends RSS + TikTok Creative Center JSON import**), and self-hosted **Postiz** scheduling — plus an optional quota-aware **Antigravity CLI (`agy`)** refill loop you can steer straight from your phone.
+Built with a **hybrid 3D WebGL2 + 2D HyperFrames studio engine**:
+- **Hardware-GPU Three.js WebGL2 (`render_webgl.mjs`)** — Zero-dep Node 22 CDP renderer piping frames directly to FFmpeg (~165 ms/frame on Quadro P1000, auto SwiftShader fallback) for real sculpted CC0 3D animals (`engine_3d_animal.py`), "2D-in-3D" painted cartoon storytelling with world-only ink outlines (`engine_3d_cartoon.py`), and retro PS1/PS2 dithered cutscenes (`engine_3d_ps2.py`).
+- **Headless Chromium + GSAP 2D Studio (`render_trending.py`)** — Magazine-grade `1080×1920 @ 30 fps` editorial collages, versus arenas, titanium iPhone chat dramas, obsidian stages, and paper roundups via [HyperFrames](https://hyperframes.dev) `0.8.127`.
+- **Kokoro-ONNX + Edge-TTS** — Expressive local neural voices (`RTF = 0.91` on CPU) with `faster-whisper` word alignment and Edge-TTS fallback, mastered via **FFmpeg** two-pass `-14 LUFS` audio.
+- **Free CC0 Asset Scout (`fetch_assets.py`)** — Searches & downloads CC0 GLBs, HDRIs, PBR textures, NASA public-domain media, and Wikimedia assets (`playbooks/free_ready_assets_catalog.md`) so you reuse ready-made assets instead of modeling from scratch.
+- **4×/Day Bandit Scheduling + Remote MCP** — Multi-source trend scouting (`yt-dlp` + Google Trends RSS + TikTok import), self-hosted **Postiz** scheduling, and an optional quota-aware **Antigravity CLI (`agy`)** refill loop steerable from your phone.
 
-> **Why no local 3D or PIL boxes?** Hand-coded 3D primitives look amateur, local Cycles CUDA renders take 60+ minutes per Reel on modest GPUs, and PIL/ASS subtitle boxes look cheap. Headless Chromium + GSAP renders sharp, magazine-grade **1080×1920 @ 30 fps** motion graphics in ~2 minutes on CPU.
+> **Why hybrid WebGL2 + Chromium?** Local Cycles CUDA takes 45s/frame and PIL/ASS subtitle boxes look cheap. Three.js WebGL2 renders sculpted PBR/X-ray/FLIR/PSX 3D scenes at ~200× Blender speed while HyperFrames + GSAP renders razor-sharp 2D editorial motion graphics in ~2 minutes.
 
 ---
 
@@ -12,10 +17,15 @@ Built with **Headless Chromium + GSAP** (via [HyperFrames](https://hyperframes.d
 
 | Component | File | Purpose |
 | :--- | :--- | :--- |
+| **Zero-Dep WebGL2 GPU Renderer** | `render_webgl.mjs` | Node 22 native WebSocket CDP -> Chrome WebGL2 (auto `gl`/`swiftshader` fallback, `--probe` 8-frame sheets) piped directly into FFmpeg H.264/AAC. |
+| **3D Animal "Build-and-Fail" Engine** | `engine_3d_animal.py` | Reusable `@tuskanderrore`-style 3D engine (`cheetah`, `african-elephant`, `barn-owl`, `blue-shark`, `blue-ringed-octopus`, `australian-emu`) with `clay_proto` -> `natural_pbr` -> Fresnel cyan `xray_cutaway` -> FLIR Ironbow `thermal_ir` -> moonlit `crisis` shaders. |
+| **3D Painted Cartoon Engine** | `engine_3d_cartoon.py` | `claude-animated-shorts`-style 3D valley & suspension bridge world with depth+normal world-only ink outlines (`NOINK` layer) and `600×1000` Canvas2D bean-head billboard cast. |
+| **3D PS1/PS2 Cutscene Engine** | `engine_3d_ps2.py` | Retro deadpan low-poly cutscenes using MIT `threejs-psx-shader`, 384px internal res 5× integer-scaled, 4×4 GPU dithering, vertex snap, volumetric fog, and CRT scanlines. |
+| **Free Asset Catalog & CLI** | `fetch_assets.py`, `playbooks/free_ready_assets_catalog.md` | Search & fetch CC0/PD assets from `mint.gg`, `3dassets.dev`, Poly Haven, NASA, and Wikimedia without modeling from scratch. |
 | **Multi-Source Trend Scout** | `scout_trends.py` | Pulls breakout outliers across Marvel, DC, Adult Swim/Rick & Morty, streamers (`IShowSpeed`), and AI/Tech channels via `yt-dlp`, merges live Google Trends RSS (`US`/`GB`), and supports `--tiktok-trends-json` imports from TikTok Creative Center. |
 | **Legacy Outlier Scout** | `scout_outliers.py` | Lightweight channel-median outlier detector (`views / median`). |
 | **31-Script Trending Pack** | `queue/scripts_pack_20.json` | 31 ready-to-render, schema-validated scripts spanning `clip_remix`, `vox_editorial`, `chat_drama`, `versus_debate`, `obsidian_stage`, and `paper_roundup`. |
-| **Universal 6-Format Renderer** | `render_trending.py` | Data-driven Chromium + GSAP renderer producing `1080×1920 @ 30 fps` H.264/AAC MP4 + `qa_strip.jpg`. Auto-detects Docker global `hyperframes` or local Node 22 `npx`. |
+| **Universal Hybrid Renderer** | `render_trending.py` | Data-driven dispatcher routing 2D formats (`clip_remix`, `vox_editorial`, `chat_drama`, `versus_debate`, `obsidian_stage`, `paper_roundup`) to HyperFrames + GSAP and 3D formats (`animal_3d_build`, `ps2_cutscene_3d`, opted-in `cartoon_3d`) to `render_webgl.mjs`. |
 | **Hook & AI-Slop Gate** | `score_scripts.py` | Scores Beat 0 hooks (26 formulas, tension, specificity, dealbreakers) and flags AI-slop clichés & typographic fingerprints before rendering. Uses `instagram-agent-skill` lexicons when cloned locally, with a built-in standalone fallback. |
 | **OAuth 2.1 Remote MCP Server** | `mcp_server.py` + `run_mcp_jobs.sh` | Self-hosted Streamable HTTP MCP server (PKCE `S256` + DCR, zero `docker.sock` mount) so Gemini Web/Mobile or any MCP client can check queue/Postiz, read trends, add scripts, and trigger renders from your phone. |
 | **Standalone Format Builders** | `render_formats.py`, `render_reel.py` | Reference studio templates (Vox Editorial, Titanium Phone Chat Drama, Dark-Studio Explainer). |
