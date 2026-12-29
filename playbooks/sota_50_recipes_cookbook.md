@@ -93,10 +93,10 @@
 | 51 | [`Fannovel16/ComfyUI-Frame-Interpolation`](https://github.com/Fannovel16/ComfyUI-Frame-Interpolation) | RIFE optical flow | Turn 24fps AI clips into silky 60fps or clean slow-mo |
 | 52 | [`neverbiasu/ComfyUI-SAM2`](https://github.com/neverbiasu/ComfyUI-SAM2) | Segment Anything 2 | Zero-shot temporal video rotoscoping, masking & object tracking |
 | 53 | [`kijai/ComfyUI-DepthAnythingV2`](https://github.com/kijai/ComfyUI-DepthAnythingV2) / [`yuvraj108c/ComfyUI-Video-Depth-Anything`](https://github.com/yuvraj108c/ComfyUI-Video-Depth-Anything) | Temporal depth maps | Drive ControlNet depth, parallax camera moves & 3D compositing |
-| 54 | [`gitroomhq/postiz-app`](https://github.com/gitroomhq/postiz-app) | Live at `https://postiz.example.com` | Self-hosted 24/7 social scheduler + analytics + MCP server |
+| 54 | [`gitroomhq/postiz-app`](https://github.com/gitroomhq/postiz-app) | Live at `https://postiz.ecofy.co.tz` | Self-hosted 24/7 social scheduler + analytics + MCP server |
 | 55 | [`Jakeschincariol/youtube-agent-skill`](https://github.com/Jakeschincariol/youtube-agent-skill) + [`yt-dlp/yt-dlp`](https://github.com/yt-dlp/yt-dlp) | MIT · Installed locally | Hook/title scoring (`hookscore.py`, `title.py`) + zero-API-key outlier scouting |
 
-*(Companion comedy structure cookbook: [justmates-51-episode-cookbook.md](file://~/context/justmates-51-episode-cookbook.md) — empirically extracted from 51 viral episodes.)*
+*(Companion comedy structure cookbook: [justmates-51-episode-cookbook.md](file://$HOME/context/justmates-51-episode-cookbook.md) — empirically extracted from 51 viral episodes.)*
 
 ---
 
@@ -114,7 +114,7 @@
 2. **Animate:** Pass keyframe into `Kijai/ComfyUI-WanVideoWrapper` (**Wan 2.2** 14B/1.3B GGUF I2V) or `LTX-Video` with slow cutscene camera prompts.
 3. **Voice & Foley:** `Chatterbox` (MIT) / `Kokoro` deadpan voice + `MMAudio` ambient street SFX + `LivePortrait`/`MuseTalk` if extra lip-sync is needed.
 4. **Retro Finish:** Apply exact 9:16 FFmpeg filter preset from [ps2_prompt_templates.json](file://./playbooks/ps2_prompt_templates.json) (`270×480` → `1080×1920`, 16-level `lutrgb`, `geq` scanlines, temporal `noise`, composite `eq`).
-5. **Story Structure:** Use [ps2-cutscene-ai-playbook.md](file://~/context/ps2-cutscene-ai-playbook.md) (deadpan literal compliance + debate question CTA).
+5. **Story Structure:** Use [ps2-cutscene-ai-playbook.md](file://$HOME/context/ps2-cutscene-ai-playbook.md) (deadpan literal compliance + debate question CTA).
 
 ### Recipe 3 — True 3D Retro Glitch Series (`$0` Pure 3D, Real Meshes Only)
 1. **Real 3D Assets:** Generate textured `.glb` character/props via `TRELLIS.2` or `Hunyuan3D-2` (NOT hand-coded primitive cubes!).
@@ -148,7 +148,7 @@
 |---|---|---|---|---|
 | **1** | **Vox / Johnny Harris Editorial 2D** | `HyperFrames 0.8.127` + GSAP + real photos/maps/receipts + `.hlbg` highlight sweeps + `Clash Display`/`Poppins` | Tech/AI news, Ecofy price-gap explainers, science breakdowns | Crisp magazine polish, zero amateur 3D look, renders 30s at 30 fps in `<2 min` |
 | **2** | **Text / Chat / Terminal Drama Skit** | `HyperFrames` `.phone2` titanium mockup + animated chat/receipt/terminal conflicts + voiceover + sharp Kenney/Mixkit SFX | AI fails, broker-vs-farmer drama, sci-fi "glitch log" stories | Ultra-high retention (conflict in frame 1), trivially templatable daily |
-| **3** | **Dark-Studio Tech/AI Explainers** | `@speedy_devv` dark grid + floating UI cards + animated diagrams + kinetic HTML captions + `countTo()` | AI tools, open-source builds, Rick & Morty / Marvel-style "what if" tech hooks | Already proven live on `your_yt_channel` (`8spU0FlCCLg`) & `@your_ig_handle` (`DhfkPaupAZt`) |
+| **3** | **Dark-Studio Tech/AI Explainers** | `@speedy_devv` dark grid + floating UI cards + animated diagrams + kinetic HTML captions + `countTo()` | AI tools, open-source builds, Rick & Morty / Marvel-style "what if" tech hooks | Already proven live on `bstar7` (`8spU0FlCCLg`) & `@your_handle` (`DhfkPaupAZt`) |
 | **4** | **Viral Auto-Clipping + Native Captions** | `yt-dlp` outlier scout + `WhisperX` + `auto-editor` + `MediaPipe` 9:16 speaker pan + `AI-Youtube-Shorts-Generator` | IShowSpeed, podcast clips, trending IG/AI talks | Fastest path to daily volume and follower velocity at `$0` |
 
 *(Optional bonus for PS2/GTA-glitch & monkey/sci-fi meme vibes without 3D render cost: **2D parallax cutouts + CRT scanline/VHS/Bayer-dither FFmpeg shader + PS2 HUD overlay + pitched TTS** — instant `<30s` renders, zero Blender!)*
@@ -175,3 +175,70 @@ Full **49/49** teardown (588 inspected frames, local Whisper transcripts, 194 ex
 - **Voice Realism (`$0` Unlimited):** Local **Kokoro-ONNX v1.0 int8** (`89 MB`, `intra_op_num_threads=4`, **`RTF 0.91`**, 54 voices) + optional `gemini-2.5-flash-preview-tts` Free Tier + `edge-tts` fallback, with `faster-whisper` word-level token alignment.
 - **New Open-Source Skills (local reference):** `WinkLore/cartoon-shorts-kit` (MIT G-list), `kelano86/style-short` (MIT), `lferreira457/threejs-psx-shader` (MIT PS1/PS2 vertex-snap/affine-UV/dither), `JuneYaooo/rea-video`, `bradautomates/claude-video`, `CloudAI-X/threejs-skills`, `AustinZ21/cinematic-skills`, `99phx/RickClips-Style`.
 
+---
+
+## 15-Creator 100K Update (2026-12-29)
+
+Full synthesis: `playbooks/ig_100k_creators_master_playbook.md` · Machine matrix: `playbooks/ig_100k_all_reels_matrix.json` (`1,065` unique records: `15` creators / `802` ranked reels + `263` Explore Search posts + `285` transcripts).
+
+### New `$0` Production Recipes & Engines
+- **`xeno_loop` (`engine_xeno_explainer.py`, `@xeno.explained` 121M views / 4,430 foll/post):** Pure code-rendered `1080×1920 @ 30fps` abyssal `#040406` void + glossy mirror floor reflection + 2-bone IK capsule stickmen + `binary_split` & `tier_flow` coin pipe + `#FFD43B` punchline slam + exact frame-0 seamless loop + `sfx_engine.py(silent_mode=True, music_mood="emotional_piano")`.
+- **`vec3_styles` (`engine_vec3_code_anim.py`, `@vec3.motion` 1.6M + `@rahulaiwallah` 1.0M = `18.5×` localization lift!):** `obsidian_starfield` or `cream_editorial` theme + `LOOK 01/10` + 2-col themed pills + 10 distinct procedural Canvas styles (`Clay 3D, Needle Felt, Blueprint, Pixel 16-bit, Cyber Neon, Halftone, Tinga Cutout, Swahili Wash, ASCII Shell, Voxel`) + 6-strip fanned collage reveal. East-African localized silhouettes: `dhow`, `baobab`, `runner`, `robot`.
+- **`contentlab_motion` (`engine_contentlab_motion.py`, `@contentlab.cc` 2.5M + `@ashutoshwithclaude` `81×` HUD + `@bruno.ai.made.easy` 125× SFX):** `#0A0D14` grid + top-62% interactive 3-tab macOS HUD + bottom-38% waveform anchor + chapter scrub bar + karaoke pill captions + fake dark-mode IG DM proof card (`Following ✓` + `Comment KEYWORD` + `✓ Sent`).
+
+### 3-Layer `$0` SFX & Audio Mastering (`sfx_engine.py`)
+- **Layer 1:** Pure NumPy/FFmpeg procedural SFX (`whoosh`, `swish`, `impact`, `pop`, `click`, `tick`, `stamp`, `chime`, `coin`, `riser`) + 4 continuous beds + local Kenney/Mixkit clips.
+- **Layer 2:** Openverse CC0 Freesound client strictly filtered to `source=freesound&license=cc0` (591,899 commercial SFX; skips 4.04M Wikimedia + 645K Jamendo!), cached at `assets/sfx_cache/`.
+- **Layer 3:** Dead-air tightening (`0.0%`), A2 sidechain ducking, transient `avsync` QA (**`0.0 ms` max lag <= 20ms gate!**), two-pass linear FFmpeg **`-14.0 LUFS / -1.5 dBTP`** (`-17.0` to `-17.4 dB` RMS empirical norm).
+
+### New Verified MIT Skills Installed (`vendor_skills/`)
+- **`artemnovitckii/claude-animation-skills`** (MIT — #0 direct fit: 16 vertical HyperFrames+Three.js+GSAP `1080×1920` skills: `/zach-3d-films`, `/stick-figure`, `/vox`, `/kurzgesagt`, `/dan-koe`, `/map-route`, `/breakdown`, `/ps2`, `/sims`, `/roblox`, `/low-poly`, `/minecraft`, `/graph`, `/minimalistic-graphics`, plus safe-area contact sheets!)
+- **`m4bwav/sfxwright`** (MIT — zero-dep stdlib `sounds.json` + `avsync` ms-lag check)
+- **`vincentsch/explainroo`** (MIT — 2-min Kokoro + Whisper + Canvas explainer)
+- **`kajisho5/ffmpeg-skill`** (MIT — 40+ local FFmpeg tools)
+- **`Leonxlnx/cinetic`** (MIT — code launch films & motion design)
+- **`Leonxlnx/earshot`** (MIT — lean docs/src; skip 2.2GB `[listen]` weights on low disk!)
+- **`doorlessai/stickman-video-director`** (MIT — lean docs/skills for 20+ Xeno-style stickman styles)
+- **`petergpt/cpp-3d-styles`** (MIT — `AGENTS.md`, `styles.py`, catalog metadata; 630 styles, top 10 IDs: `4, 489, 535, 419, 279, 305, 594, 234, 341, 529`)
+
+### Empirical Growth & Quality Gates (`score_scripts.py` v2 + `analyze_winners.py` v2)
+- **2-Gate Scorer (`score_scripts.py` v2):** Fixes `hookscore.py`'s `0.478` AUC blind spot on 3rd-person hooks (`"Someone built..."`, `"Everyone is using..."`, `"Claude can now..."`). Loads **55 formulas** (8 empirical + 26 IG + 21 YT), enforces **IG Dec 2025 5-hashtag cap**, 125-char `"...more"` window, expanded `slop.json` banlist, anti-SaaS-pricing-smell check, and **Nov 2026 IG Content Protection** originality check.
+- **16-Day Format Fatigue Law (`analyze_winners.py` v2):** Rotates format/hook once repeat drops `< 0.33×` peak outlier multiple; adds Trial Reels Day-1 vs Day-3 gate (`>= 44–63 saves/1K`), 6 `reel-rig` publish params, and `active_motion_pct` visual-activity metric alongside `cuts_per_min`.
+---
+
+## 2026-12-29 Micro-Detail Watch-and-Listen Overhaul (3/10 → 8.6–9.1/10)
+
+> **Why v1 failed (Benny rated 3/10):** Previous audits only viewed 12-frame static JPEG contact sheets + flat transcripts — nobody actually watched an `.mp4` or listened to audio. Direct multimodal `read_file` playback on **9 flagship viral `.mp4`s** (`xeno_ceo`, `xeno_perfectionist`, `vec3_felt`, `rahul_jatayu`, `contentlab_top`, `llm_top`, `pedram_task`, `bruno_sound`, `elephant`) vs our v1 renders exposed every micro-craft gap.
+
+### 1. Permanent Ban List (v1 3/10 Anti-Patterns — NEVER Repeat!)
+- **NO NumPy sine-drone / MIDI marimba music beds:** `sfx_engine.py` v2 permanently bans procedural drones and loads real human-composed **CC0 music** from `assets/music_cc0/`.
+- **NO static contact-sheet-only QA:** Every rendered reel MUST be watched & listened to directly via Gemini `read_file` on the final `.mp4` (never Claude for `.mp4` inspection; never skip audio listening).
+- **NO `tighten_dead_air()` post-alignment cutting:** Caused a `3.6s` caption lag in `clab_01` v1 on top of linear Whisper fallback. Always run `tts.py` v3 `synthesize_timeline()` so `faster_whisper` runs ONCE on the final tightened VO stem (`align_method="faster_whisper"`, `word_dur_std > 0.025s`, `tighten_dead_air=False` in `master_reel_audio`).
+- **NO fake `Math.sin()` waveform bars, NO dead rising tails, NO frozen 2D CSS-recolored cutouts, NO backwards rewind loops, NO silent SFX pads.**
+- **NO `other-project/.env` (Project `<OTHER_PROJECT_ID>`) ever.** Optional `gemini-2.5-flash-preview-tts` uses ONLY Benny's workshop key (`path/to/GOOGLE_GEMINI_API_KEY.env`).
+
+### 2. Micro-Craft Rules Extracted from Real Viral `.mp4`s
+- **Crest factor & silence vacuums beat flat LUFS:** Viral reels hit `10.4–12.4 dB` median crest factor vs v1's flat `5.0 dB` drone. Drop music `-25 to -30 dB` for `200–350 ms` right before punchlines/climaxes (`xeno_ceo` `0:06.0`, `xeno_perfectionist` `0:15.0`, `llm_top` 4× drops, `xeno_01` v2 `9.15–9.40s`).
+- **12.5–15 dB vocal-to-music ducking contrast (`vec3_felt`, `rahul_jatayu`):** 10-style showcases pair a dry close-mic deep baritone (`Fenrir`/`Charon`) speaking every style name dead-on each glowing vertical **split-wipe blade** over a sleek groove + ocean ambience.
+- **Play the actual SFX live (`bruno_sound`):** When a script names `whoosh`, `impact`, or `bell`, fire the real recorded SFX live inside a clean spoken beat and hold its visual flash `>= 0.45–0.66s` before transitioning (`clab_01` v2 `pad_bell` `11.86–12.52s`).
+- **Music track offset awareness:** Real CC0 tracks often fade in slowly (`emotional_piano.mp3` starts at `-41.3 dB` at `0s` and blooms at `14s`). Always set `music_offset_s` so `0:00.0–0:00.5` hits immediately on mobile scroll (`LRA ~2–8 LU`, NOT `15.9 LU`!).
+- **Failure-with-compounding acting (`xeno_perfectionist`):** Solid black fill + crisp `2px` white rim stroke, 2-bone IK (`stick-figure/chars.js`), toolbelt/hammer, **3× falls with splinters + dust puffs**, glossy mirror floor reflection, glowing golden rungs leading into an amber volumetric portal, whip-pan down to 2-spirit-level slip-slam payoff, clean `0.22s` match-cut loop (NO rewind!).
+- **Motion density & living end cards:** Target `near_static < 1%–15%`, `max_static_run <= 0.2s` inside content (`clab_01` v2: `0.0%` near-static, `med=3.28` vs v1 `0.86`). End cards MUST stay alive (e.g., `vec3_01` v2 tilted 2×5 wall replaying cached live animation frames continuously across all 10 shaders!).
+- **Real CC0 Audio Library Installed (`4.55 MB` total, 40 real SFX / 58 cue keys):**
+  - `assets/music_cc0/`: `emotional_piano.mp3` (`72 BPM`), `groove_beat.mp3` (`69.5 BPM`), `editorial_pulse.mp3` (`96 BPM`), `cinematic_tension.mp3` (`89 BPM`) — all CC0 verified & listened end-to-end.
+  - `assets/sfx_cache/foley/`: 13 CC0 Freesound recordings (`hammer_wood`, `wood_thud`, `wood_creak`, `footstep_wood`, `pencil_scratch`, `bell_triumph`, `metal_clank`, `ocean_ambience`, `sail_flap`, `camera_shutter`, `error_buzz`, `type_key`, `boing_pop`) + 20 `assets/ready_packs/sfx/` + 7 `assets/sfx/`.
+  - Note: `vendor_skills/earshot/earshot/` is a partial checkout (missing `make.py`/`forge/`); real Freesound CC0 + local studio packs replace it with `$0` disk bloat.
+
+### 3. Verified v2 Showcase Metrics (Watched & Listened Directly via `read_file`)
+| Reel | Engine v2 | Dur / Size | Loudness (`ebur128`) | Crest / Sync | Motion / Craft |
+|---|---|---:|---|---|---|
+| `xeno_01_ship_vs_perfect` | `engine_xeno_explainer.py` (2-bone IK, mirror floor, portal, 37 real foley cues, `music_offset_s=14.0`) | `15.00s` / `4.8 MB` | `I=-14.0 LUFS`, `TP=-3.8 dBFS`, `LRA=4.5 LU` | `crest_med=9.93 dB`, vacuum `9.15–9.40s` (`-7.1 dB`), `35/37 <=20ms` | Hook `-15.3 dB` at `0–0.5s` (was `-41.6 dB`!), 0% rewind |
+| `vec3_01_zanzibar_dhow_10styles` | `engine_vec3_code_anim.py` (live Three.js GLSL dhow, 10 real shaders incl. `InstancedMesh` voxel + PS1 CRT + 90×66 ASCII, `Fenrir` baritone VO) | `16.00s` / `4.9 MB` | `I=-14.1 LUFS`, `TP=-1.4 dBFS` (WAV `-1.71`), `LRA=1.6 LU` | `crest_med=10.59–12.59 dB`, `avsync=0.0 ms` | Card `med=3.22`, living 2×5 wall `med=2.09 / 0.00s` freeze |
+| `clab_01_zero_dollar_sfx_stack` | `engine_contentlab_motion.py` (`Puck` `gemini_tts`, `faster_whisper`, 32 live cues, real 30fps RMS/FFT bars, `0.66s` `DING!` flash hold) | `31.90s` / `18.9 MB` | `I=-14.0 LUFS`, `TP=-1.9 dBFS`, `LRA=2.2 LU` | `crest_med=12.53 dB`, **`avsync=0.1 ms` PASS**, `word_dur_std=0.1578s` | `med=3.28`, `0.0%` near-static, `0.00s` max run, `+0.69s` clean tail |
+
+### 4. Mandatory v2 Pre-Publish Watch-and-Listen Gate
+1. `ffprobe`: `1080×1920`, `30fps`, `h264/aac`.
+2. `ebur128`: `I = -14.0 ± 0.8 LUFS`, `TP <= -1.5 dBTP` (WAV `<= -1.7`), `LRA <= 9.0 LU`, `0` unintended silences (`>= 1.0s`).
+3. Narrated reels: `align_method == "faster_whisper"`, `word_dur_std > 0.025s`, `|reel_dur - vo_dur| <= 1.0s`, `avsync_max_lag_ms <= 20ms`.
+4. Motion: check 10fps MAD (`near_static < 15%`, zero unintended freezes `> 0.6s`).
+5. **Multimodal `read_file` sign-off:** Actually watch and listen to the final `.mp4` end-to-end on a Gemini model and verify `0:00–0:02` hook energy, voice emotion & pronunciation, live foley sync, caption lock, and living end card!

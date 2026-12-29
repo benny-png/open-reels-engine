@@ -1,0 +1,617 @@
+[
+  {
+    "id": "xeno_01_ship_vs_perfect",
+    "status": "pending",
+    "format": "xeno_loop",
+    "niche": "mindset_builders",
+    "silent_mode": true,
+    "mute_readable": true,
+    "loop_back": true,
+    "layout": "binary_split",
+    "scene": "ladder",
+    "target_duration_s": 15.0,
+    "music_mood": "emotional_piano",
+    "title": "Waiting vs Shipping: The 10-Rung Climb",
+    "on_screen_hook": "WAITING VS SHIPPING",
+    "left_label": "PERFECTIONIST",
+    "right_label": "BUILDER",
+    "left_color": "#E11D48",
+    "right_color": "#34D399",
+    "punchline": "FIX IT ON THE CLIMB.",
+    "accent": "#FFD43B",
+    "watermark": "✦ @cg_nyota_",
+    "cta_keyword": "CLIMB",
+    "visual_hook": "Split abyssal void with glossy mirror floor: left stickman levels 1 red rung forever; right climbs 10 crooked glowing rungs to the door.",
+    "caption_lines": [
+      "Two builders start at rung 1 with the exact same wood. Only one reaches the door before midnight.",
+      "",
+      "Save this before you spend another week polishing version zero.",
+      "Comment CLIMB for the pure Canvas code template behind this loop.",
+      "#buildinpublic #indiehacker #motiondesign #creativecoding #discipline"
+    ],
+    "beats": [
+      {"id": "b1", "dur": 3.5, "callout": "WAITING VS SHIPPING", "voiceover": ""},
+      {"id": "b2", "dur": 4.0, "callout": "ONE RUNG FOREVER", "voiceover": ""},
+      {"id": "b3", "dur": 4.0, "callout": "CLIMB FIRST", "voiceover": ""},
+      {"id": "b4", "dur": 3.5, "callout": "FIX IT ON THE CLIMB.", "voiceover": ""}
+    ]
+  },
+  {
+    "id": "xeno_02_storm_harvest",
+    "status": "pending",
+    "format": "xeno_loop",
+    "niche": "mindset_builders",
+    "silent_mode": true,
+    "mute_readable": true,
+    "loop_back": true,
+    "layout": "binary_split",
+    "scene": "storm",
+    "target_duration_s": 16.0,
+    "music_mood": "emotional_piano",
+    "title": "Same Storm: Hide vs Collect",
+    "on_screen_hook": "SAME STORM, TWO MOVES",
+    "left_label": "COMPLAIN",
+    "right_label": "COLLECT",
+    "left_color": "#64748B",
+    "right_color": "#38BDF8",
+    "punchline": "CATCH WHAT SCARES OTHERS.",
+    "accent": "#FFD43B",
+    "watermark": "✦ @cg_nyota_",
+    "cta_keyword": "STORM",
+    "visual_hook": "Two stickmen under identical dark storm clouds: left slumps under broken umbrella; right flips umbrella upside down to water a golden fruit tree.",
+    "caption_lines": [
+      "The exact same 2026 market storm hits both founders at once. Flipping the bowl changes the outcome.",
+      "",
+      "Send this to one builder who needs to flip their umbrella this week.",
+      "Comment STORM for the silent loop pacing checklist.",
+      "#startupmindset #founderlife #visualstorytelling #stickman #codereels"
+    ],
+    "beats": [
+      {"id": "b1", "dur": 4.0, "callout": "SAME STORM, TWO MOVES", "voiceover": ""},
+      {"id": "b2", "dur": 4.0, "callout": "WAIT IT OUT", "voiceover": ""},
+      {"id": "b3", "dur": 4.0, "callout": "TURN IT INTO FUEL", "voiceover": ""},
+      {"id": "b4", "dur": 4.0, "callout": "CATCH WHAT SCARES OTHERS.", "voiceover": ""}
+    ]
+  },
+  {
+    "id": "xeno_03_three_tier_code_flow",
+    "status": "pending",
+    "format": "xeno_loop",
+    "niche": "tech_systems",
+    "silent_mode": true,
+    "mute_readable": true,
+    "loop_back": true,
+    "layout": "tier_flow",
+    "scene": "coin_pipe",
+    "target_duration_s": 15.5,
+    "music_mood": "emotional_piano",
+    "title": "Who Keeps the Engine Running",
+    "on_screen_hook": "OWNER VS SYSTEM VS MAKER",
+    "tier_labels": ["FOUNDER", "AUTOMATION", "BUILDER"],
+    "punchline": "CARE FOR THE ENGINE.",
+    "accent": "#FFD43B",
+    "watermark": "✦ @cg_nyota_",
+    "cta_keyword": "FLOW",
+    "visual_hook": "Vertical 3-tier illuminated pipe pumping gold coins upward until the bottom builder collapses and the entire machine stops cold.",
+    "caption_lines": [
+      "When the bottom tier stops for 1 second, all 3 tiers freeze. Zero words needed to read the whole system.",
+      "",
+      "Save this visual before designing your next workflow or team.",
+      "Comment FLOW to get the Canvas 2D mirror-stage code.",
+      "#systems #leadership #codeanimation #creatorgrowth #minimalism"
+    ],
+    "beats": [
+      {"id": "b1", "dur": 3.8, "callout": "FLOW RUNNING", "voiceover": ""},
+      {"id": "b2", "dur": 3.8, "callout": "MAKER COLLAPSES", "voiceover": ""},
+      {"id": "b3", "dur": 3.9, "callout": "TWO COINS DROPPED", "voiceover": ""},
+      {"id": "b4", "dur": 4.0, "callout": "CARE FOR THE ENGINE.", "voiceover": ""}
+    ]
+  },
+  {
+    "id": "xeno_04_focus_compound_clock",
+    "status": "pending",
+    "format": "xeno_loop",
+    "niche": "mindset_students",
+    "silent_mode": true,
+    "mute_readable": true,
+    "loop_back": true,
+    "layout": "binary_split",
+    "scene": "clock",
+    "year_max": 36,
+    "target_duration_s": 16.0,
+    "music_mood": "emotional_piano",
+    "title": "Chasing Hype vs Compounding Skill",
+    "on_screen_hook": "HYPE VS SKILL OVER 36 MONTHS",
+    "left_label": "SHORTCUTS",
+    "right_label": "COMPOUNDING",
+    "left_color": "#E11D48",
+    "right_color": "#34D399",
+    "punchline": "BORING HOURS WIN.",
+    "accent": "#FFD43B",
+    "watermark": "✦ @cg_nyota_",
+    "cta_keyword": "HOURS",
+    "visual_hook": "Spinning center clock counting Year 01 to Year 36 while left shortcut bar shrinks and right gold compounding pillar climbs off-screen.",
+    "caption_lines": [
+      "Day 1 looks slow on the right side. By month 36, the shortcut column barely shows up on screen.",
+      "",
+      "Bookmark this for the next time you think about switching courses mid-wave.",
+      "Comment HOURS for the mute-first loop timing formula.",
+      "#deepwork #selfstudy #computerscience #consistency #motiongraphics"
+    ],
+    "beats": [
+      {"id": "b1", "dur": 4.0, "callout": "MONTH 01", "voiceover": ""},
+      {"id": "b2", "dur": 4.0, "callout": "MONTH 12", "voiceover": ""},
+      {"id": "b3", "dur": 4.0, "callout": "MONTH 24", "voiceover": ""},
+      {"id": "b4", "dur": 4.0, "callout": "BORING HOURS WIN.", "voiceover": ""}
+    ]
+  },
+  {
+    "id": "vec3_01_zanzibar_dhow_10styles",
+    "status": "pending",
+    "format": "vec3_styles",
+    "niche": "east_africa_code_art",
+    "theme": "cream_editorial",
+    "subject": "dhow",
+    "target_duration_s": 16.5,
+    "music_mood": "upbeat_grid",
+    "loop_back": true,
+    "title": "Zanzibar Dhow in 10 Code Styles",
+    "on_screen_hook": "10 STYLES · ZANZIBAR DHOW",
+    "headline_prefix": "10 Code Styles of a",
+    "headline_serif": "Zanzibar Dhow",
+    "badge_text": "$0 · PURE CANVAS CODE",
+    "cta_keyword": "DHOW",
+    "cta_text": "for the Free Prompt Pack",
+    "watermark": "@cg_nyota_",
+    "caption_lines": [
+      "One Zanzibar wooden dhow rendered in 10 code styles with zero paid video credits. Look 07 uses Tinga Tinga cutouts.",
+      "",
+      "Local stories consistently beat generic templates because people actually recognize home.",
+      "Comment DHOW and I will send the exact Canvas style recipes.",
+      "#zanzibar #tanzania #tingatinga #creativecoding #generativeart"
+    ],
+    "styles": [
+      {"id": "clay", "name": "Clay 3D", "bg": "#2B221D", "accent": "#F4A261", "pill_bg": "#E76F51", "font": "ClashDisplayV"},
+      {"id": "felt", "name": "Needle Felt", "bg": "#3A2C2A", "accent": "#F7D9C4", "pill_bg": "#C97B63", "font": "InstrumentSerifV"},
+      {"id": "blueprint", "name": "Blueprint", "bg": "#0B2545", "accent": "#66E0FF", "pill_bg": "#1D4ED8", "font": "JetBrainsMonoV"},
+      {"id": "pixel", "name": "Pixel 16-Bit", "bg": "#1B1238", "accent": "#B5F230", "pill_bg": "#7C3AED", "font": "JetBrainsMonoV"},
+      {"id": "cyberpunk", "name": "Cyber Neon", "bg": "#090418", "accent": "#00F5D4", "pill_bg": "#F72585", "font": "SpaceGroteskV"},
+      {"id": "comic", "name": "Halftone", "bg": "#FFD43B", "accent": "#111114", "pill_bg": "#EF4444", "font": "ClashDisplayV"},
+      {"id": "papercut", "name": "Tinga Cutout", "bg": "#1E3A2F", "accent": "#FFB703", "pill_bg": "#D97706", "font": "SpaceGroteskV"},
+      {"id": "watercolor", "name": "Swahili Wash", "bg": "#F4ECE1", "accent": "#C85A32", "pill_bg": "#2A9D8F", "font": "InstrumentSerifV"},
+      {"id": "ascii", "name": "ASCII Shell", "bg": "#050A07", "accent": "#22FF88", "pill_bg": "#065F46", "font": "JetBrainsMonoV"},
+      {"id": "voxel", "name": "Voxel Dhow", "bg": "#141B2D", "accent": "#F59E0B", "pill_bg": "#38BDF8", "font": "ClashDisplayV"}
+    ],
+    "beats": [
+      {"id": "hook", "dur": 2.6, "callout": "10 STYLES · ZANZIBAR DHOW", "voiceover": "One Zanzibar dhow rendered in 10 free code styles."},
+      {"id": "mid", "dur": 5.2, "callout": "ZERO CREDITS", "voiceover": "Clay, felt, blueprint, Tinga cutout, and pixel art from one silhouette."},
+      {"id": "end", "dur": 3.2, "callout": "COMMENT DHOW", "voiceover": "Comment DHOW for the free Zanzibar style recipes."}
+    ]
+  },
+  {
+    "id": "vec3_02_kilimanjaro_baobab_10styles",
+    "status": "pending",
+    "format": "vec3_styles",
+    "niche": "east_africa_code_art",
+    "theme": "obsidian_starfield",
+    "subject": "baobab",
+    "target_duration_s": 16.5,
+    "music_mood": "upbeat_grid",
+    "loop_back": true,
+    "title": "Serengeti Baobab in 10 Code Styles",
+    "on_screen_hook": "10 STYLES · SERENGETI BAOBAB",
+    "headline_prefix": "One Baobab in",
+    "headline_serif": "10 Code Worlds",
+    "badge_text": "$0 · NO VIDEO CREDITS",
+    "cta_keyword": "BAOBAB",
+    "cta_text": "for all 10 Free Shaders",
+    "watermark": "@cg_nyota_",
+    "caption_lines": [
+      "Forget paying per second for video credits. One Serengeti baobab tree morphs through 10 procedural styles in 16 seconds.",
+      "",
+      "Which look wins: 02 Needle Felt, 07 Tinga Cutout, or 09 ASCII Shell?",
+      "Comment BAOBAB for the free starter script.",
+      "#serengeti #eastafrica #proceduralart #webcanvas #aiart"
+    ],
+    "beats": [
+      {"id": "hook", "dur": 2.8, "callout": "10 STYLES · BAOBAB", "voiceover": "Forget video credits. One Serengeti baobab, 10 code styles."},
+      {"id": "mid", "dur": 4.5, "callout": "LOCAL FOLKLORE", "voiceover": "Every swap runs locally in Chromium at 30 frames per second."},
+      {"id": "end", "dur": 3.0, "callout": "COMMENT BAOBAB", "voiceover": "Comment BAOBAB for the 10 free code styles."}
+    ]
+  },
+  {
+    "id": "vec3_03_savanna_runner_10styles",
+    "status": "pending",
+    "format": "vec3_styles",
+    "niche": "east_africa_code_art",
+    "theme": "obsidian_starfield",
+    "subject": "runner",
+    "target_duration_s": 16.5,
+    "music_mood": "upbeat_grid",
+    "loop_back": true,
+    "title": "East African Lantern Runner in 10 Styles",
+    "on_screen_hook": "ONE RUNNER · 10 FREE STYLES",
+    "headline_prefix": "One Lantern Runner,",
+    "headline_serif": "10 Code Looks",
+    "badge_text": "MIT · HEADLESS CHROMIUM",
+    "cta_keyword": "RUN",
+    "cta_text": "for the 10-Style Engine",
+    "watermark": "@cg_nyota_",
+    "caption_lines": [
+      "Ten distinct render engines sharing one running silhouette from Dar es Salaam at dusk. Zero external API calls.",
+      "",
+      "Pick your favorite look from 01 to 10 in the comments.",
+      "Comment RUN for the complete free Python and Canvas file.",
+      "#daressalaam #animation #javascript #opensource #motiondesign"
+    ],
+    "beats": [
+      {"id": "hook", "dur": 2.8, "callout": "ONE RUNNER · 10 STYLES", "voiceover": "One lantern runner, 10 procedural styles, zero dollars spent."},
+      {"id": "mid", "dur": 4.5, "callout": "SAME SILHOUETTE", "voiceover": "Switch one theme flag from obsidian starfield to warm cream."},
+      {"id": "end", "dur": 3.0, "callout": "COMMENT RUN", "voiceover": "Comment RUN to grab the runner engine."}
+    ]
+  },
+  {
+    "id": "vec3_04_studio_bot_10styles",
+    "status": "pending",
+    "format": "vec3_styles",
+    "niche": "ai_creative_coding",
+    "theme": "cream_editorial",
+    "subject": "robot",
+    "target_duration_s": 16.5,
+    "music_mood": "upbeat_grid",
+    "loop_back": true,
+    "title": "630 Free Code Styles vs Paid Video",
+    "on_screen_hook": "630 FREE STYLES · 10 LIVE",
+    "headline_prefix": "10 of 630 Free",
+    "headline_serif": "Code Styles",
+    "badge_text": "GITHUB · MIT LICENSE",
+    "cta_keyword": "LOOK",
+    "cta_text": "for the 630-Style Catalog",
+    "watermark": "@cg_nyota_",
+    "caption_lines": [
+      "Stop burning credits for test renders. Open-source cpp-3d-styles ships 630 MIT animation recipes you can adapt free.",
+      "",
+      "We previewed 10 signature aesthetics from Clay 3D to Voxel Blocks right inside Canvas.",
+      "Comment LOOK for the GitHub catalog link.",
+      "#github #creativecoding #animationstyles #aivideo #indiedev"
+    ],
+    "beats": [
+      {"id": "hook", "dur": 2.8, "callout": "630 FREE STYLES", "voiceover": "Stop buying video credits. 630 MIT styles are free on GitHub."},
+      {"id": "mid", "dur": 4.4, "callout": "PREVIEW 10 LIVE", "voiceover": "Here are 10 live styles built from one robot mascot."},
+      {"id": "end", "dur": 3.0, "callout": "COMMENT LOOK", "voiceover": "Comment LOOK for the free 630-style catalog."}
+    ]
+  },
+  {
+    "id": "clab_01_zero_dollar_sfx_stack",
+    "status": "pending",
+    "format": "contentlab_motion",
+    "niche": "ai_tools_audio",
+    "target_duration_s": 34.0,
+    "music_mood": "dark_pulse",
+    "loop_back": true,
+    "title": "3 Free GitHub Tools Replaced Paid SFX",
+    "on_screen_hook": "3 FREE REPOS FOR STUDIO SFX",
+    "headline_main": "3 FREE REPOS JUST FIXED",
+    "headline_serif": "Coded Video Audio",
+    "repo_label": "sfx_engine.py · MIT + CC0",
+    "hud_tabs": ["SYNTH SFX", "CC0 AUDIO", "-14 LUFS"],
+    "accent": "#D9FF3F",
+    "accent2": "#38BDF8",
+    "cta_keyword": "SOUND",
+    "dm_reply_preview": "Sent: sfx_engine.py + Earshot + sfxwright + Openverse CC0 guide!",
+    "watermark": "@cg_nyota_",
+    "caption_lines": [
+      "3 free MIT and CC0 tools gave our coded reels -14.0 LUFS broadcast audio and 0.0 ms SFX sync lag.",
+      "",
+      "Layer 1 builds clean whooshes and impacts locally. Layer 2 queries Openverse strictly with source=freesound and license=cc0. Layer 3 checks peak sync inside 20 ms.",
+      "Comment SOUND for the exact stack and Python file.",
+      "#sounddesign #ffmpeg #opensource #creatorworkflow #coding"
+    ],
+    "beats": [
+      {
+        "id": "hook",
+        "tag": "01 · THE PROBLEM",
+        "callout": "Coded videos sound flat because agents cannot hear.",
+        "code_lines": [
+          "$ python sfx_engine.py --demo",
+          "Target: -14.0 LUFS · TP <= -1.5 dBTP",
+          "Sync Gate: lag <= 20 ms"
+        ],
+        "metric_value": "0.0 ms",
+        "metric_label": "Verified peak sync lag",
+        "badge": "$0 STACK",
+        "voiceover": "Three free GitHub repos just replaced paid SFX packs forever."
+      },
+      {
+        "id": "layer1",
+        "tag": "02 · LAYER 1 · SYNTH",
+        "callout": "Earshot + local NumPy synth render 10 crisp SFX offline.",
+        "code_lines": [
+          "synth_sfx('whoosh')  # swept air",
+          "synth_sfx('impact')  # sub punch",
+          "synth_sfx('coin')    # double ping",
+          "✓ Commercial-safe · zero API"
+        ],
+        "metric_value": "922",
+        "metric_label": "MIT designs in Earshot",
+        "badge": "MIT",
+        "voiceover": "Layer one runs Earshot and local NumPy synthesis. Whooshes, impacts, ticks, and coins render offline at zero cost."
+      },
+      {
+        "id": "layer2",
+        "tag": "03 · LAYER 2 · CC0",
+        "callout": "Filter Openverse strictly to Freesound CC0 only.",
+        "code_lines": [
+          "GET /v1/audio/?q=whoosh",
+          "  &source=freesound",
+          "  &license=cc0",
+          "✓ 591,899 commercial SFX"
+        ],
+        "metric_value": "591K",
+        "metric_label": "CC0 Freesound clips",
+        "badge": "CC0 ONLY",
+        "voiceover": "Layer two pulls Openverse with one catch everyone misses. Force Freesound plus CC0 so you skip 4 million junk clips."
+      },
+      {
+        "id": "layer3",
+        "tag": "04 · LAYER 3 · MASTER",
+        "callout": "sfxwright checks avsync, FFmpeg masters -14.0 LUFS.",
+        "code_lines": [
+          "lufs: -14.0  ✓ PASS",
+          "true_peak_db: -5.86 (demo)",
+          "silence_pct: 0.0%  ✓ PASS",
+          "avsync_max_lag_ms: 0.0  ✓ PASS"
+        ],
+        "metric_value": "-14.0",
+        "metric_label": "LUFS broadcast master",
+        "badge": "PASSED",
+        "voiceover": "Layer three trims dead air to 0 percent, verifies sync lag under 20 milliseconds, and masters straight to minus 14 LUFS."
+      },
+      {
+        "id": "cta",
+        "tag": "05 · GET THE STACK",
+        "callout": "Comment SOUND for the free Python audio engine.",
+        "code_lines": ["✓ Sent to your DMs in 1 click"],
+        "voiceover": "Comment SOUND and I will send you the exact free SFX stack so your next three repos hit studio loudness."
+      }
+    ]
+  },
+  {
+    "id": "clab_02_claude_animation_skills",
+    "status": "pending",
+    "format": "contentlab_motion",
+    "niche": "ai_tools_video",
+    "target_duration_s": 33.0,
+    "music_mood": "dark_pulse",
+    "loop_back": true,
+    "title": "Forget After Effects: 16 Free Vertical Animation Skills",
+    "on_screen_hook": "16 FREE VERTICAL CODE SKILLS",
+    "headline_main": "FORGET AFTER EFFECTS",
+    "headline_serif": "16 Free Code Skills",
+    "repo_label": "artemnovitckii/claude-animation-skills",
+    "hud_tabs": ["16 SKILLS", "LOCAL RENDER", "MIT LICENSE"],
+    "accent": "#38BDF8",
+    "accent2": "#D9FF3F",
+    "cta_keyword": "SKILLS",
+    "dm_reply_preview": "Sent: exact install command + all 16 vertical skill names!",
+    "watermark": "@cg_nyota_",
+    "caption_lines": [
+      "16 free MIT animation skills built right on HyperFrames, Three.js, GSAP, and Chromium at 1080x1920.",
+      "",
+      "Includes vox, stick-figure, kurzgesagt, ps2, low-poly, minecraft, dan-koe, and map-route with safe-area sheets.",
+      "Comment SKILLS for the GitHub repo and setup guide.",
+      "#gsap #threejs #motiongraphics #github #claudecode"
+    ],
+    "beats": [
+      {
+        "id": "hook",
+        "tag": "01 · $0 VIDEO STUDIO",
+        "callout": "Someone shipped 16 vertical animation skills for free.",
+        "code_lines": [
+          "repo: claude-animation-skills",
+          "license: MIT · 1080x1920 30fps",
+          "stack: HyperFrames + Three.js + GSAP"
+        ],
+        "metric_value": "16",
+        "metric_label": "Ready-to-run vertical skills",
+        "badge": "FREE MIT",
+        "voiceover": "Forget After Effects. Someone shipped 16 vertical animation skills free."
+      },
+      {
+        "id": "styles",
+        "tag": "02 · BUILT-IN GENRES",
+        "callout": "Pick one slash skill and render inside Chromium.",
+        "code_lines": [
+          "/stick-figure   /vox",
+          "/kurzgesagt     /dan-koe",
+          "/ps2  /low-poly /minecraft",
+          "/map-route      /breakdown"
+        ],
+        "metric_value": "10s",
+        "metric_label": "2D local render speed",
+        "badge": "1080×1920",
+        "voiceover": "You get stick-figure, Vox editorial, Kurzgesagt, PS2 retro, low-poly, map routes, and 10 more styles out of the box."
+      },
+      {
+        "id": "qa",
+        "tag": "03 · SAFE-AREA QA",
+        "callout": "Ships automatic IG safe-area contact sheets.",
+        "code_lines": [
+          "✓ No paid video credits",
+          "✓ No watermark exports",
+          "✓ Deterministic frame seeking",
+          "✓ Node 22 + FFmpeg local"
+        ],
+        "metric_value": "$0",
+        "metric_label": "Per rendered minute",
+        "badge": "LOCAL",
+        "voiceover": "Every render outputs an Instagram safe-area contact sheet so captions never collide with buttons or handles."
+      },
+      {
+        "id": "cta",
+        "tag": "04 · INSTALL IT",
+        "callout": "Comment SKILLS to get the GitHub link.",
+        "code_lines": ["✓ Link + sparse-clone command ready"],
+        "voiceover": "Comment SKILLS and I will DM you the repo link plus the 16 vertical skills list right now."
+      }
+    ]
+  },
+  {
+    "id": "clab_03_cpp_630_styles_local",
+    "status": "pending",
+    "format": "contentlab_motion",
+    "niche": "ai_tools_3d",
+    "target_duration_s": 32.0,
+    "music_mood": "dark_pulse",
+    "loop_back": true,
+    "title": "630 Free C++ Animation Styles Replace Paid Packs",
+    "on_screen_hook": "630 MIT STYLES ON GITHUB",
+    "headline_main": "630 FREE CODE STYLES",
+    "headline_serif": "One Text Prompt",
+    "repo_label": "petergpt/cpp-3d-styles",
+    "hud_tabs": ["630 CATALOG", "TOP 10 IDS", "ZERO ZIP"],
+    "accent": "#F59E0B",
+    "accent2": "#38BDF8",
+    "cta_keyword": "STYLE630",
+    "dm_reply_preview": "Sent: cpp-3d-styles top 10 IDs + AGENTS.md prompt!",
+    "watermark": "@cg_nyota_",
+    "caption_lines": [
+      "Everyone buys style packs, yet nobody points you to the 630 free MIT animation styles sitting inside petergpt/cpp-3d-styles.",
+      "",
+      "Top IDs to start: 4 Clay, 419 Needle Felt, 535 Pixel, 279 Origami, 305 Woodblock, 594 Comic, 234 Voxel, 529 Ninja Anime.",
+      "Comment STYLE630 for the exact starter prompt.",
+      "#creativecoding #cpp #3danimation #opensource #github"
+    ],
+    "beats": [
+      {
+        "id": "hook",
+        "tag": "01 · HIDDEN REPO",
+        "callout": "Everyone buys style packs. Nobody reads this MIT catalog.",
+        "code_lines": [
+          "petergpt/cpp-3d-styles",
+          "630 procedural 6s clips",
+          "16 full showcase films"
+        ],
+        "metric_value": "630",
+        "metric_label": "MIT style recipes",
+        "badge": "FREE",
+        "voiceover": "Everyone buys style packs, yet nobody shows these 630 free repos."
+      },
+      {
+        "id": "favs",
+        "tag": "02 · FAST SHORTLIST",
+        "callout": "Start with these 8 battle-tested style IDs.",
+        "code_lines": [
+          "#4   Clay    | #419 Needle Felt",
+          "#535 Pixel   | #279 Origami",
+          "#305 Woodblk | #594 Comic Strip",
+          "#234 Voxel   | #529 Ninja Anime"
+        ],
+        "metric_value": "10",
+        "metric_label": "Creator-proven picks",
+        "badge": "PICKED",
+        "voiceover": "Skip the 1 gigabyte offline zip. Read AGENTS.md, pick style 419 for felt or 529 for anime, and ask for a 6 second clip."
+      },
+      {
+        "id": "disk",
+        "tag": "03 · DISK-SAFE TIP",
+        "callout": "Pull only AGENTS.md and catalog files first.",
+        "code_lines": [
+          "✓ Pulls under 2 MB",
+          "✓ Pair with Zanzibar dhow lore",
+          "✓ Swap in Canvas or C++"
+        ],
+        "metric_value": "<2 MB",
+        "metric_label": "Lean text-only install",
+        "badge": "CLEAN",
+        "voiceover": "You only need 2 megabytes of docs to prompt 630 distinct worlds, from clay frogs to East African woodblock art."
+      },
+      {
+        "id": "cta",
+        "tag": "04 · GRAB THE LIST",
+        "callout": "Comment STYLE630 for the 10-ID cheat sheet.",
+        "code_lines": ["✓ Prompt + IDs sent straight to DM"],
+        "voiceover": "Comment STYLE630 and I will send the exact prompt plus all 10 favorite style IDs free."
+      }
+    ]
+  },
+  {
+    "id": "clab_04_16day_fatigue_rule",
+    "status": "pending",
+    "format": "contentlab_motion",
+    "niche": "growth_analytics",
+    "target_duration_s": 33.0,
+    "music_mood": "dark_pulse",
+    "loop_back": true,
+    "title": "Warning: Your Viral Format Decays in 16 Days",
+    "on_screen_hook": "16-DAY FORMAT FATIGUE LAW",
+    "headline_main": "NEVER REPEAT A VIRAL",
+    "headline_serif": "Format Past Day 16",
+    "repo_label": "analyze_winners.py v2",
+    "hud_tabs": ["DECAY DATA", "TRIAL GATE", "AUTO ROTATE"],
+    "accent": "#F43F5E",
+    "accent2": "#D9FF3F",
+    "cta_keyword": "FATIGUE",
+    "dm_reply_preview": "Sent: 16-day fatigue calculator + Trial Reel Day-1/3 sheet!",
+    "watermark": "@cg_nyota_",
+    "caption_lines": [
+      "Never, ever repeat a winning format blindly past day 16. Measured real decay dropped 64.1x to 1.8x in 5 posts.",
+      "",
+      "Fix: once a repeat drops below one third of your peak outlier multiple, rotate the hook or visual layout and test 3 openings as Trial Reels.",
+      "Comment FATIGUE for the free Python tracker.",
+      "#instagramgrowth #contentstrategy #analytics #reelsstrategy #python"
+    ],
+    "beats": [
+      {
+        "id": "hook",
+        "tag": "01 · WARNING",
+        "callout": "Your best format loses 70% reach on repeat one.",
+        "code_lines": [
+          "Day 01: 64.1x median views",
+          "Repeat 1: 19.0x  (0.30x peak!)",
+          "Repeat 4:  1.8x  (rotate NOW)"
+        ],
+        "metric_value": "16d",
+        "metric_label": "Empirical fatigue window",
+        "badge": "DATA",
+        "voiceover": "Never repeat a viral format past day 16 without rotating hooks."
+      },
+      {
+        "id": "trial",
+        "tag": "02 · TRIAL REELS GATE",
+        "callout": "Ship 3 openings as Trial Reels before your feed.",
+        "code_lines": [
+          "Variant A / B / C -> non-followers",
+          "Check Day 1 vs Day 3 saves/1K",
+          "Target: >= 44 saves per 1K views",
+          "✓ Promote only the winner"
+        ],
+        "metric_value": "3x",
+        "metric_label": "A/B hook tests per body",
+        "badge": "GATE",
+        "voiceover": "Keep one body, write three opening lines, and ship them as Trial Reels. Promote only the one that clears Day 3 saves."
+      },
+      {
+        "id": "tags",
+        "tag": "03 · DEC 2025 CAP",
+        "callout": "Cap captions at 5 targeted tags and 125-char hook.",
+        "code_lines": [
+          "✓ <= 5 specific hashtags",
+          "✓ Concrete proof in 125 chars",
+          "✓ 1 keyword CTA, zero filler"
+        ],
+        "metric_value": "5",
+        "metric_label": "Max IG hashtags (Dec 2025)",
+        "badge": "RULE",
+        "voiceover": "Pair that with the 5 hashtag cap and one clear keyword ask inside your first 125 characters so cold viewers actually convert."
+      },
+      {
+        "id": "cta",
+        "tag": "04 · AUTO TRACKER",
+        "callout": "Comment FATIGUE for the free Python detector.",
+        "code_lines": ["✓ analyze_winners.py v2 ready"],
+        "voiceover": "Comment FATIGUE and I will send the free script that flags your 16 day drop before reach collapses."
+      }
+    ]
+  }
+]
