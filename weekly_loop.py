@@ -76,6 +76,16 @@ def main() -> None:
 
     WINNERS_PATH.write_text(json.dumps(summary, indent=2), encoding="utf-8")
     print(f"Updated {WINNERS_PATH} ({summary['total_posts_last_14d']} posts analyzed)")
+    try:
+        from analyze_winners import run_analysis
+
+        bw = run_analysis(days=args.days, dry_run=args.dry_run)
+        print(
+            f"Updated bandit winner weights ({bw['mode']}, matched={bw['matched_samples']}, "
+            f"top_fmt={max(bw['format_weights'], key=bw['format_weights'].get) if bw['format_weights'] else None})"
+        )
+    except Exception as exc:
+        print(f"WARN: analyze_winners failed: {exc}")
     print("Next-week script guidance:")
     for line in summary["next_script_guidance"]:
         print(f"  - {line}")

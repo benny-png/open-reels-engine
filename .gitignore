@@ -14,3 +14,9 @@ memory/*.tsv
 *.wav
 *.tmp
 .DS_Store
+
+assets/tts_models/
+*.onnx
+*.bin
+vendor_skills/
+.venv312/

@@ -93,10 +93,10 @@
 | 51 | [`Fannovel16/ComfyUI-Frame-Interpolation`](https://github.com/Fannovel16/ComfyUI-Frame-Interpolation) | RIFE optical flow | Turn 24fps AI clips into silky 60fps or clean slow-mo |
 | 52 | [`neverbiasu/ComfyUI-SAM2`](https://github.com/neverbiasu/ComfyUI-SAM2) | Segment Anything 2 | Zero-shot temporal video rotoscoping, masking & object tracking |
 | 53 | [`kijai/ComfyUI-DepthAnythingV2`](https://github.com/kijai/ComfyUI-DepthAnythingV2) / [`yuvraj108c/ComfyUI-Video-Depth-Anything`](https://github.com/yuvraj108c/ComfyUI-Video-Depth-Anything) | Temporal depth maps | Drive ControlNet depth, parallax camera moves & 3D compositing |
-| 54 | [`gitroomhq/postiz-app`](https://github.com/gitroomhq/postiz-app) | Self-hosted via Docker | Self-hosted 24/7 social scheduler + analytics + MCP server |
+| 54 | [`gitroomhq/postiz-app`](https://github.com/gitroomhq/postiz-app) | Live at `https://postiz.example.com` | Self-hosted 24/7 social scheduler + analytics + MCP server |
 | 55 | [`Jakeschincariol/youtube-agent-skill`](https://github.com/Jakeschincariol/youtube-agent-skill) + [`yt-dlp/yt-dlp`](https://github.com/yt-dlp/yt-dlp) | MIT · Installed locally | Hook/title scoring (`hookscore.py`, `title.py`) + zero-API-key outlier scouting |
 
-*(Companion comedy structure cookbook: [justmates-51-episode-cookbook.md](https://github.com/benny-png/open-reels-engine/blob/main/playbooks/justmates-51-episode-cookbook.md) — empirically extracted from 51 viral episodes.)*
+*(Companion comedy structure cookbook: [justmates-51-episode-cookbook.md](file://~/context/justmates-51-episode-cookbook.md) — empirically extracted from 51 viral episodes.)*
 
 ---
 
@@ -113,8 +113,8 @@
 1. **Identity Lock Keyframe:** `FLUX.1` (`dev`/`schnell`) + **PS2/RenderWare LoRA** (`strength 0.7–1.0` from Civitai/Hugging Face) + **PuLID Flux** (or **Flux Kontext**) locking a single reference face with zero style pollution.
 2. **Animate:** Pass keyframe into `Kijai/ComfyUI-WanVideoWrapper` (**Wan 2.2** 14B/1.3B GGUF I2V) or `LTX-Video` with slow cutscene camera prompts.
 3. **Voice & Foley:** `Chatterbox` (MIT) / `Kokoro` deadpan voice + `MMAudio` ambient street SFX + `LivePortrait`/`MuseTalk` if extra lip-sync is needed.
-4. **Retro Finish:** Apply exact 9:16 FFmpeg filter preset from [ps2_prompt_templates.json](./ps2_prompt_templates.json) (`270×480` → `1080×1920`, 16-level `lutrgb`, `geq` scanlines, temporal `noise`, composite `eq`).
-5. **Story Structure:** Use [ps2-cutscene-ai-playbook.md](https://github.com/benny-png/open-reels-engine/blob/main/playbooks/ps2-cutscene-ai-playbook.md) (deadpan literal compliance + debate question CTA).
+4. **Retro Finish:** Apply exact 9:16 FFmpeg filter preset from [ps2_prompt_templates.json](file://./playbooks/ps2_prompt_templates.json) (`270×480` → `1080×1920`, 16-level `lutrgb`, `geq` scanlines, temporal `noise`, composite `eq`).
+5. **Story Structure:** Use [ps2-cutscene-ai-playbook.md](file://~/context/ps2-cutscene-ai-playbook.md) (deadpan literal compliance + debate question CTA).
 
 ### Recipe 3 — True 3D Retro Glitch Series (`$0` Pure 3D, Real Meshes Only)
 1. **Real 3D Assets:** Generate textured `.glb` character/props via `TRELLIS.2` or `Hunyuan3D-2` (NOT hand-coded primitive cubes!).
@@ -148,7 +148,7 @@
 |---|---|---|---|---|
 | **1** | **Vox / Johnny Harris Editorial 2D** | `HyperFrames 0.8.127` + GSAP + real photos/maps/receipts + `.hlbg` highlight sweeps + `Clash Display`/`Poppins` | Tech/AI news, Ecofy price-gap explainers, science breakdowns | Crisp magazine polish, zero amateur 3D look, renders 30s at 30 fps in `<2 min` |
 | **2** | **Text / Chat / Terminal Drama Skit** | `HyperFrames` `.phone2` titanium mockup + animated chat/receipt/terminal conflicts + voiceover + sharp Kenney/Mixkit SFX | AI fails, broker-vs-farmer drama, sci-fi "glitch log" stories | Ultra-high retention (conflict in frame 1), trivially templatable daily |
-| **3** | **Dark-Studio Tech/AI Explainers** | `@speedy_devv` dark grid + floating UI cards + animated diagrams + kinetic HTML captions + `countTo()` | AI tools, open-source builds, Rick & Morty / Marvel-style "what if" tech hooks | Proven live on YouTube Shorts & Instagram Reels |
+| **3** | **Dark-Studio Tech/AI Explainers** | `@speedy_devv` dark grid + floating UI cards + animated diagrams + kinetic HTML captions + `countTo()` | AI tools, open-source builds, Rick & Morty / Marvel-style "what if" tech hooks | Already proven live on `your_yt_channel` (`8spU0FlCCLg`) & `@your_ig_handle` (`DhfkPaupAZt`) |
 | **4** | **Viral Auto-Clipping + Native Captions** | `yt-dlp` outlier scout + `WhisperX` + `auto-editor` + `MediaPipe` 9:16 speaker pan + `AI-Youtube-Shorts-Generator` | IShowSpeed, podcast clips, trending IG/AI talks | Fastest path to daily volume and follower velocity at `$0` |
 
 *(Optional bonus for PS2/GTA-glitch & monkey/sci-fi meme vibes without 3D render cost: **2D parallax cutouts + CRT scanline/VHS/Bayer-dither FFmpeg shader + PS2 HUD overlay + pitched TTS** — instant `<30s` renders, zero Blender!)*
@@ -157,7 +157,7 @@
 
 ## Recipe 6 — `@reelsuniai` 49/49 Master Insights: `obsidian_stage` & `paper_roundup` (Updated 2026-12-28)
 
-Full **49/49** teardown (588 inspected frames, local Whisper transcripts, 194 extracted recipes): [reelsuniai_playbook.md](./reelsuniai_playbook.md) + [reelsuniai_all49_matrix.json](./reelsuniai_all49_matrix.json).
+Full **49/49** teardown (588 inspected frames, local Whisper transcripts, 194 extracted recipes): [reelsuniai_playbook.md](file://./playbooks/reelsuniai_playbook.md) + [reelsuniai_all49_matrix.json](file://./playbooks/reelsuniai_all49_matrix.json).
 
 - **Era 4 — `obsidian_stage` (`#01–#21`, 80.1% of all views = `5.16M / 6.44M`, `113K` median):** Ribbed obsidian spotlight stage + glossy floor reflections + top floating word-timed captions (`Instrument Serif Italic` inside `#3B82F6` Figma selection box + 4 white handles) + 6 beats (`hook_clash` → `angled_card` → `hero_tile` → `cable_dock` → `prompt_grid` → `ig_dm_cta`).
 - **Era 2 — `paper_roundup` (`#38–#45`, **`66.9K` median in `17.2s`**, `161K` max — `2.8×` better than Era 3 Blueprint Grid!):** Warm cream textured paper + `// 01 · section` monospace breadcrumbs + live `STARS` / `STEP X/4` counter + 4 stacked Paid-to-OSS cards stamped `PAID` with animated cursor clicking `CANCEL` → revealing free GitHub repo & verified star count.
@@ -165,3 +165,13 @@ Full **49/49** teardown (588 inspected frames, local Whisper transcripts, 194 ex
   `Jakeschincariol/instagram-agent-skill` (14.7K★), `greensock/gsap-skills` (20.6K★), `iart-ai/motion-skills` (3.9K★), `pbakaus/impeccable` (132K★), `Jakeschincariol/youtube-agent-skill` (12.3K★), `pedrambuilds/youtube-agent-skill`, **`Moh4696/cinematic-skill`** (2.4K★, MIT documentary camera-move skill), **`mromidev/claude-animated-shorts`** (8.0K★, MIT 2D-in-3D shorts skill).
 - **Additional Verified Open-Source Repos Added From Posts #01–#49:**
   `debpalash/VoiceStudio` (137K★, AGPL-3.0, local cloning + 646-lang dubbing + MCP), `harry0703/MoneyPrinterTurbo` (151K★, MIT), `anomalyco/opencode` (237K★, MIT), `thedotmack/claude-mem` (124K★, Apache-2.0), `calesthio/OpenMontage` (91.6K★, AGPL-3.0), `tashfeenahmed/freellmapi` (70.1K★, MIT, Docker free LLM aggregator), `Crosstalk-Solutions/project-nomad` (46.3K★, Apache-2.0), `h4ckf0r0day/obscura` (45.9K★, Apache-2.0, Rust/V8 MCP browser), `Anil-matcha/Open-Generative-AI` (40.5K★, MIT), `google/elephant-goldfish-model` (28.6K★, Apache-2.0), `magnitudedev/magnitude` (25.9K★, Apache-2.0), `ersinkoc/phonebox` (20.6K★, MIT), `mutonby/openshorts` (10.9K★, MIT), `codeWithNitish01/OpenUltron` (5.9K★, Apache-2.0), `FujiwaraChoki/supoclip` (4.7K★), `Gamer92000/echo-dot-assist` (4.4K★, MIT), `neuregex/freefield` (2.5K★, MIT).
+
+---
+
+## Update (2026-12-29): 11 YouTube Workflows + `@tuskanderrore` 386K-Like Formula + Kokoro ONNX `$0` Voice
+
+- **Full dossiers:** `playbooks/youtube_11_workflows_master.md` (11/11 verbatim transcripts, 182K chars via YouTube UI + NotebookLM, incl. Hindi & Portuguese) and `playbooks/tuskanderrore_playbook.md` (5/5 Reels, **5,640 followers in 5 posts**, Elephant `DhcBIlyR6Ec` **385,772 likes in 3 days**).
+- **Breakout Formula (`but -> so` Build-and-Fail Chain):** Naked clay/prototype -> physical failure every 4–5s -> visible fix -> diagnostic cutaway (X-ray / thermal / counter / sonar) -> crisis callback reusing an early fix -> signature closing reveal (*"You just built a [X]. Too bad, someone beat you to it."*).
+- **Voice Realism (`$0` Unlimited):** Local **Kokoro-ONNX v1.0 int8** (`89 MB`, `intra_op_num_threads=4`, **`RTF 0.91`**, 54 voices) + optional `gemini-2.5-flash-preview-tts` Free Tier + `edge-tts` fallback, with `faster-whisper` word-level token alignment.
+- **New Open-Source Skills (local reference):** `WinkLore/cartoon-shorts-kit` (MIT G-list), `kelano86/style-short` (MIT), `lferreira457/threejs-psx-shader` (MIT PS1/PS2 vertex-snap/affine-UV/dither), `JuneYaooo/rea-video`, `bradautomates/claude-video`, `CloudAI-X/threejs-skills`, `AustinZ21/cinematic-skills`, `99phx/RickClips-Style`.
+

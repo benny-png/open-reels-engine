@@ -13,6 +13,8 @@ sync, Kenney/Mixkit SFX, and two-pass -14 LUFS / -1.5 dBTP mastering:
                       Figma-boxed word-timed captions + 6 luxury beats (@reelsuniai Era 4)
   6. paper_roundup  — Warm cream paper + // 01 monospace breadcrumbs + live STARS/STEP
                       counter + 4 Paid-to-OSS cards with cursor clicking CANCEL (@reelsuniai Era 2)
+  7. story_explainer — 2D-in-3D thick plum-ink parallax cartoon world + X-ray/thermal/blueprint
+                       diagnostics + counter badges + safe-zone captions (@tuskanderrore + Rick's Clips)
 
 Works identically on local Node 22 (npx hyperframes@0.8.127) and inside Docker VPS
 (globally installed `hyperframes` binary).
@@ -35,7 +37,7 @@ from tts import synthesize_beat
 
 ROOT = Path(__file__).resolve().parent
 ASSETS = ROOT / "assets"
-NODE22_BIN = os.environ.get("NODE22_BIN", "")
+NODE22_BIN = "/usr/local/bin"
 HYPERFRAMES_VERSION = "0.8.127"
 LEAD_IN = 0.14
 BEAT_GAP = 0.20
@@ -1281,7 +1283,7 @@ def build_obsidian_stage_html(spec: dict[str, Any], beat_metas: list[dict[str, A
     ]
 
     # Beat 5: Dark IG Comment + DM CTA
-    ig_handle = od.get("ig_handle", "your_handle")
+    ig_handle = od.get("ig_handle", "your_ig_handle")
     ig_dm_title = od.get("dm_title", "Sent to your DMs")
     ig_dm_sub = od.get("dm_sub", "All GitHub links + ready setup guide.")
     ig_dm_link = od.get("dm_link", "github.com/benny-png/open-reels-engine")
@@ -1937,6 +1939,384 @@ window.__timelines["main"] = tl;
     return total_dur
 
 
+def _story_svg_backdrop(scene: str, light: str, uid: int = 0) -> str:
+    """Layered illustrated SVG world (sky + clouds + horizon haze + midground prop + foreground)."""
+    pal = {
+        "day":    ("#3e7fd2", "#8fb7e8", "#b8d0ec", "#6fa66a", "#4e8050", "#2f5734", "#f8f4e3"),
+        "golden": ("#4d4776", "#d48973", "#ffc47c", "#7f6356", "#59434d", "#342736", "#ffcf9e"),
+        "midnight": ("#0d152c", "#1e2c52", "#32467a", "#263656", "#1a2540", "#10182b", "#eef4ff"),
+        "alert":  ("#2a0f18", "#66202e", "#a83c38", "#5b2f35", "#3c1d24", "#241016", "#ffd38a"),
+    }.get(light, ("#3e7fd2", "#8fb7e8", "#b8d0ec", "#6fa66a", "#4e8050", "#2f5734", "#f8f4e3"))
+    sky_top, sky_mid, sky_hor, hill_far, hill_mid, fg_col, sun_col = pal
+    sky_id = f"sgSky_{uid}"
+    ocean_id = f"sgOcean_{uid}"
+    # Atmospheric prop silhouettes per scene (positioned above hill_mid/fg_col so clearly visible)
+    props = {
+        "bridge": """
+          <path d="M-40 1090 Q540 1065 1120 1090 L1120 1940 L-40 1940 Z" fill="#35689e" opacity="0.90"/>
+          <path d="M0 1165 Q270 1148 540 1165 T1080 1165" fill="none" stroke="#b8d9f8" stroke-width="5" opacity="0.50"/>
+          <rect x="92" y="810" width="48" height="310" rx="6" fill="#5e524c" stroke="#241726" stroke-width="6"/>
+          <rect x="940" y="810" width="48" height="310" rx="6" fill="#5e524c" stroke="#241726" stroke-width="6"/>
+          <path d="M116 822 Q540 1045 964 822" fill="none" stroke="#2b262d" stroke-width="10"/>
+          <line x1="230" y1="882" x2="230" y2="1032" stroke="#2b262d" stroke-width="5"/>
+          <line x1="380" y1="926" x2="380" y2="1032" stroke="#2b262d" stroke-width="5"/>
+          <line x1="540" y1="940" x2="540" y2="1032" stroke="#2b262d" stroke-width="5"/>
+          <line x1="700" y1="926" x2="700" y2="1032" stroke="#2b262d" stroke-width="5"/>
+          <line x1="850" y1="882" x2="850" y2="1032" stroke="#2b262d" stroke-width="5"/>
+          <rect x="-20" y="1024" width="1120" height="38" fill="#c49456" stroke="#241726" stroke-width="6"/>
+        """,
+        "city": """
+          <rect x="60" y="720" width="150" height="530" fill="#6f7e99" stroke="#241726" stroke-width="6"/>
+          <rect x="235" y="590" width="170" height="660" fill="#5a6882" stroke="#241726" stroke-width="6"/>
+          <rect x="680" y="650" width="180" height="600" fill="#65738c" stroke="#241726" stroke-width="6"/>
+          <rect x="880" y="770" width="160" height="480" fill="#7c8aa3" stroke="#241726" stroke-width="6"/>
+          <g fill="#ffe89c" opacity="0.65">
+            <rect x="275" y="640" width="26" height="34" rx="4"/><rect x="335" y="640" width="26" height="34" rx="4"/>
+            <rect x="275" y="710" width="26" height="34" rx="4"/><rect x="335" y="710" width="26" height="34" rx="4"/>
+            <rect x="720" y="700" width="28" height="36" rx="4"/><rect x="780" y="700" width="28" height="36" rx="4"/>
+          </g>
+        """,
+        "lab": """
+          <rect x="0" y="1090" width="1080" height="830" fill="#4f5666" stroke="#241726" stroke-width="6"/>
+          <rect x="80" y="690" width="920" height="350" rx="18" fill="#dbe6f2" stroke="#241726" stroke-width="6" opacity="0.88"/>
+          <g stroke="#9ab0c7" stroke-width="2" opacity="0.65">
+            <line x1="80" y1="770" x2="1000" y2="770"/><line x1="80" y1="860" x2="1000" y2="860"/><line x1="80" y1="950" x2="1000" y2="950"/>
+            <line x1="280" y1="690" x2="280" y2="1040"/><line x1="540" y1="690" x2="540" y2="1040"/><line x1="800" y1="690" x2="800" y2="1040"/>
+          </g>
+          <rect x="-20" y="1145" width="1120" height="44" fill="#d0c6b5" stroke="#241726" stroke-width="6"/>
+        """,
+        "ocean": f"""
+          <rect x="0" y="0" width="1080" height="1920" fill="url(#{ocean_id})" opacity="0.82"/>
+          <g stroke="#9ee9ff" stroke-width="3" opacity="0.22">
+            <polygon points="180,0 320,0 520,1100 60,1100" fill="#84dbff" opacity="0.16"/>
+            <polygon points="620,0 790,0 960,1100 500,1100" fill="#84dbff" opacity="0.14"/>
+          </g>
+          <circle cx="210" cy="480" r="14" fill="none" stroke="#d8f5ff" stroke-width="4" opacity="0.5"/>
+          <circle cx="830" cy="640" r="20" fill="none" stroke="#d8f5ff" stroke-width="4" opacity="0.45"/>
+          <circle cx="760" cy="430" r="9" fill="none" stroke="#d8f5ff" stroke-width="3" opacity="0.45"/>
+        """,
+        "space": """
+          <g fill="#ffffff" opacity="0.82">
+            <circle cx="110" cy="240" r="3"/><circle cx="280" cy="180" r="2.2"/><circle cx="490" cy="290" r="3.2"/>
+            <circle cx="760" cy="210" r="2.5"/><circle cx="940" cy="340" r="3.5"/><circle cx="160" cy="520" r="2.2"/>
+            <circle cx="890" cy="560" r="2.8"/><circle cx="640" cy="420" r="2"/><circle cx="380" cy="460" r="2.5"/>
+          </g>
+          <circle cx="860" cy="380" r="115" fill="#d96b43" stroke="#241726" stroke-width="6"/>
+          <ellipse cx="830" cy="355" rx="34" ry="18" fill="#c15532" opacity="0.65"/>
+          <ellipse cx="895" cy="420" rx="22" ry="12" fill="#c15532" opacity="0.55"/>
+        """,
+        "vault": """
+          <rect x="60" y="640" width="960" height="620" rx="24" fill="#465261" stroke="#241726" stroke-width="6"/>
+          <circle cx="540" cy="950" r="210" fill="#8292a3" stroke="#241726" stroke-width="8"/>
+          <circle cx="540" cy="950" r="158" fill="#5e6b78" stroke="#241726" stroke-width="6"/>
+          <g stroke="#241726" stroke-width="10">
+            <line x1="540" y1="795" x2="540" y2="1105"/><line x1="385" y1="950" x2="695" y2="950"/>
+          </g>
+          <circle cx="540" cy="950" r="34" fill="#e6b95c" stroke="#241726" stroke-width="6"/>
+        """,
+        "savanna": """
+          <ellipse cx="200" cy="960" rx="145" ry="34" fill="#496e3b" stroke="#241726" stroke-width="5"/>
+          <rect x="188" y="960" width="24" height="190" fill="#5c4033" stroke="#241726" stroke-width="5"/>
+          <ellipse cx="885" cy="990" rx="125" ry="28" fill="#4f7540" stroke="#241726" stroke-width="5"/>
+          <rect x="875" y="990" width="20" height="170" fill="#5c4033" stroke="#241726" stroke-width="5"/>
+        """,
+    }.get(scene, "")
+    return f"""
+    <svg class="world-svg" viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <linearGradient id="{sky_id}" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="{sky_top}"/>
+          <stop offset="52%" stop-color="{sky_mid}"/>
+          <stop offset="100%" stop-color="{sky_hor}"/>
+        </linearGradient>
+        <linearGradient id="{ocean_id}" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#1e6f8c"/>
+          <stop offset="55%" stop-color="#0b3a55"/>
+          <stop offset="100%" stop-color="#041826"/>
+        </linearGradient>
+      </defs>
+      <rect width="1080" height="1920" fill="url(#{sky_id})"/>
+      <circle cx="830" cy="310" r="95" fill="{sun_col}" opacity="0.88"/>
+      <circle cx="830" cy="310" r="155" fill="{sun_col}" opacity="0.18"/>
+      <g class="cloud-layer" fill="#ffffff" opacity="0.76">
+        <ellipse cx="190" cy="330" rx="115" ry="42"/><ellipse cx="265" cy="315" rx="78" ry="38"/><ellipse cx="135" cy="340" rx="64" ry="28"/>
+        <ellipse cx="760" cy="490" rx="135" ry="44"/><ellipse cx="845" cy="472" rx="85" ry="38"/>
+      </g>
+      <path d="M-80 960 Q220 820 540 910 T1160 870 L1160 1940 L-80 1940 Z" fill="{hill_far}" stroke="#241726" stroke-width="5" opacity="0.92"/>
+      {props}
+      <path d="M-80 1215 Q260 1165 540 1205 T1160 1180 L1160 1940 L-80 1940 Z" fill="{hill_mid}" stroke="#241726" stroke-width="6"/>
+      <path d="M-80 1455 Q320 1405 680 1465 T1160 1435 L1160 1940 L-80 1940 Z" fill="{fg_col}" opacity="0.88"/>
+    </svg>"""
+
+
+def _story_bean_char(uid: str, expr: str = "neutral", coat: str = "#d95d4c", skin: str = "#f5d6bd", hat: str = "none", scale: float = 1.0) -> str:
+    """Original plum-ink (#241726) bean-head 2D-in-3D cartoon SVG character (h/w=0.94, planted feet)."""
+    ink = "#241726"
+    mouth = {
+        "neutral": f'<path d="M126 176 Q150 183 174 176" fill="none" stroke="{ink}" stroke-width="7" stroke-linecap="round"/>',
+        "smug":    f'<path d="M124 176 Q156 194 180 168" fill="none" stroke="{ink}" stroke-width="7" stroke-linecap="round"/>',
+        "shocked": f'<ellipse cx="150" cy="180" rx="18" ry="22" fill="#5e1f2d" stroke="{ink}" stroke-width="6"/>',
+        "panic":   f'<path d="M122 184 Q150 164 178 184 Q150 198 122 184 Z" fill="#5e1f2d" stroke="{ink}" stroke-width="6"/>',
+        "angry":   f'<path d="M124 186 Q150 168 176 186" fill="none" stroke="{ink}" stroke-width="7" stroke-linecap="round"/>',
+        "deadpan": f'<line x1="126" y1="178" x2="174" y2="178" stroke="{ink}" stroke-width="7" stroke-linecap="round"/>',
+        "eureka":  f'<path d="M120 168 Q150 206 180 168 Z" fill="#ffffff" stroke="{ink}" stroke-width="6"/>',
+    }.get(expr, f'<line x1="128" y1="178" x2="172" y2="178" stroke="{ink}" stroke-width="7" stroke-linecap="round"/>')
+    brows = {
+        "angry":   f'<path d="M108 112 L138 126" stroke="{ink}" stroke-width="7" stroke-linecap="round"/><path d="M192 112 L162 126" stroke="{ink}" stroke-width="7" stroke-linecap="round"/>',
+        "shocked": f'<path d="M108 106 Q124 94 140 106" fill="none" stroke="{ink}" stroke-width="6" stroke-linecap="round"/><path d="M160 106 Q176 94 192 106" fill="none" stroke="{ink}" stroke-width="6" stroke-linecap="round"/>',
+        "panic":   f'<path d="M108 108 L138 96" stroke="{ink}" stroke-width="7" stroke-linecap="round"/><path d="M192 108 L162 96" stroke="{ink}" stroke-width="7" stroke-linecap="round"/>',
+        "smug":    f'<path d="M108 120 L138 120" stroke="{ink}" stroke-width="6" stroke-linecap="round"/><path d="M160 118 Q176 104 192 114" fill="none" stroke="{ink}" stroke-width="6" stroke-linecap="round"/>',
+    }.get(expr, f'<path d="M112 118 Q126 112 138 118" fill="none" stroke="{ink}" stroke-width="5" stroke-linecap="round"/><path d="M162 118 Q174 112 188 118" fill="none" stroke="{ink}" stroke-width="5" stroke-linecap="round"/>')
+    eye_r = "11" if expr in ("shocked", "panic") else "8.5"
+    hat_svg = {
+        "soldier":  f'<path d="M84 92 L92 32 L208 32 L216 92 Z" fill="#2c3340" stroke="{ink}" stroke-width="7"/><rect x="76" y="84" width="148" height="16" rx="6" fill="#d9a84e" stroke="{ink}" stroke-width="6"/>',
+        "engineer": f'<path d="M74 96 C74 42 226 42 226 96 Z" fill="#f5c443" stroke="{ink}" stroke-width="7"/><rect x="64" y="88" width="172" height="16" rx="8" fill="#e0a922" stroke="{ink}" stroke-width="6"/>',
+        "scientist": f'<path d="M80 94 C78 36 168 20 218 82 Z" fill="#5e4b3c" stroke="{ink}" stroke-width="6"/>',
+        "founder":  f'<path d="M82 90 Q150 40 218 90 Q190 74 150 78 Q110 74 82 90 Z" fill="#3a2f2d" stroke="{ink}" stroke-width="6"/>',
+        "explorer": f'<ellipse cx="150" cy="88" rx="92" ry="16" fill="#c79e61" stroke="{ink}" stroke-width="6"/><path d="M98 86 C100 44 200 44 202 86 Z" fill="#b3884d" stroke="{ink}" stroke-width="6"/>',
+    }.get(hat, "")
+    return f"""
+    <svg id="{uid}" class="bean-char" viewBox="0 0 300 460" style="transform:scale({scale:.3f})">
+      <ellipse cx="150" cy="436" rx="74" ry="16" fill="rgba(24,18,30,0.42)"/>
+      <!-- Stick legs planted -->
+      <line x1="126" y1="322" x2="116" y2="424" stroke="{ink}" stroke-width="14" stroke-linecap="round"/>
+      <line x1="174" y1="322" x2="184" y2="424" stroke="{ink}" stroke-width="14" stroke-linecap="round"/>
+      <ellipse cx="106" cy="428" rx="22" ry="10" fill="{ink}"/>
+      <ellipse cx="194" cy="428" rx="22" ry="10" fill="{ink}"/>
+      <!-- Torso / coat -->
+      <path d="M98 228 Q150 214 202 228 L212 332 Q150 348 88 332 Z" fill="{coat}" stroke="{ink}" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M142 226 L150 264 L158 226" fill="#ffffff" stroke="{ink}" stroke-width="4" opacity="0.88"/>
+      <!-- Arms -->
+      <path class="arm-l" d="M100 244 Q62 280 70 326" fill="none" stroke="{ink}" stroke-width="13" stroke-linecap="round"/>
+      <circle cx="70" cy="328" r="11" fill="{ink}"/>
+      <path class="arm-r" d="M200 244 Q244 274 238 318" fill="none" stroke="{ink}" stroke-width="13" stroke-linecap="round"/>
+      <circle cx="238" cy="320" r="11" fill="{ink}"/>
+      <!-- Bean head (h/w ~0.94, plum ink) -->
+      <path d="M76 144 C76 76 224 72 224 144 C224 206 188 222 150 222 C112 222 76 206 76 144 Z" fill="{skin}" stroke="{ink}" stroke-width="8"/>
+      {brows}
+      <g class="eyes-g">
+        <circle cx="125" cy="146" r="{eye_r}" fill="{ink}"/>
+        <circle cx="175" cy="146" r="{eye_r}" fill="{ink}"/>
+      </g>
+      <g class="mouth-g">{mouth}</g>
+      {hat_svg}
+    </svg>"""
+
+
+def _story_cutaway_svg(kind: str) -> str:
+    """Clean animated blueprint/X-ray icon diagram for the mechanism cutaway card."""
+    return {
+        "resonance": """<svg viewBox="0 0 260 110"><path d="M10 60 Q45 12 80 60 T150 60 T220 60 L250 60" fill="none" stroke="#63e6ff" stroke-width="6" stroke-linecap="round"/><path d="M10 60 Q45 96 80 60 T150 60 T220 60" fill="none" stroke="#ffd65a" stroke-width="3" stroke-dasharray="8 6" opacity="0.8"/></svg>""",
+        "honeycomb": """<svg viewBox="0 0 260 110" fill="none" stroke="#63e6ff" stroke-width="4"><polygon points="60,25 84,12 108,25 108,52 84,65 60,52"/><polygon points="108,25 132,12 156,25 156,52 132,65 108,52"/><polygon points="84,65 108,52 132,65 132,92 108,105 84,92"/><polygon points="132,65 156,52 180,65 180,92 156,105 132,92" stroke="#ffd65a"/></svg>""",
+        "orbit":     """<svg viewBox="0 0 260 110" fill="none"><ellipse cx="130" cy="58" rx="108" ry="34" stroke="#63e6ff" stroke-width="4" stroke-dasharray="9 6"/><circle cx="130" cy="58" r="22" fill="#d96b43" stroke="#ffffff" stroke-width="3"/><circle cx="222" cy="40" r="9" fill="#ffd65a"/></svg>""",
+        "dopamine":  """<svg viewBox="0 0 260 110" fill="none"><polyline points="14,88 64,74 106,80 150,24 198,64 246,16" stroke="#ffd65a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="150" cy="24" r="9" fill="#63e6ff"/><circle cx="246" cy="16" r="9" fill="#ff6b6b"/></svg>""",
+        "vault":     """<svg viewBox="0 0 260 110" fill="none"><rect x="78" y="42" width="104" height="58" rx="12" stroke="#63e6ff" stroke-width="5"/><path d="M98 42 V28 A32 32 0 0 1 162 28 V42" stroke="#ffd65a" stroke-width="5"/><circle cx="130" cy="70" r="10" fill="#ffd65a"/></svg>""",
+        "gear":      """<svg viewBox="0 0 260 110" fill="none"><circle cx="98" cy="56" r="32" stroke="#63e6ff" stroke-width="7" stroke-dasharray="14 8"/><circle cx="164" cy="56" r="24" stroke="#ffd65a" stroke-width="7" stroke-dasharray="10 7"/></svg>""",
+    }.get(kind, """<svg viewBox="0 0 260 110" fill="none"><line x1="20" y1="84" x2="240" y2="26" stroke="#63e6ff" stroke-width="6" stroke-linecap="round"/><circle cx="220" cy="31" r="10" fill="#ffd65a"/></svg>""")
+
+
+def _esc(s: Any) -> str:
+    return html.escape(str(s), quote=True)
+
+
+def build_story_explainer_html(spec: dict[str, Any], beat_metas: list[dict[str, Any]], comp_dir: Path) -> float:
+    """7th template: 2D-in-3D thick-ink parallax story explainer + X-ray/stat diagnostics (@tuskanderrore + Rick's Clips)."""
+    esc = _esc
+    copy_base_assets(comp_dir)
+    starts, ends, total_dur = compute_timings(beat_metas)
+    sd = spec.get("story_data") or {}
+    default_scene = str(sd.get("scene", "bridge"))
+    default_light = str(sd.get("light", "day"))
+    hero_coat = str(sd.get("hero_coat", "#d95d4c"))
+    hero_hat = str(sd.get("hero_hat", "engineer"))
+    rival_coat = str(sd.get("rival_coat", "#3b6ea5"))
+    rival_hat = str(sd.get("rival_hat", "none"))
+    title_badge = str(sd.get("series_tag", spec.get("topic", "EXPLAINER")))
+
+    sfx_events: list[tuple[str, float, float]] = [("whoosh-fast-transition.mp3", 0.0, 0.28)]
+    beat_blocks: list[str] = []
+    cap_blocks: list[str] = []
+    tl_lines: list[str] = []
+    n_beats = len(spec["beats"])
+
+    for bi, (beat, meta, st, en) in enumerate(zip(spec["beats"], beat_metas, starts, ends)):
+        b_scene = str(beat.get("scene") or default_scene)
+        b_light = str(beat.get("light") or default_light)
+        mode = str(beat.get("mode") or "normal").lower()  # normal|xray|thermal|crisis|reveal|blueprint
+        expr = str(beat.get("expr") or ("shocked" if bi == 0 else "neutral"))
+        tag = str(beat.get("tag") or ("HOOK" if bi == 0 else ("FIX" if "so" in beat["voiceover"].lower()[:18] else f"STEP {bi+1}")))
+        stat = str(beat.get("stat") or "").strip()
+        stat_label = str(beat.get("stat_label") or "").strip()
+        cut_title = str(beat.get("cutaway_title") or "").strip()
+        cut_sub = str(beat.get("cutaway_sub") or "").strip()
+        cut_icon = str(beat.get("cutaway_icon") or "gear")
+        two_chars = bool(beat.get("two_chars", False))
+        rival_expr = str(beat.get("rival_expr") or "smug")
+        headline = str(beat.get("headline") or "").strip()
+
+        dur = max(0.3, en - st)
+        if bi > 0:
+            if mode in ("crisis", "impact"):
+                sfx_events.append(("whoosh-impact.mp3", max(0.0, st - 0.04), 0.34))
+            elif mode == "reveal":
+                sfx_events.append(("confirmation_001.ogg", max(0.0, st + 0.05), 0.30))
+            elif mode in ("xray", "thermal", "blueprint"):
+                sfx_events.append(("select_002.ogg", max(0.0, st), 0.22))
+            else:
+                sfx_events.append(("light-pop-whoosh.mp3", max(0.0, st - 0.03), 0.20))
+
+        # Overlay FX tint per diagnostic mode
+        mode_cls = f"mode-{mode}"
+        tag_color = {
+            "HOOK": "#ffd65a", "BUT": "#ff6b6b", "PROBLEM": "#ff6b6b", "CRISIS": "#ff5454",
+            "SO": "#63e6ff", "FIX": "#59e0a6", "X-RAY": "#63e6ff", "THERMAL": "#ff8e53",
+            "REVEAL": "#ffd65a", "CALLBACK": "#ffd65a",
+        }.get(tag.upper().split()[0], "#ffd65a")
+
+        stat_html = ""
+        if stat:
+            stat_html = f'<div class="stat-pill" id="sp{bi}"><div class="stat-val">{esc(stat)}</div>' + (f'<div class="stat-lbl">{esc(stat_label)}</div>' if stat_label else "") + "</div>"
+
+        cut_html = ""
+        if cut_title:
+            cut_cls = "cut-card centered" if not stat else "cut-card"
+            cut_html = (
+                f'<div class="{cut_cls}" id="cc{bi}">'
+                f'<div class="cut-eyebrow">{esc(mode.upper() if mode != "normal" else "INSIDE VIEW")}</div>'
+                f'<div class="cut-diag">{_story_cutaway_svg(cut_icon)}</div>'
+                f'<div class="cut-title">{esc(cut_title)}</div>'
+                + (f'<div class="cut-sub">{esc(cut_sub)}</div>' if cut_sub else "")
+                + "</div>"
+            )
+
+        headline_html = f'<div class="beat-hl" id="hl{bi}">{esc(headline)}</div>' if headline else ""
+        rival_html = _story_bean_char(f"rv{bi}", rival_expr, coat=rival_coat, hat=rival_hat, scale=0.86) if two_chars else ""
+
+        beat_blocks.append(f"""
+        <div class="sbeat {mode_cls}" id="sb{bi}" style="opacity:0;z-index:{bi+1}">
+          {_story_svg_backdrop(b_scene, b_light, uid=bi)}
+          <div class="diag-fx"></div>
+          <div class="tag-pill" style="border-color:{tag_color};color:{tag_color}">{esc(tag)}</div>
+          {headline_html}
+          {stat_html}
+          {cut_html}
+          <div class="stage-chars {'pair' if two_chars else 'solo'}" id="ch{bi}">
+            {_story_bean_char(f"hr{bi}", expr, coat=hero_coat, hat=hero_hat, scale=0.98 if not two_chars else 0.90)}
+            {rival_html}
+          </div>
+        </div>""")
+
+        # Word-synced safe-zone captions (~71% down, exact @tuskanderrore style)
+        chunks = group_chunks(meta["words"], max_words=3, max_chars=20)
+        for ci, ch in enumerate(chunks):
+            c_st = st + ch[0]["start"]
+            c_en = st + (chunks[ci + 1][0]["start"] if ci + 1 < len(chunks) else max(ch[-1]["end"] + 0.14, meta["duration"]))
+            spans = " ".join(f'<span class="cw" id="cw{bi}_{ci}_{wi}">{esc(w["text"])}</span>' for wi, w in enumerate(ch))
+            cap_blocks.append(f'<div class="scap" id="sc{bi}_{ci}" style="opacity:0">{spans}</div>')
+            tl_lines.append(f'tl.set("#sc{bi}_{ci}",{{opacity:1}},{c_st:.3f});')
+            tl_lines.append(f'tl.set("#sc{bi}_{ci}",{{opacity:0}},{min(total_dur, c_en):.3f});')
+            for wi, w in enumerate(ch):
+                ws = st + w["start"]
+                we = st + max(w["end"], w["start"] + 0.08)
+                tl_lines.append(f'tl.to("#cw{bi}_{ci}_{wi}",{{color:"#ffd65a",scale:1.10,duration:0.06}},{ws:.3f});')
+                tl_lines.append(f'tl.to("#cw{bi}_{ci}_{wi}",{{color:"#ffffff",scale:1.0,duration:0.08}},{we:.3f});')
+
+        # Beat visibility + continuous creeping push-in zoom (NO static holds!)
+        tl_lines.append(f'tl.set("#sb{bi}",{{opacity:1}},{st:.3f});')
+        tl_lines.append(f'tl.fromTo("#sb{bi} .world-svg",{{scale:1.0}},{{scale:1.075,duration:{dur:.3f},ease:"none"}},{st:.3f});')
+        tl_lines.append(f'tl.fromTo("#sb{bi} .cloud-layer",{{x:0}},{{x:{-42 if bi % 2 == 0 else 42},duration:{dur:.3f},ease:"none"}},{st:.3f});')
+        tl_lines.append(f'tl.fromTo("#ch{bi}",{{y:28,scale:0.92}},{{y:0,scale:1.0,duration:0.28,ease:"back.out(2.0)"}},{st:.3f});')
+        # Subtle breathing motion
+        tl_lines.append(f'tl.to("#hr{bi}",{{y:-6,duration:{max(0.45, dur/4):.3f},yoyo:true,repeat:{max(1, int(dur/0.9)-1)},ease:"sine.inOut"}},{st+0.25:.3f});')
+        if stat:
+            tl_lines.append(f'tl.fromTo("#sp{bi}",{{scale:0.45,opacity:0,y:-18}},{{scale:1,opacity:1,y:0,duration:0.30,ease:"back.out(2.3)"}},{st+0.12:.3f});')
+        if cut_title:
+            tl_lines.append(f'tl.fromTo("#cc{bi}",{{opacity:0,y:40,scale:0.93}},{{opacity:1,y:0,scale:1,duration:0.34,ease:"power3.out"}},{st+0.16:.3f});')
+        if headline:
+            tl_lines.append(f'tl.fromTo("#hl{bi}",{{opacity:0,y:22}},{{opacity:1,y:0,duration:0.26,ease:"power2.out"}},{st+0.06:.3f});')
+        # Hook impact flash (immediateRender:false prevents washing out t=0!)
+        if bi == 0:
+            tl_lines.append('tl.set("#flash",{opacity:0},0);')
+            tl_lines.append(f'tl.fromTo("#flash",{{opacity:0.86}},{{opacity:0,duration:0.20,ease:"power2.out",immediateRender:false}},{en-0.06:.3f});')
+        # Crisis 7-frame decaying flip-shake on #cam
+        if mode in ("crisis", "impact"):
+            for fi, amp in enumerate((18, -14, 11, -8, 6, -4, 2)):
+                tl_lines.append(f'tl.set("#cam",{{x:{amp},y:{int(amp*0.35)}}},{st + 0.08 + fi/30.0:.3f});')
+            tl_lines.append(f'tl.set("#cam",{{x:0,y:0}},{st + 0.08 + 7/30.0:.3f});')
+        # Hide previous beat right when next starts
+        if bi < n_beats - 1:
+            tl_lines.append(f'tl.set("#sb{bi}",{{opacity:0}},{ends[bi]:.3f});')
+
+    # Top progress bar sweep
+    tl_lines.append(f'tl.fromTo("#pfill",{{scaleX:0}},{{scaleX:1,duration:{total_dur:.3f},ease:"none"}},0);')
+
+    out_wav = comp_dir / "a" / "mix.wav"
+    build_audio_master(beat_metas, starts, sfx_events, total_dur, out_wav, dark_bed=False)
+
+    page_html = f"""<!doctype html>
+<html><head><meta charset="utf-8"><style>
+@font-face {{ font-family:'SpaceGrotesk'; src:url('a/fonts/SpaceGrotesk.ttf'); font-weight:700; }}
+@font-face {{ font-family:'Inter'; src:url('a/fonts/Inter-Variable.ttf'); font-weight:100 900; }}
+@font-face {{ font-family:'JetBrains'; src:url('a/fonts/JetBrainsMono-Variable.ttf'); font-weight:400 800; }}
+* {{ box-sizing:border-box; margin:0; padding:0; }}
+html, body {{ width:1080px; height:1920px; overflow:hidden; background:#141824; font-family:'Inter',sans-serif; }}
+#root {{ position:relative; width:1080px; height:1920px; overflow:hidden; }}
+#cam {{ position:absolute; inset:0; width:1080px; height:1920px; }}
+.sbeat {{ position:absolute; inset:0; width:1080px; height:1920px; overflow:hidden; }}
+.world-svg {{ position:absolute; inset:0; width:1080px; height:1920px; transform-origin:540px 1040px; }}
+.diag-fx {{ position:absolute; inset:0; pointer-events:none; }}
+.mode-xray .diag-fx {{ background:radial-gradient(circle at 50% 44%, rgba(20,90,130,0.42), rgba(7,22,42,0.82)); }}
+.mode-thermal .diag-fx {{ background:linear-gradient(180deg, rgba(64,12,92,0.52), rgba(214,68,48,0.40) 58%, rgba(255,190,64,0.28)); mix-blend-mode:multiply; }}
+.mode-blueprint .diag-fx {{ background:rgba(12,38,74,0.62); background-image:linear-gradient(rgba(99,230,255,0.14) 1px,transparent 1px),linear-gradient(90deg,rgba(99,230,255,0.14) 1px,transparent 1px); background-size:48px 48px; }}
+.mode-crisis .diag-fx {{ box-shadow:inset 0 0 180px rgba(255,40,40,0.55); }}
+.top-rail {{ position:absolute; top:86px; left:68px; right:68px; z-index:40; display:flex; flex-direction:column; gap:14px; }}
+.series-lbl {{ font-family:'JetBrains',monospace; font-size:24px; font-weight:700; letter-spacing:3px; color:#fff; text-shadow:0 3px 10px rgba(0,0,0,0.65); text-transform:uppercase; }}
+.pbar {{ width:100%; height:10px; border-radius:99px; background:rgba(24,18,30,0.48); overflow:hidden; border:2px solid rgba(255,255,255,0.35); }}
+#pfill {{ width:100%; height:100%; background:#ffd65a; transform-origin:0 50%; transform:scaleX(0); }}
+.tag-pill {{ position:absolute; top:168px; left:68px; z-index:20; font-family:'JetBrains',monospace; font-size:26px; font-weight:800; letter-spacing:2px; padding:12px 24px; border-radius:999px; background:rgba(24,18,30,0.82); border:3px solid #ffd65a; text-transform:uppercase; }}
+.beat-hl {{ position:absolute; top:250px; left:68px; right:68px; z-index:20; font-family:'SpaceGrotesk',sans-serif; font-size:58px; line-height:1.08; font-weight:700; color:#fff; -webkit-text-stroke:9px #241726; paint-order:stroke fill; text-shadow:0 6px 0 #241726, 0 10px 24px rgba(0,0,0,0.45); }}
+.stat-pill {{ position:absolute; top:384px; right:68px; z-index:24; background:#18121e; border:5px solid #ffd65a; border-radius:26px; padding:18px 30px; box-shadow:8px 8px 0 #241726; text-align:right; }}
+.stat-val {{ font-family:'SpaceGrotesk',sans-serif; font-size:66px; line-height:1; color:#ffd65a; font-weight:800; }}
+.stat-lbl {{ font-family:'JetBrains',monospace; font-size:20px; color:#dce6f7; margin-top:6px; letter-spacing:1px; text-transform:uppercase; }}
+.cut-card {{ position:absolute; top:392px; left:68px; width:560px; z-index:22; background:rgba(13,26,44,0.92); border:4px solid #63e6ff; border-radius:26px; padding:26px; box-shadow:0 18px 42px rgba(0,0,0,0.42); }}
+.cut-card.centered {{ left:130px; width:820px; text-align:center; }}
+.cut-eyebrow {{ font-family:'JetBrains',monospace; font-size:20px; letter-spacing:2px; color:#63e6ff; font-weight:800; margin-bottom:10px; }}
+.cut-diag svg {{ width:100%; height:130px; display:block; margin-bottom:12px; }}
+.cut-title {{ font-family:'SpaceGrotesk',sans-serif; font-size:38px; line-height:1.12; color:#fff; font-weight:700; }}
+.cut-sub {{ font-size:25px; line-height:1.35; color:#c8d9ee; margin-top:8px; }}
+.stage-chars {{ position:absolute; left:0; right:0; bottom:565px; height:580px; z-index:16; display:flex; align-items:flex-end; justify-content:center; gap:24px; pointer-events:none; }}
+.bean-char {{ width:390px; height:596px; transform-origin:50% 95%; filter:drop-shadow(0 12px 18px rgba(0,0,0,0.28)); }}
+.stage-chars.pair .bean-char {{ width:340px; height:520px; }}
+.scap {{ position:absolute; left:88px; right:88px; top:1405px; z-index:50; text-align:center; font-family:'SpaceGrotesk',sans-serif; font-size:62px; line-height:1.12; font-weight:800; color:#fff; -webkit-text-stroke:11px #18121e; paint-order:stroke fill; text-shadow:0 6px 18px rgba(0,0,0,0.55); }}
+.cw {{ display:inline-block; margin:0 6px; }}
+#flash {{ position:absolute; inset:0; background:#ffffff; opacity:0; z-index:80; pointer-events:none; }}
+#vignette {{ position:absolute; inset:0; box-shadow:inset 0 0 180px rgba(10,12,20,0.34); z-index:30; pointer-events:none; }}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="{total_dur:.3f}" data-width="1080" data-height="1920">
+  <audio src="a/mix.wav" data-start="0" data-duration="{total_dur:.3f}"></audio>
+  <div id="cam">
+    {"".join(beat_blocks)}
+  </div>
+  <div id="vignette"></div>
+  <div class="top-rail">
+    <div class="series-lbl">{esc(title_badge)}</div>
+    <div class="pbar"><div id="pfill"></div></div>
+  </div>
+  {"".join(cap_blocks)}
+  <div id="flash"></div>
+</div>
+<script src="a/gsap.min.js"></script>
+<script>
+const tl = gsap.timeline({{ paused: true }});
+{chr(10).join(tl_lines)}
+window.__timelines = {{ main: tl }};
+</script>
+</body></html>"""
+    (comp_dir / "index.html").write_text(page_html, encoding="utf-8")
+    return total_dur
+
+
 def make_qa_strip(mp4_path: Path, out_jpg: Path, duration: float) -> None:
     times = [duration * p for p in (0.08, 0.25, 0.44, 0.62, 0.80, 0.93)]
     tmp_dir = out_jpg.parent / "_qa_frames"
@@ -1963,7 +2343,7 @@ def resolve_hyperframes_cmd(final_mp4: Path) -> tuple[list[str], dict[str, str]]
     hf = shutil.which("hyperframes")
     if hf:
         return [hf, "render", "-q", "delivery", "-o", str(final_mp4)], env
-    if NODE22_BIN and Path(NODE22_BIN).exists():
+    if Path(NODE22_BIN).exists():
         env["PATH"] = f"{NODE22_BIN}:{env.get('PATH', '')}"
     return ["npx", "-y", f"hyperframes@{HYPERFRAMES_VERSION}", "render", "-q", "delivery", "-o", str(final_mp4)], env
 
@@ -1982,14 +2362,23 @@ def render_entry(
         shutil.rmtree(comp_dir)
     audio_dir.mkdir(parents=True, exist_ok=True)
 
-    voice = spec.get("voice", "en-US-BrianMultilingualNeural")
-    rate = spec.get("rate", "+7%")
+    voice = spec.get("voice", "storyteller")
+    rate = spec.get("rate", "+8%")
+    tts_engine = spec.get("tts_engine", "auto")
+    style_prompt = spec.get("style_prompt")
     metas = []
     for i, b in enumerate(spec["beats"]):
         wav = audio_dir / f"beat_{i:02d}_{b['id']}.wav"
-        meta = synthesize_beat(b["voiceover"], wav, voice=voice, rate=rate)
+        meta = synthesize_beat(
+            b["voiceover"],
+            wav,
+            voice=voice,
+            rate=rate,
+            engine=tts_engine,
+            style_prompt=style_prompt,
+        )
         metas.append(meta)
-        print(f"[{spec['id']}] TTS beat {i} ({b['id']}): {meta['duration']:.2f}s, {len(meta['words'])}w")
+        print(f"[{spec['id']}] TTS[{meta.get('engine','edge')}:{meta.get('voice',voice)}] beat {i} ({b['id']}): {meta['duration']:.2f}s, {len(meta['words'])}w")
 
     fmt = spec["format"]
     if fmt == "clip_remix":
@@ -2011,6 +2400,8 @@ def render_entry(
         total_dur = build_obsidian_stage_html(spec, metas, comp_dir)
     elif fmt == "paper_roundup":
         total_dur = build_paper_roundup_html(spec, metas, comp_dir)
+    elif fmt == "story_explainer":
+        total_dur = build_story_explainer_html(spec, metas, comp_dir)
     else:
         raise SystemExit(f"Unsupported format: {fmt}")
 

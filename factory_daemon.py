@@ -13,6 +13,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import random
 import subprocess
 import sys
 import traceback
@@ -32,7 +33,9 @@ except Exception:
 ROOT = Path(__file__).resolve().parent
 DEFAULT_QUEUE = ROOT / "queue" / "scripts_pack_20.json"
 DEFAULT_STATE = ROOT / "memory" / "factory_state.json"
-DEFAULT_SLOTS_UTC = ("09:00", "16:00")
+DEFAULT_WEIGHTS = ROOT / "memory" / "winner_weights.json"
+DEFAULT_SLOTS_UTC = ("07:00", "11:00", "15:00", "19:00")
+EXPLOIT_PROB = 0.70
 MAX_ATTEMPTS = 3
 
 
@@ -216,7 +219,51 @@ def load_state(path: Path) -> dict[str, Any]:
             return json.loads(path.read_text(encoding="utf-8"))
         except Exception:
             pass
-    return {"runs": 0, "scheduled_total": 0, "failed_total": 0, "last_run": None}
+    return {"runs": 0, "scheduled_total": 0, "failed_total": 0, "last_run": None, "last_format": None}
+
+
+def select_next_candidate(
+    candidates: list[dict[str, Any]],
+    weights_path: Path = DEFAULT_WEIGHTS,
+    last_format: str | None = None,
+    rng: random.Random | None = None,
+) -> tuple[dict[str, Any], str]:
+    """70% exploit / 30% explore bandit selection avoiding back-to-back identical format."""
+    if len(candidates) <= 1:
+        return candidates[0], "single"
+    rng = rng or random.Random()
+    fmt_w: dict[str, float] = {}
+    niche_w: dict[str, float] = {}
+    if weights_path.exists():
+        try:
+            wd = json.loads(weights_path.read_text(encoding="utf-8"))
+            fmt_w = wd.get("format_weights") or {}
+            niche_w = wd.get("niche_weights") or {}
+        except Exception:
+            pass
+
+    pool = candidates
+    if last_format:
+        diff = [c for c in candidates if c.get("format") != last_format]
+        if diff:
+            pool = diff
+
+    if rng.random() < EXPLOIT_PROB and (fmt_w or niche_w):
+        def _score(c: dict[str, Any]) -> float:
+            fw = float(fmt_w.get(str(c.get("format") or ""), 0.10))
+            nw = float(niche_w.get(str(c.get("niche") or ""), 0.10))
+            return fw * 0.65 + nw * 0.35
+
+        best = max(pool, key=_score)
+        return best, f"exploit({_score(best):.3f})"
+    # Explore: favor under-represented formats first for faster learning
+    fmt_counts: dict[str, int] = {}
+    for c in pool:
+        f = str(c.get("format") or "")
+        fmt_counts[f] = fmt_counts.get(f, 0) + 1
+    weights = [1.0 / max(1, fmt_counts.get(str(c.get("format") or ""), 1)) for c in pool]
+    pick = rng.choices(pool, weights=weights, k=1)[0]
+    return pick, "explore"
 
 
 def main() -> None:
@@ -259,10 +306,20 @@ def main() -> None:
         client = PostizClient()
 
     processed = 0
-    for item in candidates[: args.max_jobs]:
+    remaining = list(candidates)
+    for _ in range(min(args.max_jobs, len(remaining))):
+        if args.id:
+            item, mode_tag = remaining[0], "forced"
+        else:
+            item, mode_tag = select_next_candidate(
+                remaining,
+                weights_path=DEFAULT_WEIGHTS,
+                last_format=state.get("last_format"),
+            )
+        remaining = [c for c in remaining if c["id"] != item["id"]]
         sid = item["id"]
         out_dir = ROOT / "out" / sid
-        print(f"[FACTORY] === Processing {sid} ({item['format']}) ===")
+        print(f"[FACTORY] === Processing {sid} ({item['format']}, {item.get('niche','general')}) via {mode_tag} ===")
         if args.dry_run:
             print(f"[FACTORY] DRY-RUN would render {sid} -> {out_dir}")
             continue
@@ -315,6 +372,7 @@ def main() -> None:
                 item["status"] = "rendered"
 
             item.pop("last_error", None)
+            state["last_format"] = item.get("format")
             processed += 1
         except Exception as exc:
             err_msg = f"{exc}\n{traceback.format_exc()[-600:]}"

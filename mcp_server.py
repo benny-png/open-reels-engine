@@ -35,7 +35,7 @@ from typing import Any
 import requests
 
 ROOT = Path(os.environ.get("MCP_WORK_DIR", Path(__file__).resolve().parent))
-PUBLIC_BASE = os.environ.get("MCP_PUBLIC_BASE", "https://mcp.example.com").rstrip("/")
+PUBLIC_BASE = os.environ.get("MCP_PUBLIC_BASE", "https://reels-mcp.example.com").rstrip("/")
 RESOURCE_URL = f"{PUBLIC_BASE}/mcp"
 PROTECTED_META_URL = f"{PUBLIC_BASE}/.well-known/oauth-protected-resource"
 ADMIN_PASS = os.environ.get("MCP_ADMIN_PASS", "")
@@ -194,17 +194,18 @@ TOOLS: list[dict[str, Any]] = [
     },
     {
         "name": "add_script",
-        "description": "Append a new pending Reels script to queue/scripts_pack_20.json (vox_editorial, chat_drama, versus_debate, obsidian_stage, or paper_roundup). The 24/7 factory will render and schedule it automatically.",
+        "description": "Append a new pending Reels script to queue/scripts_pack_20.json (vox_editorial, chat_drama, versus_debate, obsidian_stage, paper_roundup, or story_explainer). The 24/7 factory will render and schedule it automatically.",
         "inputSchema": {
             "type": "object",
             "required": ["id", "format", "title", "topic", "cta_keyword", "beats", "caption_lines"],
             "properties": {
                 "id": {"type": "string", "description": "Unique slug ID, e.g. trend_mobile_01_topic"},
-                "format": {"type": "string", "enum": ["vox_editorial", "chat_drama", "versus_debate", "obsidian_stage", "paper_roundup"]},
+                "format": {"type": "string", "enum": ["vox_editorial", "chat_drama", "versus_debate", "obsidian_stage", "paper_roundup", "story_explainer"]},
                 "niche": {"type": "string", "default": "trending"},
                 "title": {"type": "string", "maxLength": 90},
                 "topic": {"type": "string"},
                 "cta_keyword": {"type": "string"},
+                "tts_engine": {"type": "string", "enum": ["auto", "kokoro", "gemini_tts", "edge"]},
                 "caption_lines": {"type": "array", "items": {"type": "string"}},
                 "beats": {"type": "array", "items": {"type": "object"}},
                 "vox_data": {"type": "object"},
@@ -212,6 +213,7 @@ TOOLS: list[dict[str, Any]] = [
                 "vs_data": {"type": "object"},
                 "obs_data": {"type": "object"},
                 "roundup_data": {"type": "object"},
+                "story_data": {"type": "object"},
             },
         },
     },
@@ -372,8 +374,8 @@ def tool_add_script(args: dict[str, Any]) -> dict[str, Any]:
     title = str(args.get("title", "")).strip()
     if not sid or not all(c.isalnum() or c in "_-" for c in sid):
         raise ValueError("id must be non-empty alphanumeric/underscore/hyphen.")
-    if fmt not in ("vox_editorial", "chat_drama", "versus_debate", "obsidian_stage", "paper_roundup"):
-        raise ValueError("format must be vox_editorial, chat_drama, versus_debate, obsidian_stage, or paper_roundup.")
+    if fmt not in ("vox_editorial", "chat_drama", "versus_debate", "obsidian_stage", "paper_roundup", "story_explainer"):
+        raise ValueError("format must be vox_editorial, chat_drama, versus_debate, obsidian_stage, paper_roundup, or story_explainer.")
     if not title or len(title) > 90:
         raise ValueError("title must be 1..90 chars.")
     beats = args.get("beats") or []
@@ -397,14 +399,15 @@ def tool_add_script(args: dict[str, Any]) -> dict[str, Any]:
             "title": title,
             "topic": str(args.get("topic") or "TRENDING · 2026"),
             "cta_keyword": str(args.get("cta_keyword") or "MORE").upper(),
-            "voice": "en-US-BrianMultilingualNeural",
-            "rate": "+7%",
+            "voice": "storyteller" if fmt == "story_explainer" else "en-US-BrianMultilingualNeural",
+            "rate": "+8%",
+            "tts_engine": str(args.get("tts_engine") or "auto"),
             "caption_lines": list(args.get("caption_lines") or [title]),
             "beats": beats,
             "added_via": "gemini_mcp",
             "added_at": now_iso(),
         }
-        for extra in ("vox_data", "chat_data", "vs_data", "obs_data", "roundup_data"):
+        for extra in ("vox_data", "chat_data", "vs_data", "obs_data", "roundup_data", "story_data"):
             if args.get(extra):
                 entry[extra] = args[extra]
         items.append(entry)
